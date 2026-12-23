@@ -199,3 +199,13 @@
 Она вовсе не гарантирует, что диод сохраняет нормальные свойства при реальном рабочем обратном напряжении.
 
 В данном случае именно проверка повышенным напряжением позволила найти дефект, который совершенно не проявлялся в стандартном режиме `diode test`.
+
+## Документация
+
+- [NXP / Freescale — MC68HC908QY/QT Family Data Sheet (включая MC68HC908QT2)](https://www.nxp.com/docs/en/data-sheet/MC68HC908QY4.pdf)
+- [Nexperia — BC856 / BC857 / BC858, PNP-транзисторы (T1)](https://assets.nexperia.com/documents/data-sheet/BC856_BC857_BC858.pdf)
+- [Nexperia — BC847 series, NPN-транзисторы (T2)](https://assets.nexperia.com/documents/data-sheet/BC847X_SER.pdf)
+- [Nexperia — BZX84 series, стабилитроны, включая BZX84-C4V3 (DZ2 по схеме)](https://assets.nexperia.com/documents/data-sheet/BZX84_SER.pdf)
+- [Kingtronics — GS1A–GS1M, выпрямительные диоды (D5)](https://www.kingtronics.com/pdf/GS1A-GS1M.pdf)
+- [Diodes Incorporated — 1N4148W, SMD-вариант 1N4148 (D1–D4, D6, D7)](https://www.diodes.com/datasheet/download/1N4148W.pdf)
+- [Microchip AN954 — Transformerless Power Supplies: Resistive and Capacitive](https://ww1.microchip.com/downloads/en/appnotes/00954a.pdf)
