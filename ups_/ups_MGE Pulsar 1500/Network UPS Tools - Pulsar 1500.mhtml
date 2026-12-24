@@ -1,0 +1,3948 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_source=chatgpt.com
+Subject: Network UPS Tools - Pulsar 1500
+Date: Thu, 24 Dec 2026 19:51:28 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----"
+
+
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: text/html
+Content-ID: <frame-4528051956B7F5A58DFCD75510E4EFF9@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_source=chatgpt.com
+
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xht=
+ml11/DTD/xhtml11.dtd"><html xmlns=3D"http://www.w3.org/1999/xhtml" xml:lang=
+=3D"en"><head><meta http-equiv=3D"Content-Type" content=3D"text/html; chars=
+et=3DUTF-8"><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:css-1fae=
+8a54-ac94-4a28-9a88-046804c1964b@mhtml.blink" />
+<title>Network UPS Tools - Pulsar 1500</title>
+
+<meta name=3D"generator" content=3D"AsciiDoc 10.2.0">
+<meta name=3D"description" content=3D"Power Devices support">
+<meta name=3D"keywords" content=3D"NUT, Network UPS Tools, Eaton, APC, Free=
+ Software, UPS, Uninterruptible Power Supplies, PDU, Power Distributions Un=
+its, Solar Controllers, power, power devices, control, monitor, Linux, Unix=
+, Windows, Mac OS X">
+<meta name=3D"format-detection" content=3D"telephone=3Dno">
+<link rel=3D"stylesheet" href=3D"https://networkupstools.org/css/xhtml11.cs=
+s" type=3D"text/css">
+<link rel=3D"stylesheet" href=3D"https://networkupstools.org/css/xhtml11-qu=
+irks.css" type=3D"text/css">
+<link rel=3D"stylesheet" href=3D"https://networkupstools.org/css/web-layout=
+.css" type=3D"text/css">
+<link rel=3D"stylesheet" href=3D"https://networkupstools.org/css/anchorjs.c=
+ss" type=3D"text/css">
+<link rel=3D"shortcut icon" href=3D"https://networkupstools.org/faviconut.i=
+co">
+<link rel=3D"icon" type=3D"image/png" href=3D"https://networkupstools.org/f=
+aviconut.png">
+
+
+
+<!--[if lte IE 7]>
+<link rel=3D"stylesheet" href=3D"../../css/ie-overrides.css" type=3D"text/c=
+ss" />
+<![endif]-->
+<!--[if lte IE 6]>
+<script type=3D"text/javascript" src=3D"../../scripts/filter_png.js"></scri=
+pt>
+<![endif]-->
+</head>
+<body>
+<div id=3D"layout-banner-box">
+<div id=3D"layout-banner">
+  <div id=3D"layout-logo"><img src=3D"https://networkupstools.org/images/nu=
+t-logo.svg" alt=3D"NUT logo" width=3D"60" height=3D"60"></div>
+  <div id=3D"layout-title">Network UPS Tools</div>
+  <div id=3D"layout-description">Power Devices support</div>
+</div>
+</div>
+<div id=3D"layout-menu-box">
+  <ul id=3D"layout-menu">
+    <li><a href=3D"https://networkupstools.org/index.html">Home</a></li>
+    <li><a href=3D"https://networkupstools.org/download.html">Download</a><=
+/li>
+    <li><a href=3D"https://networkupstools.org/projects.html">Related proje=
+cts</a></li>
+    <li><a href=3D"https://networkupstools.org/stable-hcl.html">Compatibili=
+ty</a></li>
+    <li><a href=3D"https://networkupstools.org/features.html">Features</a><=
+/li>
+    <li><a href=3D"https://networkupstools.org/documentation.html">Document=
+ation</a></li>
+    <li><a href=3D"https://networkupstools.org/support.html">Support</a></l=
+i>
+    <li>* <a href=3D"https://alioth-lists.debian.net/pipermail/nut-upsuser/=
+">NUT UPS User archive</a></li>
+    <li>* <a href=3D"https://alioth-lists.debian.net/pipermail/nut-upsdev/"=
+>NUT UPS Dev archive</a></li>
+    <li>* <a href=3D"https://github.com/networkupstools/nut/">GitHub</a>:<a=
+ href=3D"https://github.com/networkupstools/nut/issues">issues</a>,<a href=
+=3D"https://github.com/networkupstools/nut/wiki">wiki</a>
+        and more</li>
+    <li><a href=3D"https://networkupstools.org//historic/index.html">Sub-si=
+tes for historic releases</a></li>
+    <li><a href=3D"https://opencollective.com/networkupstools/">Sponsor NUT=
+</a></li>
+  </ul>
+  <!-- div id=3D"sponsor"><span>Hosted by<br/></span>
+    <a href=3D"http://sponsor.com"><img src=3D"../../images/sponsor-logo.pn=
+g" alt=3D"Sponsor" /></a>
+  </div -->
+</div>
+<div id=3D"layout-content-box">
+<div id=3D"layout-content">
+<div id=3D"header">
+<h1>Pulsar 1500</h1>
+</div>
+<div id=3D"toc">
+  <div id=3D"toctitle">Table of Contents</div>
+ =20
+<div class=3D"toclevel1"><a href=3D"https://networkupstools.org/ddl/MGE_UPS=
+_SYSTEMS/Pulsar_1500.html?utm_source=3Dchatgpt.com#_2_6_5">2.6.5</a></div><=
+div class=3D"toclevel2"><a href=3D"https://networkupstools.org/ddl/MGE_UPS_=
+SYSTEMS/Pulsar_1500.html?utm_source=3Dchatgpt.com#_report_1_with_driver_mge=
+_shut_detailed_comments_available">Report #1 with driver mge-shut (detailed=
+ comments available)</a></div><div class=3D"toclevel1"><a href=3D"https://n=
+etworkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_source=3Dchatgp=
+t.com#_2_4_3">2.4.3</a></div><div class=3D"toclevel2"><a href=3D"https://ne=
+tworkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_source=3Dchatgpt=
+.com#_report_1_with_driver_usbhid_ups_detailed_comments_available">Report #=
+1 with driver usbhid-ups (detailed comments available)</a></div><div class=
+=3D"toclevel1"><a href=3D"https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/P=
+ulsar_1500.html?utm_source=3Dchatgpt.com#_2_2_0">2.2.0</a></div><div class=
+=3D"toclevel2"><a href=3D"https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/P=
+ulsar_1500.html?utm_source=3Dchatgpt.com#_report_1_with_driver_usbhid_ups_d=
+etailed_comments_available_2">Report #1 with driver usbhid-ups (detailed co=
+mments available)</a></div></div>
+<div id=3D"content">
+<div id=3D"preamble">
+<div class=3D"sectionbody">
+<div class=3D"paragraph"><p><a href=3D"https://networkupstools.org/ddl/MGE_=
+UPS_SYSTEMS/">Click here</a> to see reports of other supported models from =
+<em>MGE UPS SYSTEMS</em>.</p></div>
+<div class=3D"admonitionblock">
+<table><tbody><tr>
+<td class=3D"icon">
+<img src=3D"https://networkupstools.org/images/note.png" alt=3D"Note">
+</td>
+<td class=3D"content">
+<div class=3D"paragraph"><p>When a user reports that a variable/command is =
+not right then it will be highlighted by a <span class=3D"nut-ddl-bad-var">=
+red underline</span>.</p></div>
+<div class=3D"paragraph"><p>Bad values/ranges/etc=E2=80=A6 will get a <span=
+ class=3D"nut-ddl-bad-var-value-example">red dashed outline</span> or <span=
+ class=3D"nut-ddl-bad-string-example">red solid left border</span>.</p></di=
+v>
+<div class=3D"paragraph"><p>The accompanying explaining comment - if provid=
+ed - will be emphasized through a <span class=3D"nut-ddl-bad-var-text-examp=
+le">red dotted border</span> on the left.</p></div>
+</td>
+</tr></tbody></table>
+</div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_2_6_5">2.6.5<a class=3D"anchorjs-link " aria-label=3D"Anchor" da=
+ta-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networkupstools.org/ddl/MGE_=
+UPS_SYSTEMS/Pulsar_1500.html?utm_source=3Dchatgpt.com#_2_6_5" style=3D"font=
+: 1em / 1 anchorjs-icons; margin-left: 0.1875em; padding-right: 0.1875em; p=
+adding-left: 0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"sect2">
+<h3 id=3D"_report_1_with_driver_mge_shut_detailed_comments_available">Repor=
+t #1 with driver mge-shut (detailed comments available)<a class=3D"anchorjs=
+-link " aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"http=
+s://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_source=3Dc=
+hatgpt.com#_report_1_with_driver_mge_shut_detailed_comments_available" styl=
+e=3D"font: 1em / 1 anchorjs-icons; margin-left: 0.1875em; padding-right: 0.=
+1875em; padding-left: 0.1875em;"></a></h3><div style=3D"clear:left"></div>
+<div class=3D"paragraph"><p>This device is known to work with driver <a hre=
+f=3D"https://networkupstools.org/docs/man/mge-shut.html">mge-shut</a>.</p><=
+/div>
+<div class=3D"paragraph"><p>You can grab a <a href=3D"https://networkupstoo=
+ls.org/docs/man/dummy-ups.html">dummy-ups</a> compliant <code>.dev</code> f=
+ile to simulate this device <a href=3D"https://networkupstools.org/ddl/MGE_=
+UPS_SYSTEMS/raw/MGE_UPS_SYSTEMS__Pulsar_1500__mge-shut__2.6.5__01.dev">clic=
+king here</a>.</p></div>
+<div class=3D"paragraph"><p>Some more detailed comments are available <a hr=
+ef=3D"https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_=
+source=3Dchatgpt.com#anchor-about-2.6.5-1">after</a> the "Known supported=
+=E2=80=A6" sections.</p></div>
+<div class=3D"sect3">
+<h4 id=3D"_known_supported_variables">Known supported variables<a class=3D"=
+anchorjs-link " aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=
+=3D"https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_so=
+urce=3Dchatgpt.com#_known_supported_variables" style=3D"font: 1em / 1 ancho=
+rjs-icons; margin-left: 0.1875em; padding-right: 0.1875em; padding-left: 0.=
+1875em;"></a></h4>
+<div class=3D"paragraph"><p>This device is known to support the following v=
+ariables (values are just examples):</p></div>
+<div class=3D"hdlist"><table>
+<tbody><tr>
+<td class=3D"hdlist1">
+<strong>battery.capacity</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>9.00 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.charge</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>100 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.charge.low</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>50 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.charge.restart</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.energysave</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>no </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.protection</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.runtime</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>3000 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.type</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>PbAc </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>device.mfr</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>MGE UPS SYSTEMS </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>device.model</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>Pulsar 1500 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>device.serial</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1Y3G41223 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>device.type</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>ups </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.name</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>mge-shut </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.offdelay</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>120 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.ondelay</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>190 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.pollfreq</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>30 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.pollinterval</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.port</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>/dev/cuau1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.version</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2.6.5-Unversioned directory </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.version.data</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>MGE HID 1.31 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.version.internal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.37 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.bypass.current</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.00 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.bypass.voltage</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>224.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.frequency</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>50.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.frequency.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>50 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.voltage</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>224.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.voltage.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>230 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.autoswitch.charge.low</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.delay.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>65535 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.delay.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>3 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.desc</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>PowerShare Outlet 1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.id</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>on </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.switchable</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.autoswitch.charge.low</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.delay.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.delay.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2146379092 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.desc</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>PowerShare Outlet 2 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.id</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>off </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.switchable</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.desc</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>Main Outlet </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.id</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.switchable</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.current</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.60 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.frequency</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>50.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.frequency.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>50 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.powerfactor</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.88 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.voltage</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>230.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.voltage.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>230 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong><span class=3D"nut-ddl-bad-var">ups.alarm</span></strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code><span class=3D"nut-ddl-bad-var-value">Replace battery! </span></code>
+</p>
+<div class=3D"openblock nut-ddl-bad-var-text">
+<div class=3D"content">
+<div class=3D"paragraph"><p>  Just replaced the battery.</p></div>
+</div></div>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.beeper.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>enabled </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.delay.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>120 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.delay.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>190 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.firmware</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>00 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.load</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>9 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.load.high</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>102 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.mfr</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>MGE UPS SYSTEMS </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.model</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>Pulsar 1500 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.power</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>142 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.power.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1500 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.productid</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>ffff </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.realpower</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>126 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.realpower.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1350 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.serial</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1Y3G41223 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.start.auto</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.start.battery</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.start.reboot</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong><span class=3D"nut-ddl-bad-var">ups.status</span></strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code><span class=3D"nut-ddl-bad-var-value">ALARM OL CHRG RB </span></code>
+</p>
+<div class=3D"openblock nut-ddl-bad-var-text">
+<div class=3D"content">
+<div class=3D"paragraph"><p>  Just replaced the battery; unable to get rid =
+of the <code>RB</code> flag.</p></div>
+</div></div>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.test.interval</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>604800 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.test.result</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>Done and passed </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.timer.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.timer.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.type</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>online </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.vendorid</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0463 </code>
+</p>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+<div class=3D"sect3">
+<h4 id=3D"anchor-about-2.6.5-1">About this device<a class=3D"anchorjs-link =
+" aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://ne=
+tworkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_source=3Dchatgpt=
+.com#anchor-about-2.6.5-1" style=3D"font: 1em / 1 anchorjs-icons; margin-le=
+ft: 0.1875em; padding-right: 0.1875em; padding-left: 0.1875em;"></a></h4>
+<div class=3D"paragraph"><p>Reported at:</p></div>
+<div class=3D"ulist"><ul>
+<li>
+<p>
+<a href=3D"https://lists.alioth.debian.org/pipermail/nut-upsuser/2014-May/0=
+09030.html">https://lists.alioth.debian.org/pipermail/nut-upsuser/2014-May/=
+009030.html</a>
+</p>
+</li>
+</ul></div>
+</div>
+</div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_2_4_3">2.4.3<a class=3D"anchorjs-link " aria-label=3D"Anchor" da=
+ta-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networkupstools.org/ddl/MGE_=
+UPS_SYSTEMS/Pulsar_1500.html?utm_source=3Dchatgpt.com#_2_4_3" style=3D"font=
+: 1em / 1 anchorjs-icons; margin-left: 0.1875em; padding-right: 0.1875em; p=
+adding-left: 0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"sect2">
+<h3 id=3D"_report_1_with_driver_usbhid_ups_detailed_comments_available">Rep=
+ort #1 with driver usbhid-ups (detailed comments available)<a class=3D"anch=
+orjs-link " aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"=
+https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_source=
+=3Dchatgpt.com#_report_1_with_driver_usbhid_ups_detailed_comments_available=
+" style=3D"font: 1em / 1 anchorjs-icons; margin-left: 0.1875em; padding-rig=
+ht: 0.1875em; padding-left: 0.1875em;"></a></h3><div style=3D"clear:left"><=
+/div>
+<div class=3D"paragraph"><p>This device is known to work with driver <a hre=
+f=3D"https://networkupstools.org/docs/man/usbhid-ups.html">usbhid-ups</a>.<=
+/p></div>
+<div class=3D"paragraph"><p>You can grab a <a href=3D"https://networkupstoo=
+ls.org/docs/man/dummy-ups.html">dummy-ups</a> compliant <code>.dev</code> f=
+ile to simulate this device <a href=3D"https://networkupstools.org/ddl/MGE_=
+UPS_SYSTEMS/raw/MGE_UPS_SYSTEMS__Pulsar_1500__usbhid-ups__2.4.3__01.dev">cl=
+icking here</a>.</p></div>
+<div class=3D"paragraph"><p>Some more detailed comments are available <a hr=
+ef=3D"https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_=
+source=3Dchatgpt.com#anchor-about-2.4.3-1">after</a> the "Known supported=
+=E2=80=A6" sections.</p></div>
+<div class=3D"sect3">
+<h4 id=3D"_known_supported_variables_2">Known supported variables<a class=
+=3D"anchorjs-link " aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" =
+href=3D"https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?ut=
+m_source=3Dchatgpt.com#_known_supported_variables_2" style=3D"font: 1em / 1=
+ anchorjs-icons; margin-left: 0.1875em; padding-right: 0.1875em; padding-le=
+ft: 0.1875em;"></a></h4>
+<div class=3D"paragraph"><p>This device is known to support the following v=
+ariables (values are just examples):</p></div>
+<div class=3D"hdlist"><table>
+<tbody><tr>
+<td class=3D"hdlist1">
+<strong>battery.capacity</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>9.00 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.charge</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>100 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.charge.low</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>50 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.charge.restart</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.energysave</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.protection</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.runtime</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1962 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.type</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>PbAc </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>device.mfr</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>MGE UPS SYSTEMS </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>device.model</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>Pulsar 1500 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>device.serial</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1Y3H34201 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>device.type</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>ups </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.name</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>usbhid-ups </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.pollfreq</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>30 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.pollinterval</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.port</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>/dev/usb/hiddev0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.version</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2.4.3 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.version.data</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>MGE HID 1.18 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.version.internal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.34 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.bypass.current</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.00 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.bypass.voltage</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>232.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.frequency</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>49.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.frequency.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>50 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.voltage</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>232.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.voltage.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>230 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.autoswitch.charge.low</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.delay.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2592000 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.delay.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>3 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.desc</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>PowerShare Outlet 1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.id</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>on </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.switchable</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.autoswitch.charge.low</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.delay.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2592000 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.delay.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>6 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.desc</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>PowerShare Outlet 2 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.id</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>on </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.switchable</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.desc</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>Main Outlet </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.id</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.switchable</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.current</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1.30 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.frequency</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>49.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.frequency.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>50 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.powerfactor</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.76 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.voltage</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>41216.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.voltage.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>230 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.beeper.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>enabled </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.delay.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>20 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.delay.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>30 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.firmware</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>01 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.load</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>19 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.load.high</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>102 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.mfr</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>MGE UPS SYSTEMS </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.model</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>Pulsar 1500 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.power</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>294 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.power.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1500 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.productid</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>ffff </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.realpower</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>223 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.realpower.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1350 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.serial</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1Y3H34201 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.start.auto</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.start.battery</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>no </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.start.reboot</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>OL CHRG </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.test.interval</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>604800 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.test.result</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>Done and passed </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.timer.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>-1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.timer.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>-1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.type</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>online </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.vendorid</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0463 </code>
+</p>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+<div class=3D"sect3">
+<h4 id=3D"anchor-about-2.4.3-1">About this device<a class=3D"anchorjs-link =
+" aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://ne=
+tworkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_source=3Dchatgpt=
+.com#anchor-about-2.4.3-1" style=3D"font: 1em / 1 anchorjs-icons; margin-le=
+ft: 0.1875em; padding-right: 0.1875em; padding-left: 0.1875em;"></a></h4>
+<div class=3D"paragraph"><p>Reported at:</p></div>
+<div class=3D"ulist"><ul>
+<li>
+<p>
+<a href=3D"https://lists.alioth.debian.org/pipermail/nut-upsuser/2013-April=
+/008366.html">https://lists.alioth.debian.org/pipermail/nut-upsuser/2013-Ap=
+ril/008366.html</a>
+</p>
+</li>
+</ul></div>
+</div>
+</div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_2_2_0">2.2.0<a class=3D"anchorjs-link " aria-label=3D"Anchor" da=
+ta-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networkupstools.org/ddl/MGE_=
+UPS_SYSTEMS/Pulsar_1500.html?utm_source=3Dchatgpt.com#_2_2_0" style=3D"font=
+: 1em / 1 anchorjs-icons; margin-left: 0.1875em; padding-right: 0.1875em; p=
+adding-left: 0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"sect2">
+<h3 id=3D"_report_1_with_driver_usbhid_ups_detailed_comments_available_2">R=
+eport #1 with driver usbhid-ups (detailed comments available)<a class=3D"an=
+chorjs-link " aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=
+=3D"https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_so=
+urce=3Dchatgpt.com#_report_1_with_driver_usbhid_ups_detailed_comments_avail=
+able_2" style=3D"font: 1em / 1 anchorjs-icons; margin-left: 0.1875em; paddi=
+ng-right: 0.1875em; padding-left: 0.1875em;"></a></h3><div style=3D"clear:l=
+eft"></div>
+<div class=3D"paragraph"><p>This device is known to work with driver <a hre=
+f=3D"https://networkupstools.org/docs/man/usbhid-ups.html">usbhid-ups</a>.<=
+/p></div>
+<div class=3D"paragraph"><p>You can grab a <a href=3D"https://networkupstoo=
+ls.org/docs/man/dummy-ups.html">dummy-ups</a> compliant <code>.dev</code> f=
+ile to simulate this device <a href=3D"https://networkupstools.org/ddl/MGE_=
+UPS_SYSTEMS/raw/MGE_UPS_SYSTEMS__Pulsar_1500__usbhid-ups__2.2.0__01.dev">cl=
+icking here</a>.</p></div>
+<div class=3D"paragraph"><p>Some more detailed comments are available <a hr=
+ef=3D"https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_=
+source=3Dchatgpt.com#anchor-about-2.2.0-1">after</a> the "Known supported=
+=E2=80=A6" sections.</p></div>
+<div class=3D"sect3">
+<h4 id=3D"_known_supported_variables_3">Known supported variables<a class=
+=3D"anchorjs-link " aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" =
+href=3D"https://networkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?ut=
+m_source=3Dchatgpt.com#_known_supported_variables_3" style=3D"font: 1em / 1=
+ anchorjs-icons; margin-left: 0.1875em; padding-right: 0.1875em; padding-le=
+ft: 0.1875em;"></a></h4>
+<div class=3D"paragraph"><p>This device is known to support the following v=
+ariables (values are just examples):</p></div>
+<div class=3D"hdlist"><table>
+<tbody><tr>
+<td class=3D"hdlist1">
+<strong>battery.charge</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>59 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.charge.low</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>20 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.charge.restart</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.runtime</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>6350 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.type</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>PbAc </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>battery.voltage</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>43.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.name</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>usbhid-ups </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.offdelay</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>120 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.ondelay</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>13 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.pollinterval</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.parameter.port</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>auto </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.version</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2.2.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.version.data</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>MGE HID 1.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>driver.version.internal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.30 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.frequency</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>50.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>input.voltage</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>243.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.0.desc</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>Main Outlet </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.0.id</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.0.switchable</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.autoswitch.charge.low</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.delay.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2592000 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.delay.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.desc</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>PowerShare Outlet 1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.id</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>off </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.1.switchable</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.autoswitch.charge.low</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.delay.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2592000 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.delay.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.desc</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>PowerShare Outlet 2 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.id</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>2 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>off </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>outlet.2.switchable</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>yes </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.current</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.00 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.frequency</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.voltage</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>output.voltage.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>43.0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.beeper.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>enabled </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.delay.shutdown</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>-1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.delay.start</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>-1 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.load</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.mfr</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>MGE UPS SYSTEMS </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.model</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>Pulsar 1500 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.power.nominal</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1500 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.productid</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>ffff </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.serial</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>1Y3H33005 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.status</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>OL CHRG OFF </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.test.interval</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>604800 </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.test.result</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>No test initiated </code>
+</p>
+</td>
+</tr>
+<tr>
+<td class=3D"hdlist1">
+<strong>ups.vendorid</strong>
+<br>
+</td>
+<td class=3D"hdlist2">
+<p style=3D"margin-top: 0;">
+<code>0463 </code>
+</p>
+</td>
+</tr>
+</tbody></table></div>
+</div>
+<div class=3D"sect3">
+<h4 id=3D"anchor-about-2.2.0-1">About this device<a class=3D"anchorjs-link =
+" aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://ne=
+tworkupstools.org/ddl/MGE_UPS_SYSTEMS/Pulsar_1500.html?utm_source=3Dchatgpt=
+.com#anchor-about-2.2.0-1" style=3D"font: 1em / 1 anchorjs-icons; margin-le=
+ft: 0.1875em; padding-right: 0.1875em; padding-left: 0.1875em;"></a></h4>
+<div class=3D"paragraph"><p>Reported at:</p></div>
+<div class=3D"ulist"><ul>
+<li>
+<p>
+<a href=3D"https://lists.alioth.debian.org/pipermail/nut-upsuser/2007-Octob=
+er/003356.html">https://lists.alioth.debian.org/pipermail/nut-upsuser/2007-=
+October/003356.html</a>
+</p>
+</li>
+</ul></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<div id=3D"footer">
+<div id=3D"footer-text">
+Version nut:v2.8.5.2210-2210+g425175de1 ddl:v2.8.5-29-g73fa48cd42 web:v2.8.=
+5-132-ge4589889-master<br>
+Last updated 2026-12-20 14:51:35
+</div>
+<div id=3D"footer-badges">
+<a href=3D"https://github.com/networkupstools/nut">
+  <img style=3D"border:0;height:20" src=3D"https://img.shields.io/github/ch=
+ecks-status/networkupstools/nut/master" alt=3D"Latest GitHub checks status:=
+ master branch">
+</a>
+<!--
+<a href=3D"https://travis-ci.org/github/networkupstools/nut">
+  <img style=3D"border:0;height:20"
+    src=3D"https://api.travis-ci.org/networkupstools/nut.svg?branch=3Dmaste=
+r"
+    alt=3D"Latest Travis CI build status: master branch"/>
+</a>
+-->
+<a href=3D"https://ci.networkupstools.org/job/nut/job/nut/job/master/">
+  <img style=3D"border:0;height:20" src=3D"https://ci.networkupstools.org/b=
+uildStatus/icon?job=3Dnut%2Fnut%2Fmaster" alt=3D"Latest NUT CI build status=
+: master branch">
+</a>
+<a href=3D"https://build.opensuse.org/package/show/home:networkupstools:nut=
+-stable/nut">
+  <img style=3D"border:0;height:20" src=3D"https://build.opensuse.org/proje=
+cts/home:networkupstools:nut-stable/packages/nut/badge.svg?type=3Dpercent" =
+alt=3D"Latest OBS build status: master branch packaged for different Linux =
+distributions">
+</a>
+<!-- MacOS, maybe later Windows builds: -->
+<a href=3D"https://app.circleci.com/pipelines/github/networkupstools">
+  <img style=3D"border:0;height:20" src=3D"https://circleci.com/gh/networku=
+pstools/nut/tree/master.svg?style=3Dsvg" alt=3D"Latest Circle CI build stat=
+us: master branch">
+</a>
+<!-- Windows, maybe later MacOS builds: -->
+<a href=3D"https://ci.appveyor.com/project/nut-travis/nut/build/artifacts">
+  <img style=3D"border:0;height:20" src=3D"https://ci.appveyor.com/api/proj=
+ects/status/vrhkatid9hr7lq7r/branch/master?svg=3Dtrue&amp;failingText=3DWin=
+dows-FAIL&amp;passingText=3DWindows-OK&amp;pendingText-Windows-PENDING" alt=
+=3D"Latest AppVeyor build status (NUT for Windows iterations)">
+</a>
+<!--
+<a href=3D"https://ci.networkupstools.org/job/nut/job/nut/job/fightwarn/">
+  <img style=3D"border:0;height:20"
+    src=3D"https://ci.networkupstools.org/buildStatus/icon?job=3Dnut%2Fnut%=
+2Ffightwarn&subject=3DFightwarn%20Branch"
+    alt=3D"Latest NUT CI build status: fightwarn branch"/>
+</a>
+-->
+<!--
+<a href=3D"https://github.com/networkupstools/nut/releases">
+  <img style=3D"border:0;height:20"
+    src=3D"https://img.shields.io/github/v/release/networkupstools/nut"
+    alt=3D"Latest GitHub drafted NUT source release"/>
+</a>
+-->
+<a href=3D"https://github.com/networkupstools/nut/releases">
+  <img style=3D"border:0;height:20" src=3D"https://img.shields.io/github/v/=
+tag/networkupstools/nut?sort=3Dsemver" alt=3D"Latest Git-tagged NUT source =
+release">
+</a>
+<!-- Maintainer note: for the counter below to work, a git tag
+     is not sufficient -- a release must be drafted and published
+     at https://github.com/networkupstools/nut/releases
+     Counter URL may also be .../latest/BRANCHNAME -->
+<a href=3D"https://github.com/networkupstools/nut">
+  <img style=3D"border:0;height:20" src=3D"https://img.shields.io/github/co=
+mmits-since/networkupstools/nut/latest.svg" alt=3D"Commits on master branch=
+ since latest release on GitHub">
+</a>
+<!-- See also:
+ // https://web.archive.org/web/20200731075618/http://www.methods.co.nz/asc=
+iidoc/
+ // https://github.com/asciidoc-py/asciidoc-py
+ -->
+<a href=3D"https://asciidoc.org/">
+  <img style=3D"border:0;width:88px;height:31px" src=3D"https://networkupst=
+ools.org/images/asciidoc.png" alt=3D"Powered by AsciiDoc">
+</a>
+<a href=3D"https://validator.w3.org/check?uri=3Dreferer">
+  <img style=3D"border:0;width:88px;height:31px" src=3D"https://www.w3.org/=
+Icons/valid-xhtml11-blue" alt=3D"Valid XHTML 1.1">
+</a>
+<a href=3D"https://jigsaw.w3.org/css-validator/check?uri=3Dreferer">
+  <img style=3D"border:0;width:88px;height:31px" src=3D"https://jigsaw.w3.o=
+rg/css-validator/images/vcss-blue" alt=3D"Valid CSS!">
+</a>
+<a href=3D"https://www.gandi.net/">
+  <img style=3D"border:0;height:38px;" src=3D"https://networkupstools.org/i=
+mages/gandi-ar21.svg" alt=3D"DNS, redirection and related services Hoster">
+</a>
+<!--
+// FH web site defunct since ~Apr 2024
+<a href=3D"https://fosshost.org/">
+  <img style=3D"border:0;width:112px;height:38px;"
+       src=3D"../../images/ci/fosshost.org_Host_Light_38px.png"
+       alt=3D"Dedicated Hosting for NUT CI"/>
+</a>
+-->
+<a href=3D"https://www.digitalocean.com/?refcode=3Dd2fbf2b9e082&amp;utm_cam=
+paign=3DReferral_Invite&amp;utm_medium=3DReferral_Program&amp;utm_source=3D=
+badge">
+  <img style=3D"border:0;height:38px;" src=3D"https://opensource.nyc3.cdn.d=
+igitaloceanspaces.com/attribution/assets/PoweredByDO/DO_Powered_by_Badge_bl=
+ue.svg" alt=3D"Dedicated Hosting for NUT CI" width=3D"178" height=3D"38">
+</a>
+</div>
+</div>
+</div>
+</div>
+<!-- Google Analytics integration -->
+
+<!-- Assume this footer is at the end of the page (after main contents)?
+     Have a willing browser run the javascript to add permalinks: -->
+
+
+
+</body></html>
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://opensource.nyc3.cdn.digitaloceanspaces.com/attribution/assets/PoweredByDO/DO_Powered_by_Badge_blue.svg
+
+<?xml version=3D"1.0" encoding=3D"utf-8"?>
+<!-- Generator: Adobe Illustrator 19.0.0, SVG Export Plug-In . SVG Version:=
+ 6.00 Build 0)  -->
+<svg version=3D"1.1" id=3D"Layer_1" xmlns=3D"http://www.w3.org/2000/svg" xm=
+lns:xlink=3D"http://www.w3.org/1999/xlink" x=3D"0px" y=3D"0px"
+	 viewBox=3D"0 0 604 129" style=3D"enable-background:new 0 0 604 129;" xml:=
+space=3D"preserve">
+<style type=3D"text/css">
+	.st0{fill:#0080FF;}
+	.st1{fill-rule:evenodd;clip-rule:evenodd;fill:#0080FF;}
+</style>
+<g>
+	<g>
+		<g>
+			<path class=3D"st0" d=3D"M174.3,3c4.9,0,8.7,2.9,8.7,8.6c0,5.6-3.8,8.5-8.=
+7,8.5h-7.6v11.1h-3.5V3H174.3z M166.7,17.1h7.2
+				c3,0,5.6-1.8,5.6-5.5c0-3.8-2.5-5.5-5.6-5.5h-7.2V17.1z"/>
+			<path class=3D"st0" d=3D"M208.8,21.7c0,6.1-4.3,10-9.9,10c-5.6,0-9.9-3.9-=
+9.9-10c0-6.1,4.3-10,9.9-10
+				C204.5,11.7,208.8,15.6,208.8,21.7z M192.3,21.7c0,4.5,2.9,7.2,6.6,7.2c3.=
+7,0,6.6-2.7,6.6-7.2c0-4.5-2.9-7.1-6.6-7.1
+				C195.2,14.5,192.3,17.2,192.3,21.7z"/>
+			<path class=3D"st0" d=3D"M234.4,31.3l-5.2-13.8L224,31.3h-2.6L214.1,12h3.=
+6l5.2,14l5.2-14h2.3l5.3,14l5.2-14h3.5L237,31.3H234.4z"/>
+			<path class=3D"st0" d=3D"M253,22.9c0.2,3.7,2.6,5.9,6,5.9c2.8,0,4.8-1.3,5=
+.4-3.4l3.2,0.2c-0.8,3.5-4.1,6.1-8.6,6.1
+				c-5.5,0-9.6-3.7-9.6-10c0-6.3,4-10,9.5-10c5.5,0,8.8,3.7,8.8,9.4v1.8H253z=
+ M253,20.3h11.6c-0.1-3.4-2-5.7-5.6-5.7
+				C255.6,14.5,253.2,16.5,253,20.3z"/>
+			<path class=3D"st0" d=3D"M285.4,14.9c-3.4,0-5.6,2.3-5.6,5.3v11.1h-3.2V12=
+h3.2v2.9c0.7-1.6,2.5-3.1,5.7-3.1V14.9z"/>
+			<path class=3D"st0" d=3D"M294.7,22.9c0.2,3.7,2.6,5.9,6,5.9c2.8,0,4.8-1.3=
+,5.4-3.4l3.2,0.2c-0.8,3.5-4.1,6.1-8.6,6.1
+				c-5.5,0-9.6-3.7-9.6-10c0-6.3,4-10,9.5-10c5.5,0,8.8,3.7,8.8,9.4v1.8H294.=
+7z M294.7,20.3h11.6c-0.1-3.4-2-5.7-5.6-5.7
+				C297.4,14.5,294.9,16.5,294.7,20.3z"/>
+			<path class=3D"st0" d=3D"M333.1,31.3v-3.1c-1.1,2-3.6,3.5-6.8,3.5c-5.3,0-=
+9.3-3.8-9.3-10c0-6.2,4-10,9.3-10c3.2,0,5.6,1.4,6.6,3.2V2
+				h3.2v29.4H333.1z M320.3,21.7c0,4.6,2.8,7.2,6.5,7.2c3.6,0,6.2-2.2,6.2-6.=
+6v-1.1c0-4.3-2.6-6.6-6.2-6.6
+				C323.1,14.5,320.3,17.1,320.3,21.7z"/>
+			<path class=3D"st0" d=3D"M361.8,14.9c1.1-1.9,3.4-3.2,6.7-3.2c5.3,0,9.3,3=
+.8,9.3,10c0,6.2-4,10-9.3,10c-3.3,0-5.7-1.5-6.8-3.5v3.1
+				h-3.1V2h3.2V14.9z M361.9,21.1v1.1c0,4.4,2.6,6.6,6.2,6.6c3.7,0,6.5-2.5,6=
+.5-7.2c0-4.6-2.8-7.1-6.5-7.1
+				C364.5,14.5,361.9,16.8,361.9,21.1z"/>
+			<path class=3D"st0" d=3D"M386.3,40.9l4.6-10.7L383.2,12h3.6l5.8,14.5l5.8-=
+14.5h3.6l-12.2,28.9H386.3z"/>
+		</g>
+	</g>
+	<g id=3D"XMLID_2369_">
+		<g>
+			<g id=3D"XMLID_281_">
+				<g id=3D"XMLID_282_">
+					<g>
+						<g id=3D"XMLID_283_">
+							<g id=3D"XMLID_287_">
+								<path id=3D"XMLID_288_" class=3D"st0" d=3D"M64.4,127l0-24.2c25.6,0,=
+45.5-25.4,35.7-52.3c-3.6-10-11.6-17.9-21.6-21.6
+									c-27-9.8-52.3,10-52.3,35.7c0,0,0,0,0,0L2,64.7C2,23.8,41.5-8,84.3,5=
+.4c18.7,5.8,33.6,20.7,39.4,39.4
+									C137,87.6,105.2,127,64.4,127z"/>
+							</g>
+							<polygon id=3D"XMLID_286_" class=3D"st1" points=3D"64.4,102.9 40.4,1=
+02.9 40.4,78.9 40.4,78.9 64.4,78.9 64.4,78.9 							"/>
+							<polygon id=3D"XMLID_285_" class=3D"st1" points=3D"40.3,121.5 21.8,1=
+21.5 21.8,121.5 21.8,102.9 40.4,102.9 40.4,121.5 							"/>
+							<path id=3D"XMLID_284_" class=3D"st1" d=3D"M21.9,102.9H6.3c0,0,0,0,0=
+,0V87.4c0,0,0,0,0,0h15.5c0,0,0,0,0,0V102.9z"/>
+						</g>
+					</g>
+				</g>
+			</g>
+			<g id=3D"XMLID_254_">
+				<path id=3D"XMLID_278_" class=3D"st0" d=3D"M200.9,52.4c-5.5-3.8-12.4-5.=
+8-20.5-5.8h-17.5v55.5h17.5c8,0,14.9-2.1,20.5-6.1
+					c3-2.1,5.4-5.1,7.1-8.9c1.7-3.7,2.5-8.2,2.5-13.1c0-4.9-0.8-9.3-2.5-13C2=
+06.3,57.4,203.9,54.4,200.9,52.4z M173.1,56h5.5
+					c6.1,0,11.1,1.2,15,3.6c4.2,2.6,6.4,7.4,6.4,14.4c0,7.2-2.2,12.3-6.4,15.=
+1h0c-3.7,2.4-8.7,3.6-14.9,3.6h-5.6V56z"/>
+				<path id=3D"XMLID_277_" class=3D"st0" d=3D"M222.6,45.9c-1.7,0-3.1,0.6-4=
+.3,1.8c-1.2,1.1-1.8,2.6-1.8,4.2c0,1.7,0.6,3.1,1.8,4.3
+					c1.2,1.2,2.6,1.8,4.3,1.8c1.7,0,3.1-0.6,4.3-1.8c1.2-1.2,1.8-2.6,1.8-4.3=
+c0-1.7-0.6-3.1-1.8-4.2
+					C225.7,46.5,224.3,45.9,222.6,45.9z"/>
+				<rect id=3D"XMLID_276_" x=3D"217.6" y=3D"63" class=3D"st0" width=3D"9.8=
+" height=3D"39.1"/>
+				<path id=3D"XMLID_273_" class=3D"st0" d=3D"M263.2,66.3c-3-2.6-6.3-4.2-9=
+.9-4.2c-5.4,0-9.9,1.9-13.4,5.6c-3.5,3.7-5.3,8.4-5.3,14.1
+					c0,5.5,1.8,10.2,5.2,14c3.5,3.7,8,5.5,13.5,5.5c3.8,0,7.1-1.1,9.7-3.1V99=
+c0,3.2-0.9,5.8-2.6,7.5c-1.7,1.7-4.1,2.6-7.1,2.6
+					c-4.5,0-7.4-1.8-10.9-6.5l-6.7,6.4l0.2,0.3c1.4,2,3.7,4,6.6,5.9c2.9,1.9,=
+6.6,2.8,10.9,2.8c5.8,0,10.6-1.8,14.1-5.4
+					c3.5-3.6,5.3-8.4,5.3-14.2V63h-9.7V66.3z M260.6,89.4c-1.7,2-3.9,2.9-6.8=
+,2.9c-2.8,0-5-0.9-6.7-2.9c-1.7-1.9-2.5-4.5-2.5-7.7
+					c0-3.2,0.9-5.8,2.5-7.7c1.7-1.9,3.9-2.9,6.7-2.9c2.8,0,5,1,6.8,2.9c1.7,2=
+,2.6,4.6,2.6,7.7C263.2,84.9,262.3,87.5,260.6,89.4z"/>
+				<rect id=3D"XMLID_272_" x=3D"281.3" y=3D"63" class=3D"st0" width=3D"9.8=
+" height=3D"39.1"/>
+				<path id=3D"XMLID_271_" class=3D"st0" d=3D"M286.3,45.9c-1.7,0-3.1,0.6-4=
+.3,1.8c-1.2,1.1-1.8,2.6-1.8,4.2c0,1.7,0.6,3.1,1.8,4.3
+					c1.2,1.2,2.6,1.8,4.3,1.8c1.7,0,3.1-0.6,4.3-1.8c1.2-1.2,1.8-2.6,1.8-4.3=
+c0-1.7-0.6-3.1-1.8-4.2C289.4,46.5,288,45.9,286.3,45.9
+					z"/>
+				<path id=3D"XMLID_270_" class=3D"st0" d=3D"M312.7,52.5H303V63h-5.6v9h5.=
+6v16.2c0,5.1,1,8.7,3,10.8c2,2.1,5.6,3.2,10.6,3.2
+					c1.6,0,3.2-0.1,4.8-0.2l0.4,0v-9l-3.4,0.2c-2.3,0-3.9-0.4-4.7-1.2c-0.8-0=
+.8-1.1-2.6-1.1-5.2V72h9.2v-9h-9.2V52.5z"/>
+				<rect id=3D"XMLID_269_" x=3D"368" y=3D"46.6" class=3D"st0" width=3D"9.8=
+" height=3D"55.5"/>
+				<path id=3D"XMLID_268_" class=3D"st0" d=3D"M477.3,88.2c-1.8,2-3.6,3.7-4=
+.9,4.6v0c-1.4,0.9-3.1,1.3-5.1,1.3c-2.9,0-5.2-1.1-7.1-3.2
+					c-1.9-2.2-2.8-4.9-2.8-8.3s0.9-6.1,2.8-8.2c1.9-2.2,4.2-3.2,7.1-3.2c3.2,=
+0,6.5,2,9.4,5.4l6.5-6.2l0,0c-4.2-5.5-9.7-8.1-16.1-8.1
+					c-5.4,0-10.1,2-13.9,5.8c-3.8,3.9-5.7,8.8-5.7,14.6s1.9,10.7,5.7,14.6c3.=
+8,3.9,8.5,5.9,13.9,5.9c7.1,0,12.9-3.1,16.8-8.7
+					L477.3,88.2z"/>
+				<path id=3D"XMLID_265_" class=3D"st0" d=3D"M517.7,68.5c-1.4-1.9-3.3-3.5=
+-5.7-4.7c-2.3-1.1-5.1-1.7-8.1-1.7c-5.5,0-10,2-13.4,6
+					c-3.3,4-4.9,8.9-4.9,14.7c0,5.9,1.8,10.8,5.4,14.6c3.6,3.7,8.4,5.6,14.2,=
+5.6c6.6,0,12.1-2.7,16.2-8l0.2-0.3l-6.4-6.2l0,0
+					c-0.6,0.7-1.4,1.5-2.2,2.3c-1,0.9-1.9,1.6-2.9,2.1c-1.5,0.7-3.1,1.1-5,1.=
+1c-2.7,0-5-0.8-6.7-2.4c-1.6-1.5-2.6-3.5-2.8-5.9h26.1
+					l0.1-3.6c0-2.5-0.3-5-1-7.3C520.1,72.6,519.1,70.4,517.7,68.5z M496.2,77=
+.7c0.5-1.9,1.3-3.4,2.6-4.6c1.3-1.3,3.1-2,5.2-2
+					c2.4,0,4.2,0.7,5.5,2c1.2,1.2,1.8,2.8,2,4.6H496.2z"/>
+				<path id=3D"XMLID_262_" class=3D"st0" d=3D"M555.5,66L555.5,66c-3-2.5-7.=
+1-3.8-12.3-3.8c-3.3,0-6.3,0.7-9.1,2.1
+					c-2.6,1.3-5.1,3.5-6.7,6.3l0.1,0.1l6.3,6c2.6-4.1,5.5-5.6,9.3-5.6c2.1,0,=
+3.8,0.6,5.1,1.6c1.3,1.1,1.9,2.5,1.9,4.2v1.9
+					c-2.4-0.7-4.9-1.1-7.2-1.1c-4.9,0-8.9,1.2-11.8,3.4c-3,2.3-4.5,5.6-4.5,9=
+.8c0,3.7,1.3,6.7,3.8,8.9c2.6,2.1,5.8,3.2,9.5,3.2
+					c3.7,0,7.3-1.5,10.4-4.1v3.2h9.7V77C560,72.2,558.5,68.5,555.5,66z M538,=
+87.2c1.1-0.8,2.7-1.2,4.7-1.2c2.4,0,4.9,0.5,7.5,1.4
+					v3.8c-2.1,2-5,3-8.5,3c-1.7,0-3-0.4-3.9-1.1c-0.9-0.7-1.3-1.7-1.3-2.8C53=
+6.4,89,536.9,88,538,87.2z"/>
+				<path id=3D"XMLID_261_" class=3D"st0" d=3D"M597.9,66.7c-2.7-3.1-6.6-4.6=
+-11.5-4.6c-3.9,0-7.1,1.1-9.4,3.3V63h-9.7v39.1h9.8V80.6
+					c0-3,0.7-5.3,2.1-7c1.4-1.7,3.3-2.5,5.8-2.5c2.2,0,3.9,0.7,5.2,2.2c1.3,1=
+.5,1.9,3.6,1.9,6.2v22.7h9.8V79.5
+					C602,74.1,600.6,69.8,597.9,66.7z"/>
+				<path id=3D"XMLID_258_" class=3D"st0" d=3D"M355.6,66L355.6,66c-3-2.5-7.=
+1-3.8-12.3-3.8c-3.3,0-6.3,0.7-9.1,2.1
+					c-2.6,1.3-5.1,3.5-6.7,6.3l0.1,0.1l6.3,6c2.6-4.1,5.5-5.6,9.3-5.6c2.1,0,=
+3.8,0.6,5.1,1.6c1.3,1.1,1.9,2.5,1.9,4.2v1.9
+					c-2.4-0.7-4.9-1.1-7.2-1.1c-4.9,0-8.9,1.2-11.8,3.4c-3,2.3-4.5,5.6-4.5,9=
+.8c0,3.7,1.3,6.7,3.8,8.9c2.6,2.1,5.8,3.2,9.5,3.2
+					c3.7,0,7.3-1.5,10.4-4.1v3.2h9.7V77C360.2,72.2,358.7,68.5,355.6,66z M33=
+8.2,87.2c1.1-0.8,2.7-1.2,4.7-1.2
+					c2.4,0,4.9,0.5,7.5,1.4v3.8c-2.1,2-5,3-8.5,3c-1.7,0-3-0.4-3.9-1.1c-0.9-=
+0.7-1.3-1.7-1.3-2.8C336.6,89,337.1,88,338.2,87.2z"/>
+				<path id=3D"XMLID_255_" class=3D"st0" d=3D"M413.6,103c-15.8,0-28.6-12.8=
+-28.6-28.6s12.8-28.6,28.6-28.6s28.6,12.8,28.6,28.6
+					S429.4,103,413.6,103z M413.6,55.8c-10.2,0-18.5,8.3-18.5,18.5s8.3,18.5,=
+18.5,18.5s18.5-8.3,18.5-18.5S423.8,55.8,413.6,55.8z"
+					/>
+			</g>
+		</g>
+	</g>
+</g>
+</svg>
+
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://networkupstools.org/images/gandi-ar21.svg
+
+<svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"120" height=3D"60"><path=
+ d=3D"M39.337 30.257c-1.56 0-1.863-1.132-1.863-2.945 0-2.215.856-3.07 1.938=
+-3.07 1.208 0 1.837.78 1.837 2.618 0 2.2-.58 3.398-1.912 3.398zm-1.007 4.90=
+8c.15.025.302.05.478.05 2.215.15 2.87.478 2.87 1.6 0 .88-.78 1.937-2.567 1.=
+937-1.7 0-2.114-.63-2.114-1.434s.604-1.636 1.334-2.165zm2.417-12.233a4.99 4=
+.99 0 0 0-1.259-.201c-2.466 0-4.178 1.384-4.178 4.732 0 1.6.378 2.995 1.535=
+ 3.75-.73.604-1.56 1.636-1.586 2.3s.554 1.107 1.5 1.385c-1.057.704-1.888 1.=
+7-1.888 2.92 0 1.3.655 2.87 4.052 2.87 3.347 0 4.807-1.964 4.807-4.128 0-1.=
+988-1.5-2.718-3.12-2.944-1.888-.252-3.172-.327-3.172-.755 0-.353.327-.78.65=
+4-1.133.328.075.705.1 1.133.1 2.92 0 4.077-1.737 4.077-4.404 0-1.26-.378-2.=
+215-.982-2.844.353.076.655.126.93.126.428 0 .705-.252.705-.805 0-.453-.1-.7=
+8-.2-.957h-3.02zM25.827 20.6a1.98 1.98 0 0 0-2.757.471c-.775 1.095-1.632 1.=
+907-2.608 2.468l-.273.15-.258.126c-.9.422-1.926.644-3.1.68-1.173-.035-2.2-.=
+257-3.1-.68-1.2-.556-2.227-1.453-3.14-2.743a1.98 1.98 0 0 0-2.756-.471 1.98=
+ 1.98 0 0 0-.472 2.756c1.304 1.842 2.887 3.204 4.706 4.046a11 11 0 0 0 1.09=
+5.437c-1.545 1.116-3.215 2.68-4.015 4.822-.83 2.224-.82 4.633.03 6.782.815 =
+2.062 2.322 3.738 4.246 4.722 2.143 1.096 4.87 1.098 7.297.005 2.546-1.146 =
+4.207-3.244 4.443-5.614.248-2.494-.948-4.715-3.047-5.657-2.174-.976-4.627-.=
+28-6.248 1.775a1.98 1.98 0 0 0 .327 2.778 1.98 1.98 0 0 0 2.778-.327c.482-.=
+6 1.037-.835 1.523-.617.414.186.824.72.73 1.658-.093.93-.9 1.85-2.13 2.398-=
+1.32.594-2.806.625-3.874.08S13.317 39.167 12.857 38c-.346-.875-.627-2.27-.0=
+02-3.945.47-1.256 1.65-2.44 3.72-3.728l2.73-1.55 2.92-1.684c1.555-.85 2.923=
+-2.102 4.074-3.728a1.98 1.98 0 0 0-.472-2.756zM50.96 33.958c-.226.25-.856.4=
+03-1.36.403-.98 0-1.6-.1-1.6-2.266 0-2.215.855-2.567 1.863-2.567.352 0 .856=
+.05 1.183.227l-.076 4.203zm-.453-11.226c-2.34 0-4.028.327-4.405.604-.176.12=
+6-.226.377-.226.655 0 .176.025.88.277 1.3.78-.353 2.416-.58 3.55-.58.78 0 1=
+.334.302 1.334 1.485v2.114c-.504-.25-1.284-.327-1.913-.327-1.6 0-3.272.63-3=
+.272 4.128 0 3.826 1.762 3.977 3.6 3.95 1.636 0 2.82-.403 3.5-.83l.15-7.98V=
+25.8c0-2.265-.956-3.07-2.593-3.07zm-34.732-5.844a1.33 1.33 0 0 1 .948-.393 =
+1.33 1.33 0 0 1 .948.393 1.35 1.35 0 0 1 .393.948 1.33 1.33 0 0 1-1.341 1.3=
+41 1.33 1.33 0 0 1-.948-.393 1.35 1.35 0 0 1-.393-.95 1.33 1.33 0 0 1 .393-=
+.948zm.948 5.513c1.22 0 2.366-.475 3.228-1.337s1.337-2.008 1.337-3.227-.475=
+-2.365-1.337-3.228a4.53 4.53 0 0 0-3.228-1.337 4.53 4.53 0 0 0-3.227 1.337c=
+-.862.862-1.337 2.008-1.337 3.227a4.53 4.53 0 0 0 1.337 3.227 4.54 4.54 0 0=
+ 0 3.227 1.337zm66.984 10.626c-.906 0-1.4.68-1.4 1.46 0 .88.352 1.435 1.4 1=
+.435.88 0 1.4-.654 1.4-1.435 0-.88-.378-1.46-1.4-1.46zm8.45-10.294c-1.36 0-=
+3.17.377-4.154.83v12.132c2.1 0 2.04 0 2.04-.427v-10.27c.553-.352 1.333-.478=
+ 1.887-.478 1.334 0 1.485.755 1.485 2.743v8.432c2.14 0 2.114 0 2.114-.427v-=
+7.904c0-3.474-.328-4.63-3.373-4.63zM78.35 17.27c-.805 0-1.158.604-1.158 1.5=
+-.025 1.183.378 1.56 1.032 1.586.755 0 1.133-.604 1.158-1.636 0-1.057-.252-=
+1.46-1.032-1.46zM63.588 27.363c0-3.474-.327-4.63-3.372-4.63-1.36 0-3.172.37=
+7-4.153.83v12.132c2.1 0 2.04 0 2.04-.427v-10.27c.553-.352 1.334-.478 1.888-=
+.478 1.334 0 1.485.755 1.485 2.743v8.432c2.14 0 2.114 0 2.114-.427v-7.904zm=
+40.116 1.283c-.88.252-2.44.302-3.423.277.15-3.5 1.082-4.405 2.114-4.405 1.0=
+82 0 1.4.755 1.434 2.567 0 .478-.025 1.107-.126 1.56zm2.115-1.787c0-2.693-1=
+.082-4.128-3.197-4.128-2.24 0-4.455.78-4.455 7.325 0 5.134 1.687 6.015 4.02=
+8 6.015 1.888 0 3.473-.604 3.473-.956 0-.554-.05-1.435-.176-1.812a6.17 6.17=
+ 0 0 1-3.07.78c-1.36 0-2.064-.453-2.14-3.5 1.207 0 3.523-.05 5.26-.403.2-.9=
+06.277-2.2.277-3.322zm-33.905 6.998c-.403.277-.932.377-1.486.377-1.183 0-1.=
+887-.554-1.887-4.606 0-4.128 1.107-5.1 2.214-5.1.528 0 .83.075 1.158.327v9z=
+m0-15.73v5.1c-.428-.302-1.007-.504-1.788-.504-2.164 0-3.876 2.14-3.876 7.12=
+3 0 5.462 1.712 6.217 4.103 6.217 1.56 0 2.744-.252 3.6-.755V17.194c-1.66 0=
+-2.038 0-2.038.932zm5.304 5.915v11.654c2.064 0 2.1 0 2.1-.427V23.1c-1.66 0-=
+2.1 0-2.1.93zm35.188 10.295c-.905 0-.905-.906-.905-1.988v-7.48h2.164c.403 0=
+ .403-.176.403-1.762H111.5v-4.53c-1.66 0-2.038 0-2.038.705v3.825h-1.284c-.4=
+28 0-.453.202-.453 1.762h1.737v7.25c0 2.265 0 3.977 2.4 3.977.982 0 2.165-.=
+202 2.165-.806 0-.503-.076-1.057-.152-1.334-.528.226-.755.377-1.46.377" fil=
+l=3D"#231f20"/></svg>
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://www.w3.org/Icons/valid-xhtml11-blue
+
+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
+
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://networkupstools.org/images/asciidoc.png
+
+iVBORw0KGgoAAAANSUhEUgAAAFgAAAAfCAMAAABUFvrSAAAAAXNSR0IArs4c6QAAAjRQTFRFAAAA
+CwsLCQ4QBxATCxMWChUZDBoeExMTERcaEhgaGhoaDRwhFB8jGB8hDyAmECEnFCMpFykuFi00GCow
+GzA3HDM7IyMjICsvKSkpIy4xKS4wJDE2JzU5KDc7KDg+NjY2Njc4Ojo6HTdAHThBIjxEIT5IKzxB
+MD9EI0FKJkVQJ0hSKUlULE5ZLlFcMkFGMURKNUhPN0xSOk9WOlBXPVRbMlZiM1hkN1xpOFdiOFhi
+OV5qPmFtPmVyQ0NDS0tLQFdfVFRUW1tbRF1lSWRtRmdxQGh1RW57S2lyR3B+SHJ/UW94U3F7YmJi
+enp6SnSBTnmGT3qIVnaBU32KWnyHXH+KVoCOXIGNV4KQWYORXYiWX4qYYYaSZYqXY42bZpGeapKf
+bJWibpimcJqncpyqfZqmfJyod6CufaOve6Sx3YZ+44R77oJ26oR584F0+YByhISEioqKjZefkpKS
+lJWcn5OXnJSZmpqag5mjipegi5ihkZiggqGtgam2hq67iK+8irG9r4+RpZKVopidrJGTtI+Puo2M
+sI+Qt5qco6KjoKOqrKysv6eps6+0srKyu7u7jrTAkLbClbrGm7/KnsDMocPOp8fSp8jSq8rUsM3X
+s8/ZtdHauNPcv9jgxoqHwoyJy4qFzJKOwJeWyJORzZ6c1oeA04iC2oqD6YqBw8PDycnJ29vbxNvj
+yd7mzODnz+Lp1Obr1+jt2urv3evw5OTk6urq4u7y5fD06vP27vX49PT08ff5/v7+1xYSZwAAAAFi
+S0dEAIgFHUgAAAAJcEhZcwAACxMAAAsTAQCanBgAAAAHdElNRQfZCBEPCBof16gzAAAEVElEQVRI
+x61VXU8bRxS925BaMVVY7Ca16yAEJRQaO5sPYtLERf6IHBuICykkbPnw7o5k+S2IB94MEk/UkkOx
+gVThD4CTBlo7NMv9c52Z3fWubYRQm4Nn9874zJkzd+4Y+Pjp9NM/Jzac8X/E8Z9vy3n4++Tk41/H
+x0cNOMILoY3/4f1+uaDCh6Oj9+/2Pyf+2Cvnl6Zg/93+m92dSvlcVBxPZ9DKoNgub2/ll36OwFu6
+wO/r64VCYZ0/LwrGBSiYz7U1+5t8Tn0ZCcMbppunyLEHMOQvCoPaOiGnypnRIOztblPdXI4QQh8A
+uRxr54OYb8YkDj5hf0RT5NToD7C3w4WJAQCrmZHxafTtJ38BsQOrEXVpLhXmwmuGYYdwk2pTv5Xi
+NMM/RKXCyfAt2KtQx5au1rI6gG3SFm7ErGktu+SOuTBPBXE4bsqIY4vEdkzIGY7NdbjjB6awcXZ8
+dY1o/E1Z3IzGh7hLjY8ZljUztXafkYjhWI40HFu5+F8wdFkqIq05TkiSlDhzUlyS4mZjiP+iteua
+hqlwxkjFmpVjxYWILsU8SMccunFEMBtDbcM3fdb6muPwKqzcjLHxSTpnMn3mNpuFEU/Hxu3FNYcN
+1SlsOvaXsIglPwtn7kvxeRZkE3dGZqwiA0McBN8m6u4sVZy4d2+ciyqJuyMzLNLscrMuiCIguhEF
+lWj+5RpWn/VoZKLvAGsr36gOxyBJgx3wGl/9SF5cL+l68Tp1YPD8qiVs3TxueCKGJShibIJIq3y7
+r0YWfDoLSgGnMHMa+AkPhay7zhPuVkxeMdDk2KqKQAkn/ZNUhYCOvUIUa0BXKNLAFjWFyYyAOtxf
+wQO3+xBX7t62eAr9DVJeNhxzZUXQ0SW5WC6ghpsxgaW0ir5AI7cO4SzvVLH3ypU+rHLeDUbLsqow
+hBuHNx0zDzw6DTG6x2qvFKfWhQVWv23CLqzzzvy8wIYtHq8Ky7GZip6iKbzZkwDoq6EeTdCpQral
+3IxUjOEBl8tmWVKAZ8G6eZZjQ1hlmaCbcaEu0LXBtcwm1NB3lmMt8BqfdbBUzL/gqbB47EdokQvv
+VrYLebaB6SitCXpboYRRyouKY/TwYBU3btNDEZrL7fveItZdcaCH5/v2EFdt3pJKhWdZVeyUt+h/
+KVVRB37DaEBRVH8UN8EsNxg0yqgKbTdPH4OFO0a51d3SoO/U4MmKsihPRULDUN4qEGXxV3lO0Ovw
+VJblp0JdFzo26lhbFqTn0HeI9aKvRVivrvrgiTwLPn5B4HmDRwXmZpOjwSFYzyvyVCaTecSKJZ1O
+Z5Is+IKX2FfJ9EPjIj+GNjykZHP4UdriRVKpZDJCdfuBLE5FHj8IhUJeURwIMQx0id7QzW7RO8R6
+wRui92Yw5BFFT0Ds9tC3KHZ1e4aDnBsc6O42ZgWvid7veBC8NdTv8YCcCg/3X/NcCN5zhmjwtRl2
+dXV2XoVUeMhz9cvLnxWXLl3u/BfTpce/IoNJcAAAAABJRU5ErkJggg==
+
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://img.shields.io/github/commits-since/networkupstools/nut/latest.svg
+
+<svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"164" height=3D"20" role=
+=3D"img" aria-label=3D"commits since v2.8.5: 2.2k"><title>commits since v2.=
+8.5: 2.2k</title><filter id=3D"blur"><feGaussianBlur stdDeviation=3D"16"/><=
+/filter><linearGradient id=3D"s" x2=3D"0" y2=3D"100%"><stop offset=3D"0" st=
+op-color=3D"#bbb" stop-opacity=3D".1"/><stop offset=3D"1" stop-opacity=3D".=
+1"/></linearGradient><clipPath id=3D"r"><rect width=3D"164" height=3D"20" r=
+x=3D"3"/></clipPath><g clip-path=3D"url(#r)"><rect width=3D"129" height=3D"=
+20" fill=3D"#555"/><rect x=3D"129" width=3D"35" height=3D"20" fill=3D"#007e=
+c6"/><rect width=3D"164" height=3D"20" fill=3D"url(#s)"/></g><g fill=3D"#ff=
+f" text-anchor=3D"middle" font-family=3D"Verdana,Geneva,DejaVu Sans,sans-se=
+rif" text-rendering=3D"geometricPrecision" font-size=3D"110"><g transform=
+=3D"scale(.1)"><g aria-hidden=3D"true" fill=3D"#010101"><text x=3D"655" y=
+=3D"150" fill-opacity=3D".8" filter=3D"url(#blur)" textLength=3D"1190">comm=
+its since v2.8.5</text><text x=3D"655" y=3D"150" fill-opacity=3D".3" textLe=
+ngth=3D"1190">commits since v2.8.5</text></g><text x=3D"655" y=3D"140" text=
+Length=3D"1190">commits since v2.8.5</text></g><g transform=3D"scale(.1)"><=
+g aria-hidden=3D"true" fill=3D"#010101"><text x=3D"1455" y=3D"150" fill-opa=
+city=3D".8" filter=3D"url(#blur)" textLength=3D"250">2.2k</text><text x=3D"=
+1455" y=3D"150" fill-opacity=3D".3" textLength=3D"250">2.2k</text></g><text=
+ x=3D"1455" y=3D"140" textLength=3D"250">2.2k</text></g></g></svg>
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://img.shields.io/github/v/tag/networkupstools/nut?sort=semver
+
+<svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"72" height=3D"20" role=
+=3D"img" aria-label=3D"tag: v2.8.5"><title>tag: v2.8.5</title><filter id=3D=
+"blur"><feGaussianBlur stdDeviation=3D"16"/></filter><linearGradient id=3D"=
+s" x2=3D"0" y2=3D"100%"><stop offset=3D"0" stop-color=3D"#bbb" stop-opacity=
+=3D".1"/><stop offset=3D"1" stop-opacity=3D".1"/></linearGradient><clipPath=
+ id=3D"r"><rect width=3D"72" height=3D"20" rx=3D"3"/></clipPath><g clip-pat=
+h=3D"url(#r)"><rect width=3D"27" height=3D"20" fill=3D"#555"/><rect x=3D"27=
+" width=3D"45" height=3D"20" fill=3D"#007ec6"/><rect width=3D"72" height=3D=
+"20" fill=3D"url(#s)"/></g><g fill=3D"#fff" text-anchor=3D"middle" font-fam=
+ily=3D"Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering=3D"geometricPr=
+ecision" font-size=3D"110"><g transform=3D"scale(.1)"><g aria-hidden=3D"tru=
+e" fill=3D"#010101"><text x=3D"145" y=3D"150" fill-opacity=3D".8" filter=3D=
+"url(#blur)" textLength=3D"170">tag</text><text x=3D"145" y=3D"150" fill-op=
+acity=3D".3" textLength=3D"170">tag</text></g><text x=3D"145" y=3D"140" tex=
+tLength=3D"170">tag</text></g><g transform=3D"scale(.1)"><g aria-hidden=3D"=
+true" fill=3D"#010101"><text x=3D"485" y=3D"150" fill-opacity=3D".8" filter=
+=3D"url(#blur)" textLength=3D"350">v2.8.5</text><text x=3D"485" y=3D"150" f=
+ill-opacity=3D".3" textLength=3D"350">v2.8.5</text></g><text x=3D"485" y=3D=
+"140" textLength=3D"350">v2.8.5</text></g></g></svg>
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://ci.appveyor.com/api/projects/status/vrhkatid9hr7lq7r/branch/master?svg=true&failingText=Windows-FAIL&passingText=Windows-OK&pendingText-Windows-PENDING
+
+<svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"105" height=3D"20" style=
+=3D"shape-rendering:geometricPrecision; image-rendering:optimizeQuality; fi=
+ll-rule:evenodd; clip-rule:evenodd">
+  <linearGradient id=3D"b" x2=3D"0" y2=3D"100%">
+    <stop offset=3D"0" stop-color=3D"#bbb" stop-opacity=3D".1"/>
+    <stop offset=3D"1" stop-opacity=3D".1"/>
+  </linearGradient>
+  <mask id=3D"a">
+    <rect width=3D"105" height=3D"20" rx=3D"3" fill=3D"#fff"/>
+  </mask>
+  <g mask=3D"url(#a)">
+    <path fill=3D"#555" d=3D"M0 0h22v20H0z"/>
+    <path fill=3D"#4c1" d=3D"M22 0h83v20H22z"/>
+    <path fill=3D"url(#b)" d=3D"M0 0h105v20H0z"/>
+  </g>
+  <g transform=3D"matrix(0.045,0,0,0.045,0,1.0227272)">
+    <path fill=3D"#ccc" d=3D"M242 48c86,0 155,69 155,154 0,86 -69,155 -155,=
+155 -85,0 -154,-69 -154,-155 0,-85 69,-154 154,-154zm38 184c-17,22 -48,26 -=
+69,9 -21,-16 -24,-47 -7,-69 18,-21 49,-25 70,-9 21,17 24,48 6,69zm-82 101l5=
+9 -57c-22,5 -45,1 -63,-14 -21,-16 -30,-43 -27,-68l-53 58c0,0 -7,-13 -9,-37l=
+93 -73c28,-20 66,-21 93,0 30,24 36,68 14,101l-68 97c-10,0 -30,-3 -39,-7z"/>
+  </g>
+  <g fill=3D"#fff" font-family=3D"DejaVu Sans,Verdana,Geneva,sans-serif" fo=
+nt-size=3D"11">
+
+    <text x=3D"28" y=3D"15" fill=3D"#010101" fill-opacity=3D".3">Windows-OK=
+</text>
+    <text x=3D"28" y=3D"14">Windows-OK</text>
+  </g>
+</svg>
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://circleci.com/gh/networkupstools/nut/tree/master.svg?style=svg
+
+<svg width=3D"83" height=3D"20" xmlns=3D"http://www.w3.org/2000/svg" xmlns:=
+xlink=3D"http://www.w3.org/1999/xlink"><defs><path d=3D"M8.21 9.125l-.423.4=
+49a.288.288 0 0 1-.424 0l-.424-.449-.851-.9a.33.33 0 0 1 0-.45l.424-.448a.2=
+88.288 0 0 1 .424 0l.637.675 1.489-1.576a.288.288 0 0 1 .424 0l.424.449c.12=
+.124.12.325.003.449L8.21 9.125zM7.9 1.333c3.737 0 6.767 2.985 6.767 6.667s-=
+3.03 6.667-6.767 6.667c-3.155 0-5.802-2.124-6.554-5a.238.238 0 0 1-.013-.08=
+.32.32 0 0 1 .323-.318h2.729a.323.323 0 0 1 .297.197A3.552 3.552 0 0 0 7.9 =
+11.491c1.955 0 3.543-1.562 3.543-3.491 0-1.926-1.585-3.49-3.543-3.49-1.426 =
+0-2.654.83-3.218 2.024l-.006.012a.323.323 0 0 1-.291.185H1.656a.32.32 0 0 1=
+-.323-.317c0-.028.007-.056.013-.08.752-2.877 3.402-5 6.554-5z" id=3D"a"/></=
+defs><g fill=3D"none" fill-rule=3D"evenodd"><path d=3D"M4 0h76a3 3 0 0 1 3 =
+3v14a3 3 0 0 1-3 3H4a4 4 0 0 1-4-4V4a4 4 0 0 1 4-4z" fill=3D"#239922"/><g t=
+ransform=3D"translate(5 2)"><path d=3D"M0 0h16v16H0z"/><mask id=3D"b" fill=
+=3D"#fff"><use xlink:href=3D"#a"/></mask><use fill=3D"#51BD88" xlink:href=
+=3D"#a"/><g mask=3D"url(#b)" fill=3D"#FFF"><path d=3D"M0 0h16v16H0z"/></g><=
+/g><path d=3D"M27.94 11.493V15h-2.051V5.047h3.882c.748 0 1.405.137 1.973.41=
+a3.022 3.022 0 0 1 1.309 1.166c.305.503.458 1.076.458 1.719 0 .975-.334 1.7=
+44-1.002 2.307-.667.563-1.591.844-2.772.844H27.94zm0-1.661h1.831c.543 0 .95=
+6-.128 1.241-.383.285-.255.427-.62.427-1.094 0-.487-.143-.881-.43-1.182-.28=
+7-.3-.684-.456-1.19-.465h-1.88v3.124zm11.562 3.117h-3.596L35.223 15h-2.181l=
+3.705-9.953h1.9L42.373 15h-2.18l-.691-2.05zm-3.042-1.66h2.488l-1.25-3.726-1=
+.238 3.725zm12.184 1.1c0-.388-.136-.685-.41-.892-.273-.208-.765-.427-1.476-=
+.657-.711-.23-1.274-.457-1.689-.68-1.13-.61-1.695-1.433-1.695-2.468 0-.537.=
+152-1.017.455-1.439.303-.421.738-.75 1.305-.987.568-.237 1.205-.356 1.91-.3=
+56.712 0 1.345.129 1.901.386.556.258.988.621 1.296 1.09.307.47.461 1.003.46=
+1 1.6h-2.05c0-.455-.144-.81-.431-1.063-.287-.253-.69-.38-1.21-.38-.502 0-.8=
+91.107-1.17.319a1.003 1.003 0 0 0-.416.837c0 .324.163.595.489.814.325.218.8=
+05.424 1.439.615 1.166.35 2.016.786 2.55 1.306.533.52.8 1.166.8 1.941 0 .86=
+1-.327 1.537-.978 2.027-.652.49-1.53.735-2.632.735-.766 0-1.463-.14-2.092-.=
+42-.629-.281-1.109-.665-1.439-1.153-.33-.487-.496-1.052-.496-1.695h2.058c0 =
+1.098.656 1.648 1.969 1.648.487 0 .868-.1 1.141-.298.274-.198.41-.475.41-.8=
+3zm8.788 0c0-.388-.137-.685-.41-.892-.274-.208-.766-.427-1.477-.657-.711-.2=
+3-1.274-.457-1.689-.68-1.13-.61-1.695-1.433-1.695-2.468 0-.537.152-1.017.45=
+5-1.439.303-.421.738-.75 1.305-.987.568-.237 1.205-.356 1.911-.356.71 0 1.3=
+44.129 1.9.386.556.258.988.621 1.296 1.09.307.47.461 1.003.461 1.6h-2.05c0-=
+.455-.144-.81-.431-1.063-.287-.253-.69-.38-1.21-.38-.502 0-.891.107-1.17.31=
+9a1.003 1.003 0 0 0-.416.837c0 .324.163.595.489.814.325.218.805.424 1.439.6=
+15 1.166.35 2.016.786 2.55 1.306.533.52.8 1.166.8 1.941 0 .861-.327 1.537-.=
+978 2.027-.652.49-1.53.735-2.632.735-.766 0-1.463-.14-2.092-.42-.629-.281-1=
+.109-.665-1.439-1.153-.33-.487-.496-1.052-.496-1.695h2.058c0 1.098.656 1.64=
+8 1.969 1.648.487 0 .868-.1 1.141-.298.274-.198.41-.475.41-.83zm9.614-1.702=
+h-3.938v2.666h4.621V15h-6.671V5.047h6.658v1.661h-4.608V9.08h3.938v1.607zM69=
+.113 15V5.047h3.063c.875 0 1.657.197 2.348.591.69.394 1.23.955 1.617 1.682s=
+.58 1.553.58 2.478v.458c0 .925-.19 1.748-.57 2.468a4.088 4.088 0 0 1-1.61 1=
+.674c-.693.397-1.474.597-2.345.602h-3.083zm2.051-8.292v6.645h.991c.802 0 1.=
+415-.263 1.839-.787.424-.524.64-1.273.65-2.249v-.526c0-1.012-.21-1.778-.63-=
+2.3-.419-.522-1.032-.783-1.838-.783h-1.012z" fill=3D"#FFF"/></g></svg>
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://build.opensuse.org/projects/home:networkupstools:nut-stable/packages/nut/badge.svg?type=percent
+
+<svg aria-label=3D"build service: 59%" height=3D"20" role=3D"img" version=
+=3D"1.1" viewBox=3D"0 0 140 20" width=3D"140" xmlns=3D"http://www.w3.org/20=
+00/svg" xmlns:xlink=3D"http://www.w3.org/1999/xlink">
+<title>build service: 59%</title>
+<linearGradient id=3D"s" x2=3D"0" y2=3D"100%">
+<stop offset=3D"0" stop-color=3D"#bbb" stop-opacity=3D".1"/>
+<stop offset=3D"1" stop-opacity=3D".1"/>
+</linearGradient>
+<clipPath id=3D"r">
+<rect fill=3D"#fff" height=3D"20" rx=3D"3" width=3D"140"/>
+</clipPath>
+<g clip-path=3D"url(#r)">
+<rect fill=3D"#555" height=3D"20" width=3D"98" x=3D"0"/>
+<rect fill=3D"#e05d44" height=3D"20" width=3D"42" x=3D"98"/>
+<rect fill=3D"url(#s)" height=3D"20" width=3D"140"/>
+</g>
+<g font-family=3D"Verdana,Geneva,DejaVu Sans,sans-serif" text-anchor=3D"mid=
+dle" text-rendering=3D"geometricPrecision">
+<image height=3D"14" width=3D"14" x=3D"6" xlink:href=3D"data:image/svg+xml;=
+base64,PHN2ZyBlbmFibGUtYmFja2dyb3VuZD0ibmV3IDAgMCAxMDI0IDc2OCIgdmVyc2lvbj0i=
+MS4xIiB2aWV3Qm94PSIwIDAgMzU0LjA2IDMxMi4zOSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3J=
+nLzIwMDAvc3ZnIj4KIDxwb2x5Z29uIHRyYW5zZm9ybT0ibWF0cml4KDIuMDAwMSAwIDAgMi4wMD=
+AxIC00NDguMTQgLTU1MC42MykiIHBvaW50cz0iMzYwIDI4Ni43MyAzNjAgMzUxLjQ5IDM5OC4zI=
+DM3MS43MSA0MDEuMDggNDEyLjQ1IDM1MiA0MzEuNSAzNTIgMzUxLjUgMzUyIDM0Ny42OSAzNTIg=
+Mjc1LjMiIGZpbGw9IiNkMWQxZDEiLz4KIDxnIHRyYW5zZm9ybT0ibWF0cml4KDIuMDAwMSAwIDA=
+gMi4wMDAxIC00NDguMTQgLTU1MC42MykiPgogIDxwb2x5Z29uIHBvaW50cz0iMzIxIDI5OC43My=
+AzMTQgMjg2LjkxIDMxNCAzNTUuMjkgMzIxIDM1My44OSIgZmlsbD0iI2QxZDFkMSIvPgogIDxwb=
+2x5Z29uIHBvaW50cz0iMjgzLjAyIDMwOS42NCAyNzYuMDIgMjk4LjIyIDI3NiAzNjIuODkgMjgz=
+LjAyIDM2MS40OSIgZmlsbD0iI2QxZDFkMSIvPgogIDxwb2x5Z29uIHBvaW50cz0iMzI2IDM1Mi4=
+4OSAzMTcgMzU0LjY5IDMxNCAzNTUuMjkgMzE0IDI4Ni43MyAyOTUgMjk4LjE2IDI5NSAzNTkuMD=
+kgMjg3IDM2MC42OSAyNzggMzYyLjQ5IDI3NiAzNjIuODkgMjc2IDI5OC4xNiAyNTcgMzA5LjU5I=
+DI1NyAzNjYuNjkgMjMxLjc0IDM3MS43MSAyMjQuMDYgNDEyLjQ1IDI3OCA0MjAuNDggMzM0Ljk0=
+IDQyOC45NiAzNTIgNDMxLjUgMzUyIDM3NS4xMiAzNTIgMzUxLjUgMzUyIDM0Ny42OSAzNTIgMjc=
+1LjMgMzMzIDI4Ni43MyAzMzMgMzUxLjQ5IiBmaWxsPSIjY2VjZWNlIi8+CiA8L2c+CiA8cG9seW=
+dvbiB0cmFuc2Zvcm09Im1hdHJpeCgyLjAwMDEgMCAwIDIuMDAwMSAtNDQ4LjE0IC01NTAuNjMpI=
+iBwb2ludHM9IjI1NyAzMDkuNTkgMjU3IDM2Ni42OSAyMzEuNzQgMzcxLjcxIDIyNC4wNiA0MTIu=
+NDUgMzUyIDQzMS41IDM1MiAzNTEuNSAzNTIgMzQ3LjY5IDM1MiAyNzUuMyAzMzMgMjg2LjczIDM=
+zMyAzNTEuNDkgMzE0IDM1NS4yOSAzMTQgMjg2LjczIDI5NSAyOTguMTYgMjk1IDM1OS4wOSAyNz=
+YgMzYyLjg5IDI3NiAyOTguMTYiIGZpbGw9IiNmZmYiLz4KIDx0ZXh0IHg9IjU1Mi4xNjkxMyIge=
+T0iNjMuNjgxNDc3IiBmaWxsPSIjMDAwMDAwIiBmb250LWZhbWlseT0ic2Fucy1zZXJpZiIgZm9u=
+dC1zaXplPSI0MHB4IiBsZXR0ZXItc3BhY2luZz0iMHB4IiBzdHJva2Utd2lkdGg9IjFweCIgd29=
+yZC1zcGFjaW5nPSIwcHgiIHN0eWxlPSJsaW5lLWhlaWdodDoxMjUlIiB4bWw6c3BhY2U9InByZX=
+NlcnZlIj48dHNwYW4geD0iNTUyLjE2OTEzIiB5PSIxMDAuNDYyMjkiLz48dHNwYW4geD0iNTUyL=
+jE2OTEzIiB5PSIxNTAuNDYyMjMiLz48L3RleHQ+Cjwvc3ZnPgo=3D" xmlns:xlink=3D"http:=
+//www.w3.org/1999/xlink" y=3D"3"/>
+<text aria-hidden=3D"true" fill=3D"#010101" fill-opacity=3D".3" font-size=
+=3D"11" textLength=3D"70" x=3D"59.0" y=3D"15">
+build service
+</text>
+<text fill=3D"#fff" font-size=3D"11" textLength=3D"70" x=3D"59.0" y=3D"14">
+build service
+</text>
+<text aria-hidden=3D"true" fill=3D"#010101" fill-opacity=3D".3" font-size=
+=3D"11" x=3D"118.0" y=3D"15">
+59%
+</text>
+<text fill=3D"#fff" font-size=3D"11" x=3D"118.0" y=3D"14">
+59%
+</text>
+</g>
+</svg>=0A
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://ci.networkupstools.org/buildStatus/icon?job=nut%2Fnut%2Fmaster
+
+<?xml version=3D"1.0" encoding=3D"UTF-8"?>
+<svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"112.0" height=3D"20">
+    <linearGradient id=3D"a" x2=3D"0" y2=3D"100%">
+        <stop offset=3D"0" stop-color=3D"#bbb" stop-opacity=3D".1"/>
+        <stop offset=3D"1" stop-opacity=3D".1"/>
+    </linearGradient>
+    <rect rx=3D"3" width=3D"112.0" height=3D"20" fill=3D"#555"/>
+    <rect rx=3D"0" x=3D"47.0" width=3D"4" height=3D"20" fill=3D"#44cc11"/>
+    <rect rx=3D"3" x=3D"47.0" width=3D"65.0" height=3D"20" fill=3D"#44cc11"=
+/>
+   =20
+    <rect rx=3D"3" width=3D"112.0" height=3D"20" fill=3D"url(#a)"/>
+    <g fill=3D"#fff" text-anchor=3D"middle" font-family=3D"DejaVu Sans,Verd=
+ana,Geneva,sans-serif" font-size=3D"11">
+        <text x=3D"24.5" y=3D"15" fill=3D"#010101" fill-opacity=3D".3">buil=
+d</text>
+        <text x=3D"24.5" y=3D"14">build</text>
+        <text x=3D"78.5" y=3D"15" fill=3D"#010101" fill-opacity=3D".3">pass=
+ing</text>
+        <text x=3D"78.5" y=3D"14">passing</text>
+    </g>
+</svg>=0A
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://img.shields.io/github/checks-status/networkupstools/nut/master
+
+<svg xmlns=3D"http://www.w3.org/2000/svg" width=3D"92" height=3D"20" role=
+=3D"img" aria-label=3D"checks: failure"><title>checks: failure</title><filt=
+er id=3D"blur"><feGaussianBlur stdDeviation=3D"16"/></filter><linearGradien=
+t id=3D"s" x2=3D"0" y2=3D"100%"><stop offset=3D"0" stop-color=3D"#bbb" stop=
+-opacity=3D".1"/><stop offset=3D"1" stop-opacity=3D".1"/></linearGradient><=
+clipPath id=3D"r"><rect width=3D"92" height=3D"20" rx=3D"3"/></clipPath><g =
+clip-path=3D"url(#r)"><rect width=3D"47" height=3D"20" fill=3D"#555"/><rect=
+ x=3D"47" width=3D"45" height=3D"20" fill=3D"#dd4343"/><rect width=3D"92" h=
+eight=3D"20" fill=3D"url(#s)"/></g><g fill=3D"#fff" text-anchor=3D"middle" =
+font-family=3D"Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering=3D"geo=
+metricPrecision" font-size=3D"110"><g transform=3D"scale(.1)"><g aria-hidde=
+n=3D"true" fill=3D"#010101"><text x=3D"245" y=3D"150" fill-opacity=3D".8" f=
+ilter=3D"url(#blur)" textLength=3D"370">checks</text><text x=3D"245" y=3D"1=
+50" fill-opacity=3D".3" textLength=3D"370">checks</text></g><text x=3D"245"=
+ y=3D"140" textLength=3D"370">checks</text></g><g transform=3D"scale(.1)"><=
+g aria-hidden=3D"true" fill=3D"#010101"><text x=3D"685" y=3D"150" fill-opac=
+ity=3D".8" filter=3D"url(#blur)" textLength=3D"350">failure</text><text x=
+=3D"685" y=3D"150" fill-opacity=3D".3" textLength=3D"350">failure</text></g=
+><text x=3D"685" y=3D"140" textLength=3D"350">failure</text></g></g></svg>
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://networkupstools.org/images/note.png
+
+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
+
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/svg+xml
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://networkupstools.org/images/nut-logo.svg
+
+<?xml version=3D"1.0" encoding=3D"UTF-8" standalone=3D"no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width=3D"22.577778mm"
+   height=3D"22.577778mm"
+   id=3D"svg6456"
+   version=3D"1.1"
+   inkscape:version=3D"1.3 (0e150ed6c4, 2023-07-21)"
+   sodipodi:docname=3D"nut-trimmed.svg"
+   viewBox=3D"0 0 80 80"
+   xmlns:inkscape=3D"http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi=3D"http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink=3D"http://www.w3.org/1999/xlink"
+   xmlns=3D"http://www.w3.org/2000/svg"
+   xmlns:svg=3D"http://www.w3.org/2000/svg"
+   xmlns:rdf=3D"http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:cc=3D"http://creativecommons.org/ns#"
+   xmlns:dc=3D"http://purl.org/dc/elements/1.1/">
+  <defs
+     id=3D"defs6458">
+    <radialGradient
+       inkscape:collect=3D"always"
+       xlink:href=3D"#id97"
+       id=3D"radialGradient6400"
+       gradientUnits=3D"userSpaceOnUse"
+       gradientTransform=3D"matrix(0.00328986,0.00250497,-0.00250497,0.0032=
+8986,813.49885,-242.17629)"
+       cx=3D"22767.4"
+       cy=3D"148727"
+       fx=3D"22767.4"
+       fy=3D"148727"
+       r=3D"15252" />
+    <radialGradient
+       fy=3D"148727"
+       fx=3D"22767.4"
+       r=3D"15252"
+       cy=3D"148727"
+       cx=3D"22767.4"
+       gradientUnits=3D"userSpaceOnUse"
+       id=3D"id97">
+      <stop
+         id=3D"stop404"
+         style=3D"stop-color:#EF9A48"
+         offset=3D"0" />
+      <stop
+         id=3D"stop406"
+         style=3D"stop-color:#8F5444"
+         offset=3D"1" />
+    </radialGradient>
+    <radialGradient
+       inkscape:collect=3D"always"
+       xlink:href=3D"#linearGradient5994"
+       id=3D"radialGradient6397"
+       gradientUnits=3D"userSpaceOnUse"
+       gradientTransform=3D"matrix(0.93052262,0,0,0.92333713,288.43248,-616=
+.84103)"
+       cx=3D"326.28094"
+       cy=3D"591.72388"
+       fx=3D"326.28094"
+       fy=3D"591.72388"
+       r=3D"28.291517" />
+    <linearGradient
+       inkscape:collect=3D"always"
+       id=3D"linearGradient5994">
+      <stop
+         style=3D"stop-color:#ffffff;stop-opacity:1;"
+         offset=3D"0"
+         id=3D"stop5996" />
+      <stop
+         style=3D"stop-color:#ffffff;stop-opacity:0;"
+         offset=3D"1"
+         id=3D"stop5998" />
+    </linearGradient>
+    <radialGradient
+       inkscape:collect=3D"always"
+       xlink:href=3D"#linearGradient6352"
+       id=3D"radialGradient6393"
+       gradientUnits=3D"userSpaceOnUse"
+       gradientTransform=3D"matrix(1.836803,-0.1530383,0.2177191,1.7315357,=
+-184.24282,-677.81111)"
+       cx=3D"306.03009"
+       cy=3D"601.14636"
+       fx=3D"306.03009"
+       fy=3D"601.14636"
+       r=3D"19.88851" />
+    <linearGradient
+       id=3D"linearGradient6352"
+       inkscape:collect=3D"always">
+      <stop
+         id=3D"stop6354"
+         offset=3D"0"
+         style=3D"stop-color:#d69600;stop-opacity:1" />
+      <stop
+         id=3D"stop6356"
+         offset=3D"1"
+         style=3D"stop-color:#ffff90;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient
+       inkscape:collect=3D"always"
+       xlink:href=3D"#linearGradient4948"
+       id=3D"linearGradient6390"
+       gradientUnits=3D"userSpaceOnUse"
+       gradientTransform=3D"matrix(0.00415074,4.6170613e-4,-6.2836721e-4,0.=
+00385903,516.60065,-282.00415)"
+       x1=3D"20482.521"
+       y1=3D"138225.59"
+       x2=3D"22053.289"
+       y2=3D"146536.86" />
+    <linearGradient
+       id=3D"linearGradient4948"
+       inkscape:collect=3D"always">
+      <stop
+         id=3D"stop4950"
+         offset=3D"0"
+         style=3D"stop-color:#ffffff;stop-opacity:1;" />
+      <stop
+         id=3D"stop4952"
+         offset=3D"1"
+         style=3D"stop-color:#ffffff;stop-opacity:0;" />
+    </linearGradient>
+    <radialGradient
+       inkscape:collect=3D"always"
+       xlink:href=3D"#id96"
+       id=3D"radialGradient6386"
+       gradientUnits=3D"userSpaceOnUse"
+       gradientTransform=3D"matrix(0.00328986,0.00250497,-0.00244116,0.0032=
+0605,799.1539,-219.15978)"
+       cx=3D"18876.199"
+       cy=3D"150304"
+       fx=3D"18876.199"
+       fy=3D"150304"
+       r=3D"14266.5" />
+    <radialGradient
+       fy=3D"150304"
+       fx=3D"18876.199"
+       r=3D"14266.5"
+       cy=3D"150304"
+       cx=3D"18876.199"
+       gradientUnits=3D"userSpaceOnUse"
+       id=3D"id96">
+      <stop
+         id=3D"stop399"
+         style=3D"stop-color:#FFF974"
+         offset=3D"0" />
+      <stop
+         id=3D"stop401"
+         style=3D"stop-color:#97946B"
+         offset=3D"1" />
+    </radialGradient>
+  </defs>
+  <sodipodi:namedview
+     id=3D"base"
+     pagecolor=3D"#ffffff"
+     bordercolor=3D"#666666"
+     borderopacity=3D"1.0"
+     inkscape:pageopacity=3D"0.0"
+     inkscape:pageshadow=3D"2"
+     inkscape:zoom=3D"1.1443359"
+     inkscape:cx=3D"255.60677"
+     inkscape:cy=3D"289.25073"
+     inkscape:document-units=3D"px"
+     inkscape:current-layer=3D"layer1"
+     showgrid=3D"false"
+     inkscape:window-width=3D"1920"
+     inkscape:window-height=3D"976"
+     inkscape:window-x=3D"1912"
+     inkscape:window-y=3D"-8"
+     inkscape:window-maximized=3D"1"
+     inkscape:showpageshadow=3D"2"
+     inkscape:pagecheckerboard=3D"0"
+     inkscape:deskcolor=3D"#d1d1d1" />
+  <metadata
+     id=3D"metadata6461">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about=3D"">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource=3D"http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label=3D"Calque 1"
+     inkscape:groupmode=3D"layer"
+     id=3D"layer1"
+     transform=3D"translate(-42.32121,-36.140986)">
+    <g
+       transform=3D"translate(-431.60097,-226.01267)"
+       id=3D"g6403"
+       inkscape:export-xdpi=3D"144"
+       inkscape:export-ydpi=3D"144">
+      <rect
+         y=3D"262.15366"
+         x=3D"473.92218"
+         height=3D"80"
+         width=3D"80"
+         id=3D"rect6314"
+         style=3D"color:#000000;display:inline;overflow:visible;visibility:=
+visible;fill:none;stroke:none;stroke-width:2;marker:none;enable-background:=
+accumulate" />
+      <path
+         style=3D"fill:#1f1a17;fill-rule:evenodd"
+         d=3D"m 520.65858,264.42021 c 4.27938,-0.77706 10.16009,-1.15779 14=
+.46039,-1.80478 l 3.69642,8.01174 c 8.58733,10.85336 11.54715,25.74793 10.0=
+8901,34.57232 l -2.48524,12.59545 -65.75521,-29.7587 c 2.19584,-5.10034 5.3=
+4609,-8.2567 8.36809,-11.67432 9.26309,-8.60251 20.37664,-11.03034 31.62654=
+,-11.94171 z"
+         id=3D"path6316"
+         inkscape:connector-curvature=3D"0"
+         sodipodi:nodetypes=3D"cccccccc" />
+      <path
+         style=3D"fill:url(#radialGradient6400);fill-rule:evenodd"
+         d=3D"m 492.24752,332.77799 c -12.52545,-10.49168 -15.10016,-25.988=
+53 -11.31085,-41.37548 l 3.65672,-7.34505 c 7.40546,-10.73333 17.58539,-14.=
+48975 29.77863,-17.45348 6.95687,-0.53519 13.97404,-1.45369 19.91501,-1.831=
+12 9.70365,16.56861 15.41125,26.60793 12.19818,46.3648 l -2.72104,7.87039 -=
+3.54031,5.43795 c -12.32438,15.22828 -31.46058,18.77011 -47.97634,8.33199 z=
+"
+         id=3D"path6318"
+         inkscape:connector-curvature=3D"0"
+         sodipodi:nodetypes=3D"ccccccccc" />
+      <rect
+         style=3D"color:#000000;display:inline;overflow:visible;visibility:=
+visible;fill:url(#radialGradient6397);fill-opacity:1;fill-rule:evenodd;stro=
+ke:none;stroke-width:2;marker:none;enable-background:accumulate"
+         id=3D"rect6320"
+         width=3D"52.651794"
+         height=3D"52.245213"
+         x=3D"565.71838"
+         y=3D"-96.60302"
+         transform=3D"rotate(37.286451)" />
+      <path
+         sodipodi:nodetypes=3D"csccczccc"
+         inkscape:connector-curvature=3D"0"
+         id=3D"path6324"
+         d=3D"m 529.82626,268.79558 c 0,0 -33.83846,28.42319 -32.80561,30.7=
+9645 0.67874,1.55962 13.03476,3.25735 13.03476,3.25735 l -10.07313,22.06221=
+ c -1.78204,5.72643 1.45573,2.51688 3.09186,3.09428 0,0 33.70019,-28.97749 =
+32.86821,-30.93292 -0.83197,-1.95544 -8.93143,-2.48368 -12.43885,-3.49667 2=
+.28226,-4.66139 9.4881,-22.93988 9.4881,-22.93988 2.12509,-4.13743 1.38019,=
+-6.2758 -3.16534,-1.84082 z"
+         style=3D"fill:#000000;stroke:none" />
+      <path
+         inkscape:connector-curvature=3D"0"
+         d=3D"m 531.53774,269.80716 -29.94604,27.53766 12.90555,2.52091 -12=
+.04948,25.46895 29.94604,-27.53764 -12.90554,-2.5209 z"
+         id=3D"path6326"
+         style=3D"fill:url(#radialGradient6393);fill-opacity:1;stroke:none"=
+ />
+      <path
+         inkscape:connector-curvature=3D"0"
+         id=3D"path6328"
+         class=3D"fil16"
+         style=3D"fill:url(#linearGradient6390);fill-opacity:1;fill-rule:ev=
+enodd"
+         d=3D"m 516.04726,269.15447 c 16.41807,-0.021 29.70942,11.42877 29.=
+68214,25.56833 l -0.006,0.35993 -59.45243,0.0767 -0.004,-0.36007 c 0.0273,-=
+14.13956 13.36246,-25.62389 29.78054,-25.64489 l 1.3e-4,2e-5 z" />
+      <path
+         style=3D"fill:#1f1a17;fill-rule:evenodd"
+         d=3D"m 549.64671,313.18416 1.23063,2.29349 -9.7375,10.76546 c -6.4=
+8594,7.95296 -9.21767,9.85116 -14.88881,13.01715 -12.60734,4.67767 -19.6043=
+6,1.75868 -29.44588,-1.66442 l -5.71181,3.72215 -2.79033,-1.32424 -1.42588,=
+-2.26028 4.77357,-2.77864 c -17.26602,-18.40203 -15.36197,-34.6694 -11.6313=
+,-50.88972 l 2.60344,-0.6111 2.25506,15.45327 9.39948,-7.04179 v 0 l 2.2642=
+8,2.01512 -2.48095,14.00472 9.78082,-3.16222 3.15332,0.87823 -0.31,13.32243=
+ 22.89178,-12.04294 2.38056,1.42283 -5.03999,12.32074 12.98246,-12.60629 2.=
+41442,1.40703 -4.85611,10.85461 z"
+         id=3D"path6332"
+         inkscape:connector-curvature=3D"0"
+         sodipodi:nodetypes=3D"cccccccccccccccccccccccccc" />
+      <path
+         style=3D"fill:url(#radialGradient6386);fill-rule:evenodd"
+         d=3D"m 499.65267,336.92135 c -2.53147,-0.74769 -5.3726,-1.3134 -7.=
+32773,-2.97472 -13.61035,-16.32999 -14.71843,-29.28437 -11.32324,-46.88851 =
+l 2.26839,15.51359 10.66792,-7.70976 v 0 l -3.3775,18.04202 13.13098,-5.224=
+3 -0.038,17.01783 24.6928,-14.58857 -5.57998,17.70934 17.12417,-17.07152 -4=
+.87349,12.91696 13.1682,-7.58882 c -7.07975,8.91139 -14.30169,18.23537 -22.=
+7844,21.45034 -7.50985,3.45528 -13.61685,2.60928 -25.74814,-0.60388 z"
+         id=3D"path6334"
+         inkscape:connector-curvature=3D"0"
+         sodipodi:nodetypes=3D"cccccccccccccccc" />
+      <polygon
+         id=3D"polygon6336"
+         class=3D"fil43"
+         points=3D"23163.6,159265 22842,159364 22642.4,159246 22893.4,15853=
+4 23466.3,158566 "
+         style=3D"fill:#99ae6a;fill-rule:evenodd"
+         transform=3D"matrix(0.00328986,0.00250497,-0.00250497,0.00328986,8=
+13.80781,-242.48525)" />
+    </g>
+  </g>
+</svg>=0A
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://networkupstools.org/css/anchorjs.css
+
+@charset "utf-8";
+
+a.anchorjs-link:visited { color: inherit; text-decoration: inherit; }
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-Location: https://networkupstools.org/images/blue-arrow.png
+
+iVBORw0KGgoAAAANSUhEUgAAAAsAAAALCAYAAACprHcmAAAAAXNSR0IArs4c6QAAAAZiS0dEAP8A
+/wD/oL2nkwAAAAlwSFlzAAALEwAACxMBAJqcGAAAAAd0SU1FB9kIEQgKKg537JgAAAAZdEVYdENv
+bW1lbnQAQ3JlYXRlZCB3aXRoIEdJTVBXgQ4XAAABjUlEQVQY003OvWsTYQCA8efu3nt7HyExLRJ6
+VJtWFJwcRFoyCGIXHfwg0H8g6Kabipt/g0KHQgf3IEXsog7SoWuXTsVoRLENMUlN7i7vXe/udRDE
+Z/4Nj3Gktd78cML2xwN+iyq56WAVCsceoiYDls8vcmflIg9WSxiP3xzql+86AFCehzhD6h7pzGVk
+8Y1U2wA8v7mENSk3XvQ5S3UuQIUJRGPOuTmpeYpKMsDHKyQHne+YsagAMBp0kbrHQi2nvXGL3VcN
+LogB5ArbjohyjeHf29LRpfsQHv1dyaYsZ10s6zNvN59x9dEe8bCEXwsxhpNYuyWX/3OYonBxFBw7
+UH+4DYC49mSHTjYHRfIPS6tgIZ+ys9Xkbus1iXcdxFeElUYglkC6kIyoyzGfNm7zA7jRavPrtAKi
+x+xEIXLpQwFkGqwzdMcpq602IQHS8MjcGsRQtWPM9bUGXjaC/ARQUJnleGaesGwydBzwBHiC9bUG
+4mkzAOD9/hf6lAAwUNSmP+lbAYt1l+YVn+ZKwB8wv5gTXVnXzQAAAABJRU5ErkJggg==
+
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://networkupstools.org/css/web-layout.css
+
+@charset "utf-8";
+
+body { margin: 0px; font-size: 0.9em; background-color: rgb(244, 244, 244);=
+ }
+
+#layout-banner-box { width: 100%; height: 110px; z-index: 2; background-col=
+or: rgb(0, 103, 205); }
+
+#layout-menu-box { float: left; height: 100%; z-index: 1; }
+
+#layout-content-box { border-left: 3px solid rgb(238, 238, 238); background=
+-color: white; overflow-y: auto; }
+
+h1 { margin-top: 0.5em; }
+
+#layout-banner { color: white; font-family: sans-serif; text-align: left; p=
+adding: 0.8em 20px; }
+
+#layout-logo { float: left; padding: 5px 20px 5px 10px; }
+
+#layout-title { font-family: monospace; font-size: 3.5em; font-weight: bold=
+; letter-spacing: 0.2em; margin: 0px; }
+
+#layout-description { font-size: 1.2em; letter-spacing: 0.1em; }
+
+#sponsor { clear: both; font-size: small; margin-top: 50px; margin-bottom: =
+10px; color: rgb(0, 103, 205); font-weight: bold; }
+
+#sponsor span { margin-left: 10px; }
+
+#sponsor img { border: 0px; }
+
+#layout-menu { padding-top: 0.8em; padding-left: 20px; margin-left: 0px; fo=
+nt-size: 1em; font-family: sans-serif; font-weight: bold; list-style: url("=
+../images/blue-arrow.png") none; }
+
+#layout-menu li { margin-left: 10px; }
+
+#layout-menu a { line-height: 2em; margin-left: 0.5em; }
+
+#layout-menu a:link, #layout-menu a:visited, #layout-menu a:hover { color: =
+rgb(0, 103, 205); text-decoration: none; }
+
+#layout-menu a:hover { color: navy; text-decoration: none; }
+
+#layout-menu #page-source { border-top: 2px solid silver; margin-top: 0.2em=
+; }
+
+#layout-content { padding-top: 0.2em; padding-left: 1em; padding-right: 0.4=
+em; }
+
+@media print {
+  #layout-banner-box { display: none; }
+  #layout-menu-box { display: none; }
+  #layout-content-box { margin-top: 0px; margin-left: 0px; }
+}
+
+#ups_list { margin: 20px 0px 0px; width: 100%; border-collapse: collapse; }
+
+#ups_list td { border: 1px solid silver; }
+
+#ups_list thead { font-weight: bold; background: rgb(187, 187, 187); }
+
+#ups_list .odd { background: rgb(238, 238, 238); }
+
+#ups_list .even { background: rgb(221, 221, 221); }
+
+.filter { min-width: 100px; }
+
+td#manufacturer-col { width: 20%; }
+
+td#model-col { width: 50%; }
+
+td#driver-col { width: 30%; }
+
+.blue { background-color: rgb(207, 217, 254); }
+
+.green { background-color: rgb(177, 254, 167); }
+
+.yellow { background-color: rgb(253, 248, 142); }
+
+.orange { background-color: rgb(252, 203, 129); }
+
+.red { background-color: rgb(255, 164, 164); }
+
+.hidden { display: none; }
+
+#filters-set { display: none; border: 1px solid silver; padding: 10px; }
+
+#filters-set legend, #support-level-legend legend { font-weight: bold; }
+
+#filters-set td { border: 0px; }
+
+#filters-set select { max-width: 200px; }
+
+#filters-set + * { clear: both; }
+
+#support-level-legend { width: 31.25em; float: right; margin: 0px 0px 1em 1=
+em; padding: 10px; border: 1px solid silver; }
+
+#support-level-legend dt { margin: 0px; padding: 0px; width: 15%; float: le=
+ft; }
+
+.hcl-legend-level { visibility: hidden; position: relative; }
+
+.red.hcl-legend-level::after { content: "*"; position: absolute; visibility=
+: visible; background-color: rgb(255, 164, 164); }
+
+.orange.hcl-legend-level::after { content: "**"; position: absolute; visibi=
+lity: visible; background-color: rgb(252, 203, 129); }
+
+.yellow.hcl-legend-level::after { content: "***"; position: absolute; visib=
+ility: visible; background-color: rgb(253, 248, 142); }
+
+.blue.hcl-legend-level::after { content: "****"; position: absolute; visibi=
+lity: visible; background-color: rgb(207, 217, 254); }
+
+.green.hcl-legend-level::after { content: "*****"; position: absolute; visi=
+bility: visible; background-color: rgb(177, 254, 167); }
+
+#support-level-legend dd { margin: 0px; padding: 0px; width: 85%; float: le=
+ft; }
+
+div#footer-badges a:link, #layout-menu a:visited, #layout-menu a:hover { te=
+xt-decoration: none; }
+
+span.nut-ddl-bad-command, span.nut-ddl-bad-var { border-bottom: 0.2em solid=
+ red; }
+
+span.nut-ddl-bad-enum, span.nut-ddl-bad-range, span.nut-ddl-bad-var-value, =
+span.nut-ddl-bad-var-value-example { outline: 0.2em dashed red; padding-lef=
+t: 0.1em; padding-right: 0.1em; margin-left: -0.1em; }
+
+span.nut-ddl-bad-var-value-example { margin-left: 0px; }
+
+div.nut-ddl-bad-string, span.nut-ddl-bad-string-example { border-left: 0.2e=
+m solid red; padding-left: 0.2em; }
+
+div.nut-ddl-bad-command-text, div.nut-ddl-bad-enum-text, div.nut-ddl-bad-ra=
+nge-text, div.nut-ddl-bad-string-text, div.nut-ddl-bad-var-text, span.nut-d=
+dl-bad-var-text-example { border-left: 0.2em dotted red; padding-left: 0.2e=
+m; }
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://networkupstools.org/css/xhtml11-quirks.css
+
+@charset "utf-8";
+
+div.sidebar-content { background: rgb(255, 255, 238); border: 1px solid sil=
+ver; padding: 0.5em; }
+
+div.sidebar-title, div.image-title { color: rgb(82, 123, 189); font-family:=
+ sans-serif; font-weight: bold; margin-top: 0em; margin-bottom: 0.5em; }
+
+div.listingblock div.content { border: 1px solid silver; background: rgb(24=
+4, 244, 244); padding: 0.5em; }
+
+div.quoteblock-attribution { padding-top: 0.5em; text-align: right; }
+
+div.verseblock-content { white-space: pre; }
+
+div.verseblock-attribution { padding-top: 0.75em; text-align: left; }
+
+div.exampleblock-content { border-left: 2px solid silver; padding-left: 0.5=
+em; }
+
+div#toc a:visited { color: blue; }
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://networkupstools.org/css/xhtml11.css
+
+@charset "utf-8";
+
+p, li, dt, dd, div, pre, h1, h2, h3, h4, h5, h6 { }
+
+body { margin: 1em 5%; }
+
+a { color: blue; text-decoration: underline; }
+
+a:visited { color: fuchsia; }
+
+em { font-style: italic; color: navy; }
+
+strong { font-weight: bold; color: rgb(8, 49, 148); }
+
+tt { color: navy; }
+
+h1, h2, h3, h4, h5, h6 { color: rgb(82, 123, 189); font-family: sans-serif;=
+ margin-top: 1.2em; margin-bottom: 0.5em; line-height: 1.3; }
+
+h1, h2, h3 { border-bottom: 2px solid silver; }
+
+h2 { padding-top: 0.5em; }
+
+h3 { float: left; }
+
+h3 + * { clear: left; }
+
+div.sectionbody { font-family: serif; margin-left: 0px; }
+
+hr { border: 1px solid silver; }
+
+p { margin-top: 0.5em; margin-bottom: 0.5em; }
+
+ul, ol, li > p { margin-top: 0px; }
+
+pre { padding: 0px; margin: 0px; }
+
+span#author { color: rgb(82, 123, 189); font-family: sans-serif; font-weigh=
+t: bold; font-size: 1.1em; }
+
+span#email { }
+
+span#revnumber, span#revdate, span#revremark { font-family: sans-serif; }
+
+div#footer { font-family: sans-serif; font-size: small; border-top: 2px sol=
+id silver; padding-top: 0.5em; margin-top: 4em; }
+
+div#footer-text { float: left; padding-bottom: 0.5em; }
+
+div#footer-badges { float: right; padding-bottom: 0.5em; }
+
+div#preamble { margin-top: 1.5em; margin-bottom: 1.5em; }
+
+div.tableblock, div.imageblock, div.exampleblock, div.verseblock, div.quote=
+block, div.literalblock, div.listingblock, div.sidebarblock, div.admonition=
+block { margin-top: 1.5em; margin-bottom: 1.5em; }
+
+div.admonitionblock { margin-top: 2.5em; margin-bottom: 2.5em; }
+
+div.content { padding: 0px; }
+
+div.title, caption.title { color: rgb(82, 123, 189); font-family: sans-seri=
+f; font-weight: bold; text-align: left; margin-top: 1em; margin-bottom: 0.5=
+em; }
+
+div.title + * { margin-top: 0px; }
+
+td div.title:first-child { margin-top: 0em; }
+
+div.content div.title:first-child { margin-top: 0em; }
+
+div.content + div.title { margin-top: 0em; }
+
+div.sidebarblock > div.content { background: rgb(255, 255, 238); border: 1p=
+x solid silver; padding: 0.5em; }
+
+div.listingblock > div.content { border: 1px solid silver; background: rgb(=
+244, 244, 244); padding: 0.5em; }
+
+div.quoteblock { padding-left: 2em; margin-right: 10%; }
+
+div.quoteblock > div.attribution { padding-top: 0.5em; text-align: right; }
+
+div.verseblock { padding-left: 2em; margin-right: 10%; }
+
+div.verseblock > div.content { white-space: pre; }
+
+div.verseblock > div.attribution { padding-top: 0.75em; text-align: left; }
+
+div.verseblock + div.attribution { text-align: left; }
+
+div.admonitionblock .icon { vertical-align: top; font-size: 1.1em; font-wei=
+ght: bold; text-decoration: underline; color: rgb(82, 123, 189); padding-ri=
+ght: 0.5em; }
+
+div.admonitionblock td.content { padding-left: 0.5em; border-left: 2px soli=
+d silver; }
+
+div.exampleblock > div.content { border-left: 2px solid silver; padding: 0.=
+5em; }
+
+div.imageblock div.content { padding-left: 0px; }
+
+span.image img { border-style: none; }
+
+a.image:visited { color: white; }
+
+dl { margin-top: 0.8em; margin-bottom: 0.8em; }
+
+dt { margin-top: 0.5em; margin-bottom: 0px; font-style: normal; color: navy=
+; }
+
+dd > :first-child { margin-top: 0.1em; }
+
+ul, ol { list-style-position: outside; }
+
+ol.arabic { list-style-type: decimal; }
+
+ol.loweralpha { list-style-type: lower-alpha; }
+
+ol.upperalpha { list-style-type: upper-alpha; }
+
+ol.lowerroman { list-style-type: lower-roman; }
+
+ol.upperroman { list-style-type: upper-roman; }
+
+div.compact ul, div.compact ol, div.compact p, div.compact p, div.compact d=
+iv, div.compact div { margin-top: 0.1em; margin-bottom: 0.1em; }
+
+div.tableblock > table { border: 3px solid rgb(82, 123, 189); }
+
+thead { font-family: sans-serif; font-weight: bold; }
+
+tfoot { font-weight: bold; }
+
+td > div.verse { white-space: pre; }
+
+p.table { margin-top: 0px; }
+
+div.tableblock > table[frame=3D"void"] { border-style: none; }
+
+div.tableblock > table[frame=3D"hsides"] { border-left-style: none; border-=
+right-style: none; }
+
+div.tableblock > table[frame=3D"vsides"] { border-top-style: none; border-b=
+ottom-style: none; }
+
+div.hdlist { margin-top: 0.8em; margin-bottom: 0.8em; }
+
+div.hdlist tr { padding-bottom: 15px; }
+
+dt.hdlist1.strong, td.hdlist1.strong { font-weight: bold; }
+
+td.hdlist1 { vertical-align: top; font-style: normal; padding-right: 0.8em;=
+ color: navy; }
+
+td.hdlist2 { vertical-align: top; }
+
+div.hdlist.compact tr { margin: 0px; padding-bottom: 0px; }
+
+.comment { background: yellow; }
+
+@media print {
+  div#footer-badges { display: none; }
+}
+
+div#toctitle { color: rgb(82, 123, 189); font-family: sans-serif; font-size=
+: 1.1em; font-weight: bold; margin-top: 1em; margin-bottom: 0.1em; }
+
+div.toclevel1, div.toclevel2, div.toclevel3, div.toclevel4 { margin-top: 0p=
+x; margin-bottom: 0px; }
+
+div.toclevel2 { margin-left: 2em; font-size: 0.9em; }
+
+div.toclevel3 { margin-left: 4em; font-size: 0.9em; }
+
+div.toclevel4 { margin-left: 6em; font-size: 0.9em; }
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-1fae8a54-ac94-4a28-9a88-046804c1964b@mhtml.blink
+
+@charset "utf-8";
+
+.anchorjs-link { opacity: 0; text-decoration: none; -webkit-font-smoothing:=
+ antialiased; }
+
+:hover > .anchorjs-link, .anchorjs-link:focus { opacity: 1; }
+
+[data-anchorjs-icon]::after { content: attr(data-anchorjs-icon); }
+
+@font-face { font-family: anchorjs-icons; src: url("data:n/a;base64,AAEAAAA=
+LAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2=
+x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAA=
+AGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBv=
+c3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoA=
+CwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAw=
+BVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJA=
+AAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAA=
+AAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAA=
+IAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAA=
+AAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjI=
+gYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQG=
+DAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiA=
+NehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi=
+6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAA=
+AIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMA=
+AQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgA=
+iAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAA=
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP") format("truetype"); }
+------MultipartBoundary--YS4CgQPkb6yVhsN1q6a6qLO7knHfxLPdGxOiTsGp7F------
