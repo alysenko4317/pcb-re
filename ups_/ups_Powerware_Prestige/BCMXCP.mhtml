@@ -1,0 +1,677 @@
+From: <Saved by Blink>
+Snapshot-Content-Location: https://networkupstools.org/docs/man/bcmxcp.html?utm_source=chatgpt.com
+Subject: BCMXCP(8)
+Date: Thu, 24 Dec 2026 12:51:23 GMT
+MIME-Version: 1.0
+Content-Type: multipart/related;
+	type="text/html";
+	boundary="----MultipartBoundary--ynVbqlzoOhNiNADyG3tokXwUKTBXvxloWxn8yxARpu----"
+
+
+------MultipartBoundary--ynVbqlzoOhNiNADyG3tokXwUKTBXvxloWxn8yxARpu----
+Content-Type: text/html
+Content-ID: <frame-6C7CBB5B3C53CFA08A971D43C698B0F7@mhtml.blink>
+Content-Transfer-Encoding: quoted-printable
+Content-Location: https://networkupstools.org/docs/man/bcmxcp.html?utm_source=chatgpt.com
+
+<!--?xml version=3D"1.0" encoding=3D"UTF-8"?--><!DOCTYPE html PUBLIC "-//W3=
+C//DTD XHTML 1.1//EN" "http://www.w3.org/TR/xhtml11/DTD/xhtml11.dtd"><html =
+xmlns=3D"http://www.w3.org/1999/xhtml" xml:lang=3D"en"><head><meta http-equ=
+iv=3D"Content-Type" content=3D"text/html; charset=3DUTF-8"><link rel=3D"sty=
+lesheet" type=3D"text/css" href=3D"cid:css-e7b7f874-12ad-44f0-92ac-92b373ea=
+b453@mhtml.blink" /><link rel=3D"stylesheet" type=3D"text/css" href=3D"cid:=
+css-f2f583ae-6aae-4d16-8a00-a4f33832aa29@mhtml.blink" /><link rel=3D"styles=
+heet" type=3D"text/css" href=3D"cid:css-02438fad-4f75-43f7-a029-ce7812341e0=
+a@mhtml.blink" />
+
+<meta name=3D"generator" content=3D"AsciiDoc 10.2.0">
+<title>BCMXCP(8)</title>
+
+
+<meta name=3D"format-detection" content=3D"telephone=3Dno">
+
+
+</head>
+<body class=3D"article">
+<div id=3D"header">
+<h1>BCMXCP(8)</h1>
+</div>
+<div id=3D"content">
+<div class=3D"sect1">
+<h2 id=3D"_name">NAME<a class=3D"anchorjs-link " aria-label=3D"Anchor" data=
+-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networkupstools.org/docs/man/b=
+cmxcp.html?utm_source=3Dchatgpt.com#_name" style=3D"font: 1em / 1 anchorjs-=
+icons; margin-left: 0.1875em; padding-right: 0.1875em; padding-left: 0.1875=
+em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"paragraph"><p>bcmxcp - Driver for UPSes supporting the serial=
+ BCM/XCP protocol</p></div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_synopsis">SYNOPSIS<a class=3D"anchorjs-link " aria-label=3D"Anch=
+or" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networkupstools.org/do=
+cs/man/bcmxcp.html?utm_source=3Dchatgpt.com#_synopsis" style=3D"font: 1em /=
+ 1 anchorjs-icons; margin-left: 0.1875em; padding-right: 0.1875em; padding-=
+left: 0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"paragraph"><p><strong>bcmxcp</strong> -h</p></div>
+<div class=3D"paragraph"><p><strong>bcmxcp</strong> -a <em>UPS_NAME</em> [<=
+em>OPTIONS</em>]</p></div>
+<div class=3D"admonitionblock">
+<table><tbody><tr>
+<td class=3D"icon">
+<div class=3D"title">Note</div>
+</td>
+<td class=3D"content">This man page only documents the hardware-specific fe=
+atures of the
+bcmxcp driver.  For information about the core driver, see
+<a href=3D"https://networkupstools.org/docs/man/nutupsdrv.html">nutupsdrv(8=
+)</a>.</td>
+</tr></tbody></table>
+</div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_supported_hardware">SUPPORTED HARDWARE<a class=3D"anchorjs-link =
+" aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://ne=
+tworkupstools.org/docs/man/bcmxcp.html?utm_source=3Dchatgpt.com#_supported_=
+hardware" style=3D"font: 1em / 1 anchorjs-icons; margin-left: 0.1875em; pad=
+ding-right: 0.1875em; padding-left: 0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"paragraph"><p>This driver should recognize all serial BCM/XCP=
+-compatible UPSes.
+It has been developed and tested on Powerware PW5115 and PW9120 hardware.</=
+p></div>
+<div class=3D"paragraph"><p>If your UPS has a USB connection, you may also =
+consult the
+<a href=3D"https://networkupstools.org/docs/man/bcmxcp_usb.html">bcmxcp_usb=
+(8)</a> driver documentation.</p></div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_extra_arguments">EXTRA ARGUMENTS<a class=3D"anchorjs-link " aria=
+-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networku=
+pstools.org/docs/man/bcmxcp.html?utm_source=3Dchatgpt.com#_extra_arguments"=
+ style=3D"font: 1em / 1 anchorjs-icons; margin-left: 0.1875em; padding-righ=
+t: 0.1875em; padding-left: 0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"paragraph"><p>This driver supports the following optional set=
+tings in the
+<a href=3D"https://networkupstools.org/docs/man/ups.conf.html">ups.conf(5)<=
+/a>.</p></div>
+<div class=3D"dlist"><dl>
+<dt class=3D"hdlist1">
+<strong>shutdown_delay=3D</strong><em>delay</em>
+</dt>
+<dd>
+<p>
+The number of seconds that the UPS should wait between receiving the
+shutdown command (<code>upsdrvctl shutdown</code>) and actually shutting of=
+f.
+</p>
+</dd>
+<dt class=3D"hdlist1">
+<strong>baud_rate=3D</strong><em>rate</em>
+</dt>
+<dd>
+<p>
+Communication speed for the UPS. If this is set to 9600, it tries to
+connect to the UPS at 9600bps. If it fails to communicate, it will go
+into baud-hunting. It starts at 1200 and goes up to 19200.
+If it succeeds, it tell you the speed it connected with.
+If not included in the config, it defaults to baud-hunting.
+</p>
+</dd>
+</dl></div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_default_values_for_the_extra_arguments">DEFAULT VALUES FOR THE E=
+XTRA ARGUMENTS<a class=3D"anchorjs-link " aria-label=3D"Anchor" data-anchor=
+js-icon=3D"=EE=A7=8B" href=3D"https://networkupstools.org/docs/man/bcmxcp.h=
+tml?utm_source=3Dchatgpt.com#_default_values_for_the_extra_arguments" style=
+=3D"font: 1em / 1 anchorjs-icons; margin-left: 0.1875em; padding-right: 0.1=
+875em; padding-left: 0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"ulist"><ul>
+<li>
+<p>
+<strong>shutdown_delay =3D</strong> <em>120</em>
+</p>
+</li>
+<li>
+<p>
+<strong>baud_rate =3D</strong> <em>none</em>
+</p>
+</li>
+</ul></div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_instant_commands">INSTANT COMMANDS<a class=3D"anchorjs-link " ar=
+ia-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networ=
+kupstools.org/docs/man/bcmxcp.html?utm_source=3Dchatgpt.com#_instant_comman=
+ds" style=3D"font: 1em / 1 anchorjs-icons; margin-left: 0.1875em; padding-r=
+ight: 0.1875em; padding-left: 0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"paragraph"><p>This driver supports the following Instant Comm=
+ands:</p></div>
+<div class=3D"dlist"><dl>
+<dt class=3D"hdlist1">
+<strong>shutdown.return</strong>
+</dt>
+<dd>
+<p>
+Turn off the load and return when power is back.
+</p>
+</dd>
+<dt class=3D"hdlist1">
+<strong>shutdown.stayoff</strong>
+</dt>
+<dd>
+<p>
+Turn off the load and remain off.
+</p>
+</dd>
+<dt class=3D"hdlist1">
+<strong>test.battery.start</strong>
+</dt>
+<dd>
+<p>
+Start a battery test.
+</p>
+</dd>
+<dt class=3D"hdlist1">
+<strong>outlet.n.shutdown.return</strong>
+</dt>
+<dd>
+<p>
+Turn off the load on outlet <em>n</em> and return when power is back.
+(<em>n</em> is the outlet number reported by the upsc command)
+</p>
+</dd>
+</dl></div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_todo_list">TODO LIST<a class=3D"anchorjs-link " aria-label=3D"An=
+chor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networkupstools.org/=
+docs/man/bcmxcp.html?utm_source=3Dchatgpt.com#_todo_list" style=3D"font: 1e=
+m / 1 anchorjs-icons; margin-left: 0.1875em; padding-right: 0.1875em; paddi=
+ng-left: 0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"dlist"><dl>
+<dt class=3D"hdlist1">
+Report UPS statistics information
+</dt>
+<dd>
+<p>
+BCM/XCP supports reporting of UPS statistics data.
+</p>
+</dd>
+<dt class=3D"hdlist1">
+Change settings
+</dt>
+<dd>
+<p>
+Access the config register to change settings.
+</p>
+</dd>
+</dl></div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_bugs">BUGS<a class=3D"anchorjs-link " aria-label=3D"Anchor" data=
+-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networkupstools.org/docs/man/b=
+cmxcp.html?utm_source=3Dchatgpt.com#_bugs" style=3D"font: 1em / 1 anchorjs-=
+icons; margin-left: 0.1875em; padding-right: 0.1875em; padding-left: 0.1875=
+em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"paragraph"><p>None known.</p></div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_author">AUTHOR<a class=3D"anchorjs-link " aria-label=3D"Anchor" =
+data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networkupstools.org/docs/m=
+an/bcmxcp.html?utm_source=3Dchatgpt.com#_author" style=3D"font: 1em / 1 anc=
+horjs-icons; margin-left: 0.1875em; padding-right: 0.1875em; padding-left: =
+0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"paragraph"><p>Tore =C3=98rpetveit &lt;<a href=3D"mailto:tore@=
+orpetveit.net">tore@orpetveit.net</a>&gt;</p></div>
+</div>
+</div>
+<div class=3D"sect1">
+<h2 id=3D"_see_also">SEE ALSO<a class=3D"anchorjs-link " aria-label=3D"Anch=
+or" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://networkupstools.org/do=
+cs/man/bcmxcp.html?utm_source=3Dchatgpt.com#_see_also" style=3D"font: 1em /=
+ 1 anchorjs-icons; margin-left: 0.1875em; padding-right: 0.1875em; padding-=
+left: 0.1875em;"></a></h2>
+<div class=3D"sectionbody">
+<div class=3D"sect2">
+<h3 id=3D"_the_core_driver">The core driver:<a class=3D"anchorjs-link " ari=
+a-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://network=
+upstools.org/docs/man/bcmxcp.html?utm_source=3Dchatgpt.com#_the_core_driver=
+" style=3D"font: 1em / 1 anchorjs-icons; margin-left: 0.1875em; padding-rig=
+ht: 0.1875em; padding-left: 0.1875em;"></a></h3>
+<div class=3D"paragraph"><p><a href=3D"https://networkupstools.org/docs/man=
+/nutupsdrv.html">nutupsdrv(8)</a></p></div>
+</div>
+<div class=3D"sect2">
+<h3 id=3D"_the_usb_bcm_xcp_driver">The USB BCM/XCP driver:<a class=3D"ancho=
+rjs-link " aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"h=
+ttps://networkupstools.org/docs/man/bcmxcp.html?utm_source=3Dchatgpt.com#_t=
+he_usb_bcm_xcp_driver" style=3D"font: 1em / 1 anchorjs-icons; margin-left: =
+0.1875em; padding-right: 0.1875em; padding-left: 0.1875em;"></a></h3>
+<div class=3D"paragraph"><p><a href=3D"https://networkupstools.org/docs/man=
+/bcmxcp_usb.html">bcmxcp_usb(8)</a></p></div>
+</div>
+<div class=3D"sect2">
+<h3 id=3D"_internet_resources">Internet resources:<a class=3D"anchorjs-link=
+ " aria-label=3D"Anchor" data-anchorjs-icon=3D"=EE=A7=8B" href=3D"https://n=
+etworkupstools.org/docs/man/bcmxcp.html?utm_source=3Dchatgpt.com#_internet_=
+resources" style=3D"font: 1em / 1 anchorjs-icons; margin-left: 0.1875em; pa=
+dding-right: 0.1875em; padding-left: 0.1875em;"></a></h3>
+<div class=3D"paragraph"><p>The NUT (Network UPS Tools) home page: <a href=
+=3D"https://www.networkupstools.org/">https://www.networkupstools.org/</a><=
+/p></div>
+</div>
+</div>
+</div>
+</div>
+
+<div id=3D"footer">
+<div id=3D"footer-text">
+Last updated 2026-12-20 14:46:58 UTC -- Network UPS Tools 2.8.5.2105
+
+</div>
+</div>
+
+
+</body></html>
+------MultipartBoundary--ynVbqlzoOhNiNADyG3tokXwUKTBXvxloWxn8yxARpu----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-02438fad-4f75-43f7-a029-ce7812341e0a@mhtml.blink
+
+@charset "utf-8";
+
+a.anchorjs-link { color: inherit; text-decoration: inherit; }
+
+a.anchorjs-link:visited { color: inherit; text-decoration: inherit; }
+------MultipartBoundary--ynVbqlzoOhNiNADyG3tokXwUKTBXvxloWxn8yxARpu----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-f2f583ae-6aae-4d16-8a00-a4f33832aa29@mhtml.blink
+
+@charset "utf-8";
+
+body { font-family: Georgia, serif; }
+
+h1, h2, h3, h4, h5, h6, div.title, caption.title, thead, p.table.header, #t=
+octitle, #author, #revnumber, #revdate, #revremark, #footer { font-family: =
+Arial, Helvetica, sans-serif; }
+
+body { margin: 1em 5%; }
+
+a { color: blue; text-decoration: underline; }
+
+a:visited { color: fuchsia; }
+
+em { font-style: italic; color: navy; }
+
+strong { font-weight: bold; color: rgb(8, 49, 148); }
+
+h1, h2, h3, h4, h5, h6 { color: rgb(82, 123, 189); margin-top: 1.2em; margi=
+n-bottom: 0.5em; line-height: 1.3; }
+
+h1, h2, h3 { border-bottom: 2px solid silver; }
+
+h2 { padding-top: 0.5em; }
+
+h3 { float: left; }
+
+h3 + * { clear: left; }
+
+h5 { font-size: 1em; }
+
+div.sectionbody { margin-left: 0px; }
+
+hr { border: 1px solid silver; }
+
+p { margin-top: 0.5em; margin-bottom: 0.5em; }
+
+ul, ol, li > p { margin-top: 0px; }
+
+ul > li { color: rgb(170, 170, 170); }
+
+ul > li > * { color: black; }
+
+.monospaced, code, pre { font-family: "Courier New", Courier, monospace; fo=
+nt-size: inherit; color: navy; padding: 0px; margin: 0px; }
+
+pre { white-space: pre-wrap; }
+
+#author { color: rgb(82, 123, 189); font-weight: bold; font-size: 1.1em; }
+
+#email { }
+
+#revnumber, #revdate, #revremark { }
+
+#footer { font-size: small; border-top: 2px solid silver; padding-top: 0.5e=
+m; margin-top: 4em; }
+
+#footer-text { float: left; padding-bottom: 0.5em; }
+
+#footer-badges { float: right; padding-bottom: 0.5em; }
+
+#preamble { margin-top: 1.5em; margin-bottom: 1.5em; }
+
+div.imageblock, div.exampleblock, div.verseblock, div.quoteblock, div.liter=
+alblock, div.listingblock, div.sidebarblock, div.admonitionblock { margin-t=
+op: 1em; margin-bottom: 1.5em; }
+
+div.admonitionblock { margin-top: 2em; margin-bottom: 2em; margin-right: 10=
+%; color: rgb(96, 96, 96); }
+
+div.content { padding: 0px; }
+
+div.title, caption.title { color: rgb(82, 123, 189); font-weight: bold; tex=
+t-align: left; margin-top: 1em; margin-bottom: 0.5em; }
+
+div.title + * { margin-top: 0px; }
+
+td div.title:first-child { margin-top: 0em; }
+
+div.content div.title:first-child { margin-top: 0em; }
+
+div.content + div.title { margin-top: 0em; }
+
+div.sidebarblock > div.content { background: rgb(255, 255, 238); border-wid=
+th: 1px 1px 1px 4px; border-style: solid; border-color: rgb(221, 221, 221) =
+rgb(221, 221, 221) rgb(221, 221, 221) rgb(240, 240, 240); border-image: non=
+e; padding: 0.5em; }
+
+div.listingblock > div.content { border-width: 1px 1px 1px 5px; border-styl=
+e: solid; border-color: rgb(221, 221, 221) rgb(221, 221, 221) rgb(221, 221,=
+ 221) rgb(240, 240, 240); border-image: none; background: rgb(248, 248, 248=
+); padding: 0.5em; }
+
+div.quoteblock, div.verseblock { padding-left: 1em; margin-left: 1em; margi=
+n-right: 10%; border-left: 5px solid rgb(240, 240, 240); color: rgb(136, 13=
+6, 136); }
+
+div.quoteblock > div.attribution { padding-top: 0.5em; text-align: right; }
+
+div.verseblock > pre.content { font-family: inherit; font-size: inherit; }
+
+div.verseblock > div.attribution { padding-top: 0.75em; text-align: left; }
+
+div.verseblock + div.attribution { text-align: left; }
+
+div.admonitionblock .icon { vertical-align: top; font-size: 1.1em; font-wei=
+ght: bold; text-decoration: underline; color: rgb(82, 123, 189); padding-ri=
+ght: 0.5em; }
+
+div.admonitionblock td.content { padding-left: 0.5em; border-left: 3px soli=
+d rgb(221, 221, 221); }
+
+div.exampleblock > div.content { border-left: 3px solid rgb(221, 221, 221);=
+ padding-left: 0.5em; }
+
+div.imageblock div.content { padding-left: 0px; }
+
+span.image img { border-style: none; vertical-align: text-bottom; }
+
+a.image:visited { color: white; }
+
+dl { margin-top: 0.8em; margin-bottom: 0.8em; }
+
+dt { margin-top: 0.5em; margin-bottom: 0px; font-style: normal; color: navy=
+; }
+
+dd > :first-child { margin-top: 0.1em; }
+
+ul, ol { list-style-position: outside; }
+
+ol.arabic { list-style-type: decimal; }
+
+ol.loweralpha { list-style-type: lower-alpha; }
+
+ol.upperalpha { list-style-type: upper-alpha; }
+
+ol.lowerroman { list-style-type: lower-roman; }
+
+ol.upperroman { list-style-type: upper-roman; }
+
+div.compact ul, div.compact ol, div.compact p, div.compact p, div.compact d=
+iv, div.compact div { margin-top: 0.1em; margin-bottom: 0.1em; }
+
+tfoot { font-weight: bold; }
+
+td > div.verse { white-space: pre; }
+
+div.hdlist { margin-top: 0.8em; margin-bottom: 0.8em; }
+
+div.hdlist tr { padding-bottom: 15px; }
+
+dt.hdlist1.strong, td.hdlist1.strong { font-weight: bold; }
+
+td.hdlist1 { vertical-align: top; font-style: normal; padding-right: 0.8em;=
+ color: navy; }
+
+td.hdlist2 { vertical-align: top; }
+
+div.hdlist.compact tr { margin: 0px; padding-bottom: 0px; }
+
+.comment { background: yellow; }
+
+.footnote, .footnoteref { font-size: 0.8em; }
+
+span.footnote, span.footnoteref { vertical-align: super; }
+
+#footnotes { margin: 20px 0px; padding: 7px 0px 0px; }
+
+#footnotes div.footnote { margin: 0px 0px 5px; }
+
+#footnotes hr { border-width: 1px medium medium; border-style: solid none n=
+one; border-color: silver currentcolor currentcolor; border-image: none; he=
+ight: 1px; text-align: left; margin-left: 0px; width: 20%; min-width: 100px=
+; }
+
+div.colist td { padding-right: 0.5em; padding-bottom: 0.3em; vertical-align=
+: top; }
+
+div.colist td img { margin-top: 0.3em; }
+
+@media print {
+  #footer-badges { display: none; }
+}
+
+#toc { margin-bottom: 2.5em; }
+
+#toctitle { color: rgb(82, 123, 189); font-size: 1.1em; font-weight: bold; =
+margin-top: 1em; margin-bottom: 0.1em; }
+
+div.toclevel0, div.toclevel1, div.toclevel2, div.toclevel3, div.toclevel4 {=
+ margin-top: 0px; margin-bottom: 0px; }
+
+div.toclevel2 { margin-left: 2em; font-size: 0.9em; }
+
+div.toclevel3 { margin-left: 4em; font-size: 0.9em; }
+
+div.toclevel4 { margin-left: 6em; font-size: 0.9em; }
+
+span.aqua { color: aqua; }
+
+span.black { color: black; }
+
+span.blue { color: blue; }
+
+span.fuchsia { color: fuchsia; }
+
+span.gray { color: gray; }
+
+span.green { color: green; }
+
+span.lime { color: lime; }
+
+span.maroon { color: maroon; }
+
+span.navy { color: navy; }
+
+span.olive { color: olive; }
+
+span.purple { color: purple; }
+
+span.red { color: red; }
+
+span.silver { color: silver; }
+
+span.teal { color: teal; }
+
+span.white { color: white; }
+
+span.yellow { color: yellow; }
+
+span.aqua-background { background: aqua; }
+
+span.black-background { background: black; }
+
+span.blue-background { background: blue; }
+
+span.fuchsia-background { background: fuchsia; }
+
+span.gray-background { background: gray; }
+
+span.green-background { background: green; }
+
+span.lime-background { background: lime; }
+
+span.maroon-background { background: maroon; }
+
+span.navy-background { background: navy; }
+
+span.olive-background { background: olive; }
+
+span.purple-background { background: purple; }
+
+span.red-background { background: red; }
+
+span.silver-background { background: silver; }
+
+span.teal-background { background: teal; }
+
+span.white-background { background: white; }
+
+span.yellow-background { background: yellow; }
+
+span.big { font-size: 2em; }
+
+span.small { font-size: 0.6em; }
+
+span.underline { text-decoration: underline; }
+
+span.overline { text-decoration: overline; }
+
+span.line-through { text-decoration: line-through; }
+
+div.unbreakable { break-inside: avoid; }
+
+div.tableblock { margin-top: 1em; margin-bottom: 1.5em; }
+
+div.tableblock > table { border: 3px solid rgb(82, 123, 189); }
+
+thead, p.table.header { font-weight: bold; color: rgb(82, 123, 189); }
+
+p.table { margin-top: 0px; }
+
+div.tableblock > table[frame=3D"void"] { border-style: none; }
+
+div.tableblock > table[frame=3D"hsides"] { border-left-style: none; border-=
+right-style: none; }
+
+div.tableblock > table[frame=3D"vsides"] { border-top-style: none; border-b=
+ottom-style: none; }
+
+table.tableblock { margin-top: 1em; margin-bottom: 1.5em; }
+
+thead, p.tableblock.header { font-weight: bold; color: rgb(82, 123, 189); }
+
+p.tableblock { margin-top: 0px; }
+
+table.tableblock { border-width: 3px; border-spacing: 0px; border-style: so=
+lid; border-color: rgb(82, 123, 189); border-collapse: collapse; }
+
+th.tableblock, td.tableblock { border-width: 1px; padding: 4px; border-styl=
+e: solid; border-color: rgb(82, 123, 189); }
+
+table.tableblock.frame-topbot { border-left-style: hidden; border-right-sty=
+le: hidden; }
+
+table.tableblock.frame-sides { border-top-style: hidden; border-bottom-styl=
+e: hidden; }
+
+table.tableblock.frame-none { border-style: hidden; }
+
+th.tableblock.halign-left, td.tableblock.halign-left { text-align: left; }
+
+th.tableblock.halign-center, td.tableblock.halign-center { text-align: cent=
+er; }
+
+th.tableblock.halign-right, td.tableblock.halign-right { text-align: right;=
+ }
+
+th.tableblock.valign-top, td.tableblock.valign-top { vertical-align: top; }
+
+th.tableblock.valign-middle, td.tableblock.valign-middle { vertical-align: =
+middle; }
+
+th.tableblock.valign-bottom, td.tableblock.valign-bottom { vertical-align: =
+bottom; }
+
+body.manpage h1 { padding-top: 0.5em; padding-bottom: 0.5em; border-top: 2p=
+x solid silver; border-bottom: 2px solid silver; }
+
+body.manpage h2 { border-style: none; }
+
+body.manpage div.sectionbody { margin-left: 3em; }
+
+@media print {
+  body.manpage div#toc { display: none; }
+}
+------MultipartBoundary--ynVbqlzoOhNiNADyG3tokXwUKTBXvxloWxn8yxARpu----
+Content-Type: text/css
+Content-Transfer-Encoding: quoted-printable
+Content-Location: cid:css-e7b7f874-12ad-44f0-92ac-92b373eab453@mhtml.blink
+
+@charset "utf-8";
+
+.anchorjs-link { opacity: 0; text-decoration: none; -webkit-font-smoothing:=
+ antialiased; }
+
+:hover > .anchorjs-link, .anchorjs-link:focus { opacity: 1; }
+
+[data-anchorjs-icon]::after { content: attr(data-anchorjs-icon); }
+
+@font-face { font-family: anchorjs-icons; src: url("data:n/a;base64,AAEAAAA=
+LAIAAAwAwT1MvMg8yG2cAAAE4AAAAYGNtYXDp3gC3AAABpAAAAExnYXNwAAAAEAAAA9wAAAAIZ2=
+x5ZlQCcfwAAAH4AAABCGhlYWQHFvHyAAAAvAAAADZoaGVhBnACFwAAAPQAAAAkaG10eASAADEAA=
+AGYAAAADGxvY2EACACEAAAB8AAAAAhtYXhwAAYAVwAAARgAAAAgbmFtZQGOH9cAAAMAAAAAunBv=
+c3QAAwAAAAADvAAAACAAAQAAAAEAAHzE2p9fDzz1AAkEAAAAAADRecUWAAAAANQA6R8AAAAAAoA=
+CwAAAAAgAAgAAAAAAAAABAAADwP/AAAACgAAA/9MCrQABAAAAAAAAAAAAAAAAAAAAAwABAAAAAw=
+BVAAIAAAAAAAIAAAAAAAAAAAAAAAAAAAAAAAMCQAGQAAUAAAKZAswAAACPApkCzAAAAesAMwEJA=
+AAAAAAAAAAAAAAAAAAAARAAAAAAAAAAAAAAAAAAAAAAQAAg//0DwP/AAEADwABAAAAAAQAAAAAA=
+AAAAAAAAIAAAAAAAAAIAAAACgAAxAAAAAwAAAAMAAAAcAAEAAwAAABwAAwABAAAAHAAEADAAAAA=
+IAAgAAgAAACDpy//9//8AAAAg6cv//f///+EWNwADAAEAAAAAAAAAAAAAAAAACACEAAEAAAAAAA=
+AAAAAAAAAxAAACAAQARAKAAsAAKwBUAAABIiYnJjQ3NzY2MzIWFxYUBwcGIicmNDc3NjQnJiYjI=
+gYHBwYUFxYUBwYGIwciJicmNDc3NjIXFhQHBwYUFxYWMzI2Nzc2NCcmNDc2MhcWFAcHBgYjARQG=
+DAUtLXoWOR8fORYtLTgKGwoKCjgaGg0gEhIgDXoaGgkJBQwHdR85Fi0tOAobCgoKOBoaDSASEiA=
+NehoaCQkKGwotLXoWOR8BMwUFLYEuehYXFxYugC44CQkKGwo4GkoaDQ0NDXoaShoKGwoFBe8XFi=
+6ALjgJCQobCjgaShoNDQ0NehpKGgobCgoKLYEuehYXAAAADACWAAEAAAAAAAEACAAAAAEAAAAAA=
+AIAAwAIAAEAAAAAAAMACAAAAAEAAAAAAAQACAAAAAEAAAAAAAUAAQALAAEAAAAAAAYACAAAAAMA=
+AQQJAAEAEAAMAAMAAQQJAAIABgAcAAMAAQQJAAMAEAAMAAMAAQQJAAQAEAAMAAMAAQQJAAUAAgA=
+iAAMAAQQJAAYAEAAMYW5jaG9yanM0MDBAAGEAbgBjAGgAbwByAGoAcwA0ADAAMABAAAAAAwAAAA=
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAH//wAP") format("truetype"); }
+------MultipartBoundary--ynVbqlzoOhNiNADyG3tokXwUKTBXvxloWxn8yxARpu------

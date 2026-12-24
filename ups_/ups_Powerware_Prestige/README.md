@@ -1,6 +1,6 @@
 # Powerware 9 Prestige Series 600–1800 VA UPS – Reverse Engineering
 
-Reverse-engineering project for the **Powerware / Eaton Powerware 9 Prestige Series 600–1800 VA** online UPS.
+Reverse-engineering project for the **Exide Electronics / Powerware 9 Prestige Series 600–1800 VA** (later Eaton Powerware) online UPS.
 
 The goal of this repository is to document:
 
@@ -17,13 +17,38 @@ The goal of this repository is to document:
 
 Single-phase **online (double-conversion) UPS**, branded as:
 
-> **Powerware 9 Prestige Serie, 600–1800 VA**
+> **Powerware 9 Prestige Series, 600–1800 VA**
+
+The photographed firmware label identifies Exide Electronics and carries a 1995 copyright date. The actual hardware and ROM are from the 1990s generation; the user guide linked below is a later edition for the same product family. The exact catalog number and VA rating of the examined unit have not been established from a nameplate in the available photographs.
 
 Front-panel / case photo for visual identification:
 
 [<img src="./_img/device.jpg" alt="Powerware 9 Prestige UPS" width="350">](./_img/device.jpg)
 
 Click the image to open the full-size version.
+
+### Manufacturer documentation and model variants
+
+- [Powerware 9 Prestige Series User's Guide, 600–1800 VA (PDF)](https://powerprosinc.com/files/powerware-prestige-600-1800-user-manual.pdf) — manufacturer manual, dated 20 February 2001; a copy was also supplied with the project materials. [Alternative HTML copy](https://www.manualslib.com/manual/521238/Powerware-Prestige-Series-9.html).
+- [Powerware 9 Prestige product brochure (PDF, August 2000)](https://unitedpowerups.com/wp-content/uploads/2017/03/Prestige9.pdf) — family overview, ratings, operating characteristics and accessories. It also covers larger models, which should not be assumed to share this circuit.
+
+The user guide is especially useful for identifying units by their model codes, interpreting front-panel indications and alarm conditions (chapter 7), and working with the serial interface (chapter 5). It is an operating manual, **not** a component-level service manual. No verified manufacturer service schematic for the examined board revision was located.
+
+The 208–240 V family includes the following models (user guide, printed pp. 55–56):
+
+| Model | VA | W |
+|---|---:|---:|
+| 600P1HVSE | 600 | 420 |
+| 800P1HVSE | 800 | 560 |
+| 1000P1HVSE | 1000 | 700 |
+| 800P2HVSE (EXT) | 800 | 560 |
+| 1000P2HVSE (EXT) | 1000 | 700 |
+| 1250P2HVSE (EXT) | 1250 | 875 |
+| 1500P2HVSE (EXT) | 1500 | 1050 |
+| 1800P2HVSE (EXT) | 1800 | 1200 |
+
+The guide lists a 140–276 V AC input range for 600–1250 VA HV models and 150–276 V AC for 1500–1800 VA models, 50/60 Hz operation, sinusoidal output selectable among 208/220/230/240 V AC with ±3% regulation, and 12 V, 5 Ah sealed lead-acid battery blocks. The 120 V versions have different catalog codes and specifications. These are family specifications, not independently measured values for the unit documented here.
+
 
 ---
 
@@ -36,10 +61,25 @@ The UPS is split into two main boards:
 
 ### Power board
 
-- No mains-frequency transformer is used in the DC/HV-DC conversion path. Instead, the UPS uses **high-power classic boost-converter stages built around inductors**.
-- Battery pack: **60 V** DC.
-- Two boost stages generate approximately **+310 V / –310 V** DC rails.
-- A subsequent H-bridge / inverter stage synthesizes the output **sine wave** from the ±310 V rails.
+The reverse-drawn power-board schematic shows a transformerless main power-conversion path with a split high-voltage DC link. The low-power gate-driver transformers are a separate matter: they provide local gate-drive isolation, not mains-to-output isolation.
+
+| Circuit section | Identification from the reverse-drawn schematic |
+|---|---|
+| Input rectification / boost conversion | Positive and negative boost paths around L1/L2, Q101/Q104 and D101/D104; separate diode paths from the AC input and battery bus |
+| DC link | Split rails labelled **+350 V / −350 V**, referenced to the neutral/midpoint (approximately 700 V rail-to-rail) |
+| Battery input | `BAT_60V` and `BAT_EXT`, 30 A fuses F1/F2, relay K3; nominal 60 V battery string |
+| Output inverter | Two series IGBTs Q100/Q103 (GT25Q101) connected between the positive and negative rails; their common switching node feeds L3 and the output filter |
+| Current sensing | CT1/CT2 in the boost paths and CT3 in the inverter path |
+| Output transfer | Relay K1 bypass path, K2A/K2B output switching |
+| Feedback / configuration | Separate rail, input and output voltage sensing; current sense signals; temperature sensing and 208/220/230/240 V selector SW1 |
+
+**Topology clarification:** the reconstructed circuit is a two-switch **half-bridge** inverter referenced to the midpoint of the split DC link, not a four-switch H-bridge. In normal online operation, the AC/DC stage maintains the DC link and the inverter produces the AC output. The battery supplies the conversion stages during a mains interruption. The bypass relay provides a separate path around the inverter. The full sequence of relay switching and the control law remain to be verified.
+
+A 230 V RMS sine wave requires a peak of approximately 325 V (`230 × sqrt(2)`); 240 V RMS requires approximately 339 V. A nominal ±350 V DC link therefore makes sense for this output architecture. The earlier notes mentioned ±310 V, while the original repair narrative refers to a −370 V-side channel. The SVG itself labels ±350 V, so this is the documented schematic value, not a claim that the actual rails are fixed at precisely 350 V in every operating mode. The regulation set point and limits should be established from the firmware or measurements.
+
+Each rail is drawn with two 470 µF / 450 V electrolytic capacitors in parallel. At 350 V, the nominal stored energy is about 58 J per rail (`E = 0.5 × 940 µF × 350²`), or about 115 J in the two capacitor banks combined, before accounting for other components. This is a useful indication of the hazards of the DC link even after switch-off.
+
+The examined unit uses a 60 V nominal battery system (five 12 V blocks in series; nominal 300 Wh if populated with 5 Ah blocks). Actual deliverable energy is lower and depends on battery condition, discharge rate, cutoff and conversion losses. The external-battery configuration may differ.
 
 This is a distinctly older design, typical of equipment from the 1990s: even the isolated IGBT gate drivers are built from discrete transistors, diodes, zener diodes, resistors and capacitors rather than dedicated gate-driver ICs. Technologically it is dated, but from an engineering and reverse-engineering point of view it is quite interesting.
 
@@ -50,7 +90,7 @@ Artifacts in the repo:
   > Status: ~**90% complete** – good enough to understand the topology, although some minor details may still be missing.
 
 - [`./power_board/sch.svg`](./power_board/sch.svg)  
-  SVG export of the same schematic for convenient viewing directly on GitHub. Unlike the old overview image, this is the **full power-board schematic**, including the power stages, gate drivers and associated circuitry.
+  SVG export of the same schematic for convenient viewing directly on GitHub. Unlike the old overview image, this is the **full power-board schematic**, including the reconstructed power stages, four gate-driver channels and associated circuitry (not a complete factory schematic).
 
   [![Power board schematic](./power_board/sch.svg)](./power_board/sch.svg)
 
@@ -62,19 +102,21 @@ One isolated gate-driver channel is also available as a separate schematic image
 
 [![IGBT gate driver schematic](./control_board/gate_drv_sch.png)](./control_board/gate_drv_sch.png)
 
-The driver is implemented entirely from discrete components and uses a **high-frequency isolation transformer**. The primary-side transistors **Q11/Q12** excite the transformer; Q12 is driven by the controller signal, which appears to be carried as a burst/high-frequency-modulated waveform rather than as a static logic level.
+The driver is implemented entirely from discrete components and uses a **high-frequency isolation transformer**. The primary-side transistors **Q11/Q12** form the excitation/control circuit of the transformer. The reconstructed circuit is consistent with high-frequency excitation controlled by the logic side rather than transmission of a static level. The exact carrier frequency, modulation and timing have not been established.
 
 On the isolated secondary side, the same transformer provides both **power and control information** for the driver:
 
 - **D16.1 / C61** generate the approximately **+12 V** rail;
 - **D9.1 / C28** generate the approximately **−12 V** rail;
-- **Q14/Q15** form the output stage connected to the power IGBT gate, with Q15 providing the active gate-discharge path.
+- **Q14/Q15** form the output stage connected to the power IGBT gate, with Q15 providing the active gate-discharge path. The connector exposes separate Gate and Discharge signals; on the power board the external resistors/diodes complete their connection to the IGBT. The ±12 V supplies are local to the channel, not common logic-ground rails.
 
 While high-frequency energy is present on the transformer secondary, C61 and C28 charge through their rectifier paths. Once the total isolated supply span becomes high enough, the **D8 (21 V) / Q13** threshold network changes state. Q13 then drives Q14, causing the IGBT gate to be charged. At the same time, Q17 is driven on through R53 and provides regenerative feedback that keeps the driver in its **ON state**. In other words, this part of the circuit behaves as a small discrete latch rather than requiring the transformer waveform itself to source the IGBT gate continuously.
 
-Turn-off is handled by **Q16**. While the required high-frequency component is still present on the transformer secondary, negative excursions through **D16.2** prevent **C27** from charging to the Q16 turn-on threshold. When those pulses disappear, C27 charges through **R48**, Q16 turns on, Q17 is forced off and Q15 is driven on. The circuit therefore changes to its other stable state and actively discharges the power IGBT gate. The energy stored in C61/C28 allows this turn-off action to remain available briefly even after excitation of the isolation transformer has stopped.
+Turn-off is handled by **Q16**. While the required high-frequency component is still present on the transformer secondary, negative excursions through **D16.2** prevent **C27** from charging to the Q16 turn-on threshold. When those pulses disappear, C27 charges through **R48** (2 kΩ in the schematic), Q16 turns on, Q17 is forced off and Q15 is driven on. The circuit therefore changes to its other stable state and actively discharges the power IGBT gate. The energy stored in C61/C28 allows this turn-off action to remain available briefly even after excitation of the isolation transformer has stopped.
 
-This arrangement is an interesting example of an isolated, transformer-powered **set/reset gate driver built entirely from discrete components**.
+This arrangement is an interesting example of an isolated, transformer-powered **set/reset gate driver built entirely from discrete components**. The 21 V zener network is consistent with qualifying the combined positive/negative supply span before allowing turn-on. The C27 value is not recorded in the drawing, so a numerical loss-of-carrier timeout cannot be derived reliably. The description above is the functional interpretation of the reconstructed circuit, not a measured timing specification.
+
+### Power PCB tracing
 
 - `./power_board/pcb/pcb.lay6_2.lay6`  
   Power PCB in **Sprint-Layout 6** format, traced from photo templates.  
@@ -88,14 +130,37 @@ This project started as a repair rather than as a purely academic reverse-engine
 
 The UPS was ultimately returned to working condition. The fault was localized to the isolated gate driver for the **−370 V-side power IGBT channel**: **Q16 had failed**. Because Q16 is responsible for detecting the disappearance of the transformer excitation and switching the discrete latch into the gate-discharge state, its failure prevented the channel from operating correctly. Replacing the faulty device restored normal operation.
 
-The repair was the main reason the power-board schematic, PCB tracing and the separate gate-driver schematic were produced.
+The repair was the main reason the power-board schematic, PCB tracing and the separate gate-driver schematic were produced. The −370 V designation is retained as recorded in the original repair notes; the schematic marks the negative rail −350 V. No additional component replacements or measurements are inferred here.
+
+Related repair reports for the same product family (Polish, Elektroda):
+
+- [Prestige EXT 750 — low battery capacity indication and absent charging current (2010)](https://www.elektroda.pl/rtvforum/topic1662304.html). The owner explicitly describes five series-connected batteries. The thread is useful context for the nominal 60 V battery architecture, but contains no confirmed component-level repair.
+- [Prestige EXT — no front-panel indications / backup operation (2013)](https://www.elektroda.pl/rtvforum/topic2543578.html). A report of abnormal indications and suspect heat-discoloured PCB areas; no verified solution or schematic was posted. The two-module configuration should not be assumed identical to the examined board.
+
 
 ### Control board
 
 The control board hosts the **MCU** and low-voltage logic that drives the power stage.
 
-- MCU: **Motorola/Freescale MC68HC11 family** (ROMless variant with external EPROM)
-- External ROM: **AT27C256** (32 KiB)
+Identification from the component-side panorama:
+
+| Marking | Identification |
+|---|---|
+| `MC68HC11K1CFN4`, `2D56N`, `ZQELB9647` | Motorola M68HC11 **K1** MCU, 84-pin PLCC; ROM disabled, 768 B internal RAM, 640 B internal EEPROM, non-multiplexed external bus, four hardware PWM channels, enhanced timer, ADC, SCI and SPI |
+| `C16.000` | 16 MHz crystal; consistent with a 4 MHz E-clock on the HC11K1 |
+| U4 / `143650345-000` / `VERSION 02.13` / `© EXIDE EL. 1995` / `9E7E` | External firmware EPROM label; 32 KiB AT27C256 per the programmer record |
+| `RA7606`, `RAY Y 9525` (as read from photograph) | Unidentified IC; see revision comparison below. No verified data sheet or pinout located |
+| `101073145B` / `SP123100` | Control board barcode label (photographic reading; useful search identifiers) |
+
+The K1 derivative is important for reverse engineering: unlike the common A-series HC11 variants, its reset-default peripheral register block starts at `0x0000`, and its internal RAM extends to `0x037F` in the default overlapping register/RAM arrangement. The 640-byte internal EEPROM normally starts at `0x0D80` when enabled. INIT/INIT2 and CONFIG may change the mappings. Therefore an A8/A1 register-symbol map should not simply be reused for this board.
+
+Component documentation:
+
+- [Motorola M68HC11 K Series technical data (MC68HC11KTS/D)](https://dtsheet.com/doc/334856/freescale-mc68hc11k1cfn2) — memory map, peripheral register definitions, interrupts and timing. [Exact MC68HC11K1CFN4 datasheet listing](https://www.alldatasheet.com/datasheet-pdf/pdf/103656/MOTOROLA/MC68HC11K1CFN4.html).
+- [Motorola M68HC11 Reference Manual, Rev. 3 (1991, PDF)](https://bitsavers.trailing-edge.com/components/motorola/68HC11/1991_M68HC11RM_Reference_Manual_Rev3.pdf) — CPU architecture and instruction set; use the K-series device documentation for derivative-specific registers.
+- [Freescale AN1242 — external memory interfaces](https://www.nxp.com/docs/en/application-note/AN1242.pdf) — includes the non-multiplexed K-series family.
+- [Atmel AT27C256R data sheet](https://www.alldatasheet.com/datasheet-pdf/pdf/56140/ATMEL/AT27C256.html) — 32K × 8 OTP EPROM; package and programming details depend on the exact physical suffix.
+
 
 Artifacts:
 
@@ -124,12 +189,28 @@ The control board uses an external **27C256** EPROM with the UPS firmware.
   Raw **firmware dump** from the AT27C256 EPROM  
   (read with a **GQ-3X** programmer).
 
+### Firmware identity and integrity
+
+The following values were calculated directly from `27c256.bin` rather than taken from the sticker:
+
+| Property | Value |
+|---|---|
+| File length | 32,768 bytes (`0x8000`) |
+| CPU mapping used for analysis | `0x8000–0xFFFF` |
+| Firmware version | `02.13` (also visible in the ROM copyright string) |
+| EPROM label | `143650345-000`, U4 |
+| Additive checksum (sum of all unsigned bytes modulo 65536) | `0x9E7E` |
+| SHA-256 | `422b3adbc4adc4bd9f09e8bc383fee0c96d0a92c48e203e32b1ea768437c0086` |
+| Reset vector | `0xFFFE → 0xCBC8` |
+
+The 16-bit additive checksum exactly matches the `9E7E` code printed on the EPROM label. This is strong corroboration that the dump belongs to that labelled firmware revision. It is not a cryptographic certificate from the manufacturer. The MCU's own EEPROM contents, if used for configuration/calibration, are not part of this external EPROM dump.
+
 ### Ghidra disassembly project
 
 - `./rom_dasm/`  
   Ghidra project for disassembling and analysing the 27C256 firmware.
 
-Ghidra does **not** support the MC68HC11 instruction set out of the box, so you need an additional language module:
+This project uses an additional HC11 language module for Ghidra:
 
 - **MC68HC11 language for Ghidra** (third-party project):  
   <https://github.com/GaryOderNichts/ghidra-hc11-lang>
@@ -142,9 +223,125 @@ Ghidra does **not** support the MC68HC11 instruction set out of the box, so you 
 4. Make sure the program is loaded as:
    - **Processor**: HC11
    - **Base address**: `0x8000` (27C256 mapped to `0x8000–0xFFFF`)
-5. The reset vector at `0xFFFE` should point into the ROM and decompile into the main initialization routine; from there you can follow the usual reverse-engineering workflow (ISRs, main loop, event flags, etc.).
+5. The reset vector at `0xFFFE` points to `0xCBC8` in this dump. Start code analysis there, create the interrupt labels below, and follow initialization, ISRs, the main loop and serial protocol routines. Use the K-series register map independently of the CPU language module.
 
 > The disassembly / analysis is **in progress**, not complete. Function names, flags and comments will likely evolve over time.
+
+The language module's [Ghidra stack-frame issue #6902](https://github.com/NationalSecurityAgency/ghidra/issues/6902) is worth keeping in mind when reviewing decompiler output: HC11 stack semantics require special care. Assembly remains the authority when the decompiled C-like output seems inconsistent.
+
+#### Interrupt and reset vectors
+
+The following addresses are decoded as big-endian 16-bit words from the last 42 bytes of the image. Source names follow the Motorola K-series vector table, not guesses based on routine contents.
+
+| Vector address | Handler | Source |
+|---|---|---|
+| `FFD6` | `A694` | SCI |
+| `FFD8` | `B6C5` | SPI |
+| `FFDA` | `D263` | Pulse accumulator input edge |
+| `FFDC` | `D26A` | Pulse accumulator overflow |
+| `FFDE` | `D271` | Timer overflow |
+| `FFE0` | `BF6B` | Timer IC4/OC5 |
+| `FFE2` | `B73F` | Timer OC4 |
+| `FFE4` | `D02C` | Timer OC3 |
+| `FFE6` | `D02C` | Timer OC2 |
+| `FFE8` | `DCCB` | Timer OC1 |
+| `FFEA` | `A3E8` | Timer IC3 |
+| `FFEC` | `A3B2` | Timer IC2 |
+| `FFEE` | `A389` | Timer IC1 |
+| `FFF0` | `D299` | Real-time interrupt |
+| `FFF2` | `D27F` | IRQ |
+| `FFF4` | `D283` | XIRQ |
+| `FFF6` | `D287` | SWI |
+| `FFF8` | `D22A` | Illegal opcode trap |
+| `FFFA` | `CBC8` | COP watchdog reset |
+| `FFFC` | `CBC8` | Clock monitor reset |
+| `FFFE` | `CBC8` | Reset |
+
+All 21 vector targets lie inside the mapped EPROM. Two compare channels share `D02C`, and the three reset sources share `CBC8`. The vector destinations alone do not establish which interrupt sources are enabled during operation.
+
+The first instructions at the reset entry are particularly revealing:
+
+```asm
+CBC8  8E 03 7F   LDS  #$037F
+CBCB  BD BC 9D   JSR  $BC9D
+CBCE  86 55      LDAA #$55
+CBD0  97 3A      STAA $3A
+CBD2  86 AA      LDAA #$AA
+CBD4  97 3A      STAA $3A
+```
+
+`0x037F` is consistent with the top of the default K-series RAM map. The writes of `0x55` followed by `0xAA` to COPRST (`0x003A` at the default register location) implement the documented watchdog-service sequence. This independently corroborates the choice of CPU derivative and reset entry. The purpose of the initial subroutine at `0xBC9D` still requires analysis.
+
+#### Diagnostic and protocol strings
+
+The ROM contains a surprisingly rich set of text strings, including an apparent engineering diagnostic display with internal measurements, state flags and PWM-related fields. Examples below are exact anchors within the supplied binary, at CPU addresses with the `0x8000` base applied (file offset = address − `0x8000`).
+
+| Address | Example | Relevance |
+|---|---|---|
+| `887F` | `EXIT BCM` | Binary Computer Mode lead |
+| `9564` | `Powerware Prestige` | Product identification |
+| `A974` | `ROMFAI` | ROM-failure status field |
+| `A9F1` | `UTIL_V` | Measurement display; nearby strings include positive/negative rail voltage, input/output current and temperature |
+| `AA92` | `PWM_CH1` | Four PWM channels and an inverter/rail-control display |
+| `AB3F` | `BOOST_STATE` | Boost/inverter states, UPS time and remaining battery time |
+| `D323` | `UPS SERIAL COMMUNICATIONS MENU` | Main terminal configuration menu |
+| `D8F8` | `Copyright (c)` | Exide copyright and version 02.13 |
+| `E364` | `BATTERY VOLTAGE` | User-visible status output |
+| `E8AB` | `BCM LAN` | LAN configuration / binary-mode references |
+
+There are also names for over/undervoltage, ramp-up, synchronization, bypass, battery relay, charger and EEPROM-related states. String cross-references are excellent starting points for locating the formatter, status structure, measured ADC quantities, PWM calculations, fault flags and communications state machine. The internal diagnostic display is distinct from the documented user-facing status menu; its activation method and individual field encodings are not yet known. No service password or undocumented command sequence has been established.
+
+A minimal offline verification script for the image (run from the repository root):
+
+```python
+from pathlib import Path
+from hashlib import sha256
+
+rom = Path("rom/27c256.bin").read_bytes()
+assert len(rom) == 0x8000
+print(f"sum16: {sum(rom) & 0xffff:04X}")
+print(f"sha256: {sha256(rom).hexdigest()}")
+for addr in range(0xFFD6, 0x10000, 2):
+    i = addr - 0x8000
+    print(f"{addr:04X}: {int.from_bytes(rom[i:i+2], 'big'):04X}")
+```
+
+---
+
+## Serial communications and original monitoring software
+
+The manufacturer documentation and the EPROM provide particularly useful complementary information. Unlike many UPS models of the era, this unit has an interactive terminal interface as well as machine-readable modes; no proprietary host software is needed for basic terminal diagnostics.
+
+### Documented terminal interface
+
+See the manufacturer's user guide, printed pp. 45–53. In serial mode the DB-25 connector uses pin 2 for data **to** the UPS, pin 3 for data **from** the UPS and pin 7 for signal ground (directions relative to the UPS). The other pins have mode-dependent functions, including hardware shutdown and network-status signalling. A fully wired standard serial cable is not necessarily suitable. Confirm the active mode and wiring against the guide; use only the three specified serial signals for terminal-only communication. Do not connect TTL UART levels directly to an RS-232 port.
+
+The normal starting setting given in the manual is 2400 baud, 8N1. A terminal sends Ctrl-C to request the configuration menu. Its options include continuous transmission, polled and smart status dumps (Ctrl-E for polling), ASCII and VT100 terminal formats, a printer format, and communications configuration. The ROM includes the corresponding strings and baud selections from 300 to 19200 baud. Some modes are mutually exclusive with the network-contact configuration. Consult the manual rather than changing any settings on an UPS supplying critical equipment; in particular, shutdown control may be exposed through the connector.
+
+For future protocol work, a read-only serial capture of the ASCII/VT100 and polled modes would be a useful baseline, followed by correlating the captured fields with the firmware formatter and SCI interrupt at `0xA694`.
+
+### Binary Computer Mode (BCM) and XCP
+
+One of the most significant external references is Eaton's [XCP Protocol Specification, document 164 700 197 Rev C1 (13 February 2009)](https://networkupstools.org/historic/v2.8.3/protocols/eaton/XCP_Rev_C1_Public_021309.pdf). Section 1.1 explicitly identifies the Prestige series as an earlier **BCM** implementation. The later XCP specification documents framing, commands and data blocks, and is useful as a comparative reference, but it should not be presumed to describe every command of the older firmware 02.13.
+
+There is concrete evidence of third-party support:
+
+- [Network UPS Tools — Powerware Prestige 1000VA compatibility report](https://networkupstools.org/ddl/Powerware/Prestige_1000VA.html): a user reported operation with NUT 2.0.4's `bcmxcp` serial driver, firmware **02.07**, and a 240 V nominal model. The captured report contains input/output frequency, battery voltage and charge, estimated runtime and load. The associated dummy-ups data file is linked there.
+- [NUT `bcmxcp` driver documentation](https://networkupstools.org/docs/man/bcmxcp.html) and [driver source code](https://github.com/networkupstools/nut/blob/master/drivers/bcmxcp.c) — useful references for byte framing, identification, measurements, alarms and checksums. Compare implementations against actual captures or the ROM rather than assuming full command compatibility.
+
+The firmware examined in this repository is **02.13**, not the reported 02.07. BCM-related ROM strings and the published device report make this a promising direction, but no live NUT compatibility test has been performed on the unit documented here.
+
+### Legacy Exide / Powerware applications
+
+The Prestige user guide explicitly recommends **OnliNet** or **LanSafe** in its serial data-dump, terminal or printer modes (printer mode preferred), and mentions **OnliSafe** for AS/400-style contacts. These are the historically relevant application names, separate from the original firmware.
+
+- [LanSafe III & FailSafe III manufacturer brochure, circa 2000 (PDF)](https://electronicsandbooks.com/edt/manual/Hardware/P/Powerware/_www/ll%20download.asp-file%3DSFT19FXA%20c20000201%20%5B4%5D.pdf) explicitly lists Prestige 9 among the units bundled with the software. The bundled multi-platform CD is a useful archival target.
+- [Powerware Software Suite CD / LanSafe v5 description](https://www.maxpowercorp.com/software_and_connectivity.html) — a period reseller description of the later CD distribution.
+- [LanSafe 5.11 — reseller download listing](https://secure.ups-trader.co.uk/home/910-lansafe-511-software-download.html) — potential source for a later version. Installer contents, authenticity and compatibility with this Prestige firmware have not been verified; do not treat this listing as a confirmed original disc image.
+- [Historical Powerware LanSafe 6 download URLs (forum, 2008)](https://forums.whirlpool.net.au/archive/701437) — original vendor URL patterns for archival searches; these are later releases and their support for Prestige is unconfirmed.
+
+An authentic original OnliNet / OnliSafe installer or Prestige-era Software Suite CD image was not located in the available sources. If one becomes available, inspect version metadata, file hashes, serial-protocol modules and documentation before attempting installation; legacy software should be analysed in an isolated offline VM. NUT and the terminal interface offer practical alternatives for protocol research in the meantime.
+
 
 ---
 
@@ -165,10 +362,10 @@ Click any thumbnail to open the full-resolution image.
 
 ### Previous control-board revision
 
-On the last foto it is notable difference compared to the control board currently traced in this project:
+The last photo shows a notable difference compared to the control board currently traced in this project:
 
-- This older revision **does not** have the mysterious IC marked **RA7606** (Fairchild), which is present on the board I’m reverse-engineering now.
-- RA7606 appears to be a **custom / semi-custom device** – there is no publicly available documentation that I could find so far. Its exact function is still under investigation.
+- This older revision **does not** have the mysterious IC marked **RA7606** (marked `RAY Y 9525` on the photographed newer board), which is present on the board I’m reverse-engineering now.
+- RA7606 may be a custom or application-specific device, but its manufacturer, function and pinout have not been conclusively established. The earlier Fairchild attribution is unverified. A useful next step is comparing the older board routing and the HC11/PWM-related traces on both hardware revisions, without assuming pin-level compatibility.
 
 These photos are mainly for **visual identification of board revisions** and for cross-checking topology while working with the schematics and PCB projects.
 
@@ -213,7 +410,8 @@ README.md                    – this file
 - ✅ Power board schematic – **~90% complete**  
 - 🟡 Power board PCB tracing – **usable for connectivity / net tracing**, not for fabrication  
 - 🟡 Control board PCB – **early tracing / WIP**  
-- 🟡 Firmware disassembly – **ongoing** (ISRs, main loop, SCI, event/logging system already partially documented)
+- 🟡 Firmware disassembly – **ongoing** (ISRs, main loop, SCI, event/logging system already partially documented; version/checksum and vector table independently verified)
+- 🟡 Communications – terminal menus and BCM leads identified; protocol and live compatibility of firmware 02.13 remain to be tested
 
 Contributions (photos, measurements, dumps from other ratings in the **600–1800 VA** range, etc.) are very welcome.
 
@@ -224,13 +422,14 @@ Contributions (photos, measurements, dumps from other ratings in the **600–180
 This project deals with:
 
 - **Mains voltage** (230 V AC or similar),
-- **High-voltage DC rails** (~±310 V),
+- **High-voltage DC rails** (schematic ±350 V; about 700 V rail-to-rail),
 - **60 V battery packs** with significant stored energy.
 
 Working on live UPS hardware is **dangerous** and can be **lethal**.
 
 - Do **not** attempt repairs or modifications unless you understand high-voltage safety.
-- Always use isolation transformers, proper test equipment, and follow safe work practices.
+- Disconnect and isolate all energy sources, including internal and external battery packs; verify absence of hazardous voltage with suitable equipment before touching circuitry. Capacitors may retain charge after disconnection.
+- An isolation transformer alone is not sufficient to protect against the split DC link or battery energy. This documentation is not a live-service procedure.
 - The information here is provided **for educational and repair/diagnostic purposes only**, with no guarantees.
 
 ---
