@@ -1,0 +1,251 @@
+﻿Reference,Part,Pin,Datasheet function,Panorama label,X (original px),Y (original px),Status,Datasheet URL
+U1,MC68HC11K1CFN4,32,PG1/XA14,PG1/XA14,5034,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,31,PG2/XA15,PG2/XA15,4986,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,30,PG3/XA16,PG3/XA16,4938,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,29,PG4/XA17,PG4/XA17,4891,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,28,PG5/XA18,PG5/XA18,4843,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,27,PG6,PG6,4795,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,26,PG7/R/W,PG7/R/W,4747,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,25,TEST14,TEST14,4700,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,24,VSS,VSS,4652,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,23,VDD,VDD,4604,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,22,TEST15,TEST15,4556,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,21,XIRQ,XIRQ,4509,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,20,TEST16,TEST16,4461,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,19,PH7/CSPROG,PH7/CSPRG,4413,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,18,PH6/CSGP2,PH6/CSGP2,4365,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,17,PH5/CSGP1,PH5/CSGP1,4318,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,16,PH4/CSIO,PH4/CSIO,4270,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,15,PH3/PW4,PH3/PW4,4222,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,14,PH2/PW3,PH2/PW3,4174,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,13,PH1/PW2,PH1/PW2,4127,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,12,PH0/PW1,PH0/PW1,4079,1672,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,54,IRQ,IRQ,5034,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,55,PC0/DATA0,PC0/D0,4986,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,56,PC1/DATA1,PC1/D1,4938,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,57,PC2/DATA2,PC2/D2,4891,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,58,PC3/DATA3,PC3/D3,4843,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,59,PC4/DATA4,PC4/D4,4795,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,60,PC5/DATA5,PC5/D5,4747,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,61,PC6/DATA6,PC6/D6,4700,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,62,PC7/DATA7,PC7/D7,4652,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,63,VSS,VSS,4604,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,64,VDD,VDD,4556,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,65,E,E,4509,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,66,XOUT,XOUT,4461,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,67,EXTAL,EXTAL,4413,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,68,XTAL,XTAL,4365,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,69,RESET,RESET,4318,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,70,MODB/VSTBY,MODB/VSTBY,4270,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,71,MODA/LIR,MODA/LIR,4222,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,72,PD0/RxD,PD0/RxD,4174,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,73,PD1/TxD,PD1/TxD,4127,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,74,PD2/MISO,PD2/MISO,4079,537,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,33,PG0/XA13,PG0/XA13,5128,1582,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,34,VDD,VDD,5128,1534,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,35,PE7/AN7,PE7/AN7,5128,1486,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,36,PE6/AN6,PE6/AN6,5128,1439,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,37,PE5/AN5,PE5/AN5,5128,1391,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,38,PE4/AN4,PE4/AN4,5128,1343,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,39,PE3/AN3,PE3/AN3,5128,1295,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,40,PE2/AN2,PE2/AN2,5128,1248,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,41,PE1/AN1,PE1/AN1,5128,1200,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,42,PE0/AN0,PE0/AN0,5128,1152,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,43,VRL,VRL,5128,1104,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,44,VRH,VRH,5128,1057,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,45,AVSS,AVSS,5128,1009,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,46,PF7/ADDR7,PF7/A7,5128,961,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,47,PF6/ADDR6,PF6/A6,5128,913,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,48,PF5/ADDR5,PF5/A5,5128,866,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,49,PF4/ADDR4,PF4/A4,5128,818,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,50,PF3/ADDR3,PF3/A3,5128,770,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,51,PF2/ADDR2,PF2/A2,5128,722,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,52,PF1/ADDR1,PF1/A1,5128,675,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,53,PF0/ADDR0,PF0/A0,5128,627,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,11,PB0/ADDR8,PB0/A8,3994,1582,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,10,PB1/ADDR9,PB1/A9,3994,1534,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,9,PB2/ADDR10,PB2/A10,3994,1486,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,8,PB3/ADDR11,PB3/A11,3994,1439,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,7,PB4/ADDR12,PB4/A12,3994,1391,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,6,PB5/ADDR13,PB5/A13,3994,1343,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,5,PB6/ADDR14,PB6/A14,3994,1295,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,4,PB7/ADDR15,PB7/A15,3994,1248,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,3,VSS,VSS,3994,1200,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,2,VDD,VDD,3994,1152,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,1,PA0/IC3,PA0/IC3,3994,1104,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,84,PA1/IC2,PA1/IC2,3994,1057,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,83,PA2/IC1,PA2/IC1,3994,1009,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,82,PA3/OC5/IC4/OC1,PA3/OC5/IC4/OC1,3994,961,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,81,PA4/OC4/OC1,PA4/OC4/OC1,3994,913,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,80,PA5/OC3/OC1,PA5/OC3/OC1,3994,866,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,79,PA6/OC2/OC1,PA6/OC2/OC1,3994,818,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,78,PA7/PAI/OC1,PA7/PAI/OC1,3994,770,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,77,PD5/SS,PD5/SS,3994,722,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,76,PD4/SCK,PD4/SCK,3994,675,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U1,MC68HC11K1CFN4,75,PD3/MOSI,PD3/MOSI,3994,627,datasheet,https://www.nxp.com/docs/en/data-sheet/MC68HC11KTS.pdf
+U2,MC34064,1,RESET,RST,5034,243,datasheet,https://www.onsemi.com/pdf/datasheet/mc34064-d.pdf
+U2,MC34064,8,NC,NC,4820,243,datasheet,https://www.onsemi.com/pdf/datasheet/mc34064-d.pdf
+U2,MC34064,2,INPUT,IN,5034,196,datasheet,https://www.onsemi.com/pdf/datasheet/mc34064-d.pdf
+U2,MC34064,7,NC,NC,4820,196,datasheet,https://www.onsemi.com/pdf/datasheet/mc34064-d.pdf
+U2,MC34064,3,NC,NC,5034,148,datasheet,https://www.onsemi.com/pdf/datasheet/mc34064-d.pdf
+U2,MC34064,6,NC,NC,4820,148,datasheet,https://www.onsemi.com/pdf/datasheet/mc34064-d.pdf
+U2,MC34064,4,GND,GND,5034,100,datasheet,https://www.onsemi.com/pdf/datasheet/mc34064-d.pdf
+U2,MC34064,5,NC,NC,4820,100,datasheet,https://www.onsemi.com/pdf/datasheet/mc34064-d.pdf
+U3,74HC164D,1,DSA,DSA,14025,494,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,14,VCC,VCC,13822,494,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,2,DSB,DSB,14025,447,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,13,Q7,Q7,13822,447,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,3,Q0,Q0,14025,401,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,12,Q6,Q6,13822,401,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,4,Q1,Q1,14025,354,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,11,Q5,Q5,13822,354,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,5,Q2,Q2,14025,308,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,10,Q4,Q4,13822,308,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,6,Q3,Q3,14025,261,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,9,/MR,/MR,13822,261,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,7,GND,GND,14025,215,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U3,74HC164D,8,CP,CP,13822,215,datasheet,https://assets.nexperia.com/documents/data-sheet/74HC_HCT164.pdf
+U4,27C256 (user confirmed),15,D3,D3,3679,1657,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),14,VSS,VSS,3067,1657,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),16,D4,D4,3679,1560,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),13,D2,D2,3067,1560,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),17,D5,D5,3679,1463,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),12,D1,D1,3067,1463,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),18,D6,D6,3679,1366,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),11,D0,D0,3067,1366,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),19,D7,D7,3679,1269,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),10,A0,A0,3067,1269,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),20,/CE,/CE,3679,1173,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),9,A1,A1,3067,1173,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),21,A10,A10,3679,1076,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),8,A2,A2,3067,1076,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),22,/OE,/OE,3679,979,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),7,A3,A3,3067,979,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),23,A11,A11,3679,882,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),6,A4,A4,3067,882,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),24,A9,A9,3679,786,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),5,A5,A5,3067,786,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),25,A8,A8,3679,689,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),4,A6,A6,3067,689,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),26,A13,A13,3679,592,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),3,A7,A7,3067,592,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),27,A14,A14,3679,495,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),2,A12,A12,3067,495,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),28,VCC,VCC,3679,398,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U4,27C256 (user confirmed),1,VPP,VPP,3067,398,datasheet,https://www.silicon-ark.co.uk/datasheets/m27c256-datasheet-st.pdf
+U5,SMP220SRI,1,VIN,VIN,9211,1178,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,2,NC,NC,9211,1130,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,3,NC,NC,9211,1083,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,4,REXT+,Rext+,9211,1036,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,5–6,REXT−,Rext−,9211,961,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,7,FAULT,FLT,9211,894,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,8,CS,CS,9211,846,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,9,VS,VS,9211,800,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,10,CEXT,Cext,9211,752,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,20,DRAIN,DRN,8852,1178,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,19,NC,NC,8852,1130,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,18,NC,NC,8852,1083,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,14–17,COM,COM,8852,985,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,13,VBIAS,Vbias,8852,846,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,12,FEEDBACK,FB,8852,800,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U5,SMP220SRI,11,EA IN,EA IN,8852,752,datasheet,https://www.datasheetarchive.com/datasheet/2aad000c6aa97fe7?term=smp220
+U6,RA7606,17,,,6203,1179,provisional numbering; no pinout,
+U6,RA7606,16,,,6156,1179,provisional numbering; no pinout,
+U6,RA7606,15,,,6108,1179,provisional numbering; no pinout,
+U6,RA7606,14,,,6060,1179,provisional numbering; no pinout,
+U6,RA7606,13,,,6012,1179,provisional numbering; no pinout,
+U6,RA7606,12,,,5965,1179,provisional numbering; no pinout,
+U6,RA7606,11,,,5917,1179,provisional numbering; no pinout,
+U6,RA7606,10,,,5869,1179,provisional numbering; no pinout,
+U6,RA7606,9,,,5822,1179,provisional numbering; no pinout,
+U6,RA7606,8,,,5774,1179,provisional numbering; no pinout,
+U6,RA7606,7,,,5726,1179,provisional numbering; no pinout,
+U6,RA7606,29,,,6203,507,provisional numbering; no pinout,
+U6,RA7606,30,,,6156,507,provisional numbering; no pinout,
+U6,RA7606,31,,,6108,507,provisional numbering; no pinout,
+U6,RA7606,32,,,6060,507,provisional numbering; no pinout,
+U6,RA7606,33,,,6012,507,provisional numbering; no pinout,
+U6,RA7606,34,,,5965,507,provisional numbering; no pinout,
+U6,RA7606,35,,,5917,507,provisional numbering; no pinout,
+U6,RA7606,36,,,5869,507,provisional numbering; no pinout,
+U6,RA7606,37,,,5822,507,provisional numbering; no pinout,
+U6,RA7606,38,,,5774,507,provisional numbering; no pinout,
+U6,RA7606,39,,,5726,507,provisional numbering; no pinout,
+U6,RA7606,18,,,6296,1076,provisional numbering; no pinout,
+U6,RA7606,19,,,6296,1028,provisional numbering; no pinout,
+U6,RA7606,20,,,6296,981,provisional numbering; no pinout,
+U6,RA7606,21,,,6296,933,provisional numbering; no pinout,
+U6,RA7606,22,,,6296,885,provisional numbering; no pinout,
+U6,RA7606,23,,,6296,837,provisional numbering; no pinout,
+U6,RA7606,24,,,6296,789,provisional numbering; no pinout,
+U6,RA7606,25,,,6296,742,provisional numbering; no pinout,
+U6,RA7606,26,,,6296,694,provisional numbering; no pinout,
+U6,RA7606,27,,,6296,646,provisional numbering; no pinout,
+U6,RA7606,28,,,6296,598,provisional numbering; no pinout,
+U6,RA7606,6,,,5632,1076,provisional numbering; no pinout,
+U6,RA7606,5,,,5632,1028,provisional numbering; no pinout,
+U6,RA7606,4,,,5632,981,provisional numbering; no pinout,
+U6,RA7606,3,,,5632,933,provisional numbering; no pinout,
+U6,RA7606,2,,,5632,885,provisional numbering; no pinout,
+U6,RA7606,1,,,5632,837,provisional numbering; no pinout,
+U6,RA7606,44,,,5632,789,provisional numbering; no pinout,
+U6,RA7606,43,,,5632,742,provisional numbering; no pinout,
+U6,RA7606,42,,,5632,694,provisional numbering; no pinout,
+U6,RA7606,41,,,5632,646,provisional numbering; no pinout,
+U6,RA7606,40,,,5632,598,provisional numbering; no pinout,
+U7,LM431ACM,1,K,K,9086,328,datasheet,https://www.ti.com/lit/ds/symlink/lm431.pdf
+U7,LM431ACM,8,REF,REF,8880,328,datasheet,https://www.ti.com/lit/ds/symlink/lm431.pdf
+U7,LM431ACM,2,A,A,9086,281,datasheet,https://www.ti.com/lit/ds/symlink/lm431.pdf
+U7,LM431ACM,7,A,A,8880,281,datasheet,https://www.ti.com/lit/ds/symlink/lm431.pdf
+U7,LM431ACM,3,A,A,9086,233,datasheet,https://www.ti.com/lit/ds/symlink/lm431.pdf
+U7,LM431ACM,6,A,A,8880,233,datasheet,https://www.ti.com/lit/ds/symlink/lm431.pdf
+U7,LM431ACM,4,NC,NC,9086,185,datasheet,https://www.ti.com/lit/ds/symlink/lm431.pdf
+U7,LM431ACM,5,NC,NC,8880,185,datasheet,https://www.ti.com/lit/ds/symlink/lm431.pdf
+U8,ULN2004A,1,1B,1B,2814,1389,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,16,1C,1C,2603,1389,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,2,2B,2B,2814,1342,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,15,2C,2C,2603,1342,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,3,3B,3B,2814,1295,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,14,3C,3C,2603,1295,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,4,4B,4B,2814,1247,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,13,4C,4C,2603,1247,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,5,5B,5B,2814,1200,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,12,5C,5C,2603,1200,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,6,6B,6B,2814,1153,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,11,6C,6C,2603,1153,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,7,7B,7B,2814,1105,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,10,7C,7C,2603,1105,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,8,E,E,2814,1058,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U8,ULN2004A,9,COM,COM,2603,1058,datasheet,https://www.ti.com/lit/ds/symlink/uln2003a.pdf
+U10,MC34072,1,OUT1,O1,6620,601,datasheet,https://www.onsemi.com/pdf/datasheet/mc34072-d.pdf
+U10,MC34072,8,VCC,VCC,6417,601,datasheet,https://www.onsemi.com/pdf/datasheet/mc34072-d.pdf
+U10,MC34072,2,IN1−,I1−,6620,554,datasheet,https://www.onsemi.com/pdf/datasheet/mc34072-d.pdf
+U10,MC34072,7,OUT2,O2,6417,554,datasheet,https://www.onsemi.com/pdf/datasheet/mc34072-d.pdf
+U10,MC34072,3,IN1+,I1+,6620,506,datasheet,https://www.onsemi.com/pdf/datasheet/mc34072-d.pdf
+U10,MC34072,6,IN2−,I2−,6417,506,datasheet,https://www.onsemi.com/pdf/datasheet/mc34072-d.pdf
+U10,MC34072,4,VEE,VEE,6620,458,datasheet,https://www.onsemi.com/pdf/datasheet/mc34072-d.pdf
+U10,MC34072,5,IN2+,I2+,6417,458,datasheet,https://www.onsemi.com/pdf/datasheet/mc34072-d.pdf
+ISO1,CNY17-3,1,A,A,2477,1382,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO1,CNY17-3,6,B,B,2169,1382,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO1,CNY17-3,2,K,K,2477,1288,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO1,CNY17-3,5,C,C,2169,1288,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO1,CNY17-3,3,NC,NC,2477,1194,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO1,CNY17-3,4,E,E,2169,1194,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO2,CNY17-3,1,A,A,2477,1045,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO2,CNY17-3,6,B,B,2169,1045,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO2,CNY17-3,2,K,K,2477,949,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO2,CNY17-3,5,C,C,2169,949,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO2,CNY17-3,3,NC,NC,2477,854,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO2,CNY17-3,4,E,E,2169,854,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO3,CNY17-3,1,A,A,2477,700,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO3,CNY17-3,6,B,B,2169,700,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO3,CNY17-3,2,K,K,2477,604,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO3,CNY17-3,5,C,C,2169,604,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO3,CNY17-3,3,NC,NC,2477,509,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO3,CNY17-3,4,E,E,2169,509,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO4,CNY17-3,4,E,E,2477,327,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO4,CNY17-3,3,NC,NC,2169,327,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO4,CNY17-3,5,C,C,2477,234,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO4,CNY17-3,2,K,K,2169,234,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO4,CNY17-3,6,B,B,2477,140,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf
+ISO4,CNY17-3,1,A,A,2169,140,datasheet,https://www.onsemi.com/pdf/datasheet/cny17-1-d.pdf

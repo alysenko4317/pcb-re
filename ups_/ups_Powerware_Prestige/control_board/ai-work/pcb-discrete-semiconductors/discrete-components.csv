@@ -1,0 +1,106 @@
+﻿Side,Reference,Observed/candidate code,Part / candidate,Package,Pin 1..n / A K,Confidence,X original px,Y original px,Notes,Source
+f,Q1,702,2N7002,SOT-23,G S D,high,1834,1031,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,Q2,702,2N7002,SOT-23,G S D,high,1837,825,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,Q4?,702,2N7002,SOT-23,G S D,high,1834,612,silkscreen partly hidden; Q3A footprint is unpopulated,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,Q3,702,2N7002,SOT-23,G S D,high,1834,358,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,Q54,702,2N7002,SOT-23,G S D,high,1666,209,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,D1,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,1915,1672,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,Q58,R1A,MMBT3904 / SST3904,SOT-23,B E C,high,1291,622,,https://smdcode.net/uploads/Files/Datasheet/1A/MMBT3904-1.pdf
+f,VR1,MP; lot M704?,1SMB36AT3 / SMBJ36A,SMB / DO-214AA,A K,probable,1522,1045,+ board mark and package notch at right; exact references of last three partly obscured,https://tvsat.com.pl/PDF/1/1smbxxx_on.pdf
+f,VR2,MP; lot M704?,1SMB36AT3 / SMBJ36A,SMB / DO-214AA,A K,probable,1522,863,+ board mark and package notch at right; exact references of last three partly obscured,https://tvsat.com.pl/PDF/1/1smbxxx_on.pdf
+f,VR3?,MP; lot M704?,1SMB36AT3 / SMBJ36A,SMB / DO-214AA,A K,probable,1522,651,+ board mark and package notch at right; exact references of last three partly obscured,https://tvsat.com.pl/PDF/1/1smbxxx_on.pdf
+f,VR13?,MP; lot M704?,1SMB36AT3 / SMBJ36A,SMB / DO-214AA,A K,probable,1328,388,+ board mark and package notch at right; exact references of last three partly obscured,https://tvsat.com.pl/PDF/1/1smbxxx_on.pdf
+f,VR?,MP; lot M704?,1SMB36AT3 / SMBJ36A,SMB / DO-214AA,A K,probable,1368,167,+ board mark and package notch at right; exact references of last three partly obscured,https://tvsat.com.pl/PDF/1/1smbxxx_on.pdf
+f,Q48,R1A,MMBT3904 / SST3904,SOT-23,B E C,high,1975,612,,https://smdcode.net/uploads/Files/Datasheet/1A/MMBT3904-1.pdf
+f,Q49,R1A,MMBT3904 / SST3904,SOT-23,B E C,high,2657,395,,https://smdcode.net/uploads/Files/Datasheet/1A/MMBT3904-1.pdf
+f,Q5A?,P1F,PZT2222A,SOT-223,B C E C,high,3455,1948,"P1F leg positions visible; apparent overlapping/reworked device next to Q5, reference uncertain",https://www.mouser.com/datasheet/2/916/PZT2222A-2939092.pdf
+f,D57,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,3030,1858,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,D18,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,2778,925,white band below; + silkscreen,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+f,D44,color bands,glass diode; exact type unknown,MiniMELF / SOD-80,A K,unknown,2614,915,band near top; verify polarity,
+f,VR7,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,2820,657,white band near top; + silkscreen,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+f,D58,color bands,glass diode; exact type unknown,MiniMELF / SOD-80,A K,unknown,2814,239,+ at top,
+f,D42,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,2656,160,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,Q34,FT960,MMFT960T1,SOT-223,G D S D,high,4143,1933,,https://www.bitsavers.org/components/motorola/_dataBooks/1991_DL126r3_Motorola_Small-Signal_Transistors_FETs_and_Diodes.pdf
+f,Q39,weak,MMBT3906,SOT-23,B E C,probable,3904,1818,,https://www.mouser.com/datasheet/2/149/MMBT3906-196173.pdf
+f,Q56,R1A,MMBT3904 / SST3904,SOT-23,B E C,high,5068,401,,https://smdcode.net/uploads/Files/Datasheet/1A/MMBT3904-1.pdf
+f,D20,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,4870,397,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,D54,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,6591,1445,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,D53,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,6502,851,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,D59,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,7037,166,white band top,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+f,D27,37 / PH (partial),BYD37 series?,SOD-87 (probable),A K,probable,7340,1448,white band left,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+f,D26,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,7335,692,white band below,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+f,D28,37K,BYD37K,SOD-87,A K,high,8671,1128,,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+f,D19,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,9047,466,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,Q35,702,2N7002,SOT-23,G S D,high,9193,2030,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,VR6,color bands,glass diode; exact type unknown,MiniMELF / SOD-80,A K,unknown,9025,2024,+ below; bands uncertain,
+f,Q57,P1F,PZT2222A,SOT-223,B C E C,high,8999,1688,,https://www.mouser.com/datasheet/2/916/PZT2222A-2939092.pdf
+f,Q27,weak,MMBT3906,SOT-23,B E C,probable,10227,1492,schematic 2N3906,https://www.mouser.com/datasheet/2/149/MMBT3906-196173.pdf
+f,Q31,702,2N7002,SOT-23,G S D,high,10211,1272,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,Q8,weak,MMBT3906,SOT-23,B E C,probable,9786,1539,analogous driver; unreadable code,https://www.mouser.com/datasheet/2/149/MMBT3906-196173.pdf
+f,Q7,R1A,MMBT3904 / SST3904,SOT-23,B E C,high,9619,1530,,https://smdcode.net/uploads/Files/Datasheet/1A/MMBT3904-1.pdf
+f,Q6,weak,MMBT3906,SOT-23,B E C,probable,9425,1527,,https://www.mouser.com/datasheet/2/149/MMBT3906-196173.pdf
+f,Q10,702,2N7002,SOT-23,G S D,high,9613,1103,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,Q9,702,2N7002,SOT-23,G S D,high,9402,1106,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,D22,color bands,21 V Zener (schematic),MiniMELF / SOD-80,A K,probable,10555,1531,K orientation tentative based on bands; verify,user schematic; voltage not measured
+f,D43,color bands,glass diode; exact type unknown,MiniMELF / SOD-80,A K,unknown,9526,1382,+ right,
+f,D4,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,10581,1239,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,D11,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,9775,958,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,Q25,P1F,PZT2222A,SOT-223,B C E C,high,10314,372,,https://www.mouser.com/datasheet/2/916/PZT2222A-2939092.pdf
+f,D13,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,10600,398,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,Q26,702,2N7002,SOT-23,G S D,high,10552,255,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,D14,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,9723,443,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,Q? R1A,R1A,MMBT3904 / SST3904,SOT-23,B E C,high,9730,270,reference partly covered by silk,https://smdcode.net/uploads/Files/Datasheet/1A/MMBT3904-1.pdf
+f,D? glass,color bands,glass diode; exact type unknown,MiniMELF / SOD-80,A K,unknown,9489,469,reference obscured; band below,
+f,D8,color bands,21 V Zener (schematic),MiniMELF / SOD-80,A K,probable,12453,1521,K orientation tentative based on bands; verify,user schematic; voltage not measured
+f,Q13,weak,MMBT3906,SOT-23,B E C,probable,12220,1436,from schematic,https://www.mouser.com/datasheet/2/149/MMBT3906-196173.pdf
+f,D10,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,12567,1228,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,Q17,702,2N7002,SOT-23,G S D,high,12220,1094,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,D15,color bands,21 V Zener (schematic),MiniMELF / SOD-80,A K,probable,11458,1516,K orientation tentative based on bands; verify,user schematic; voltage not measured
+f,Q20,weak,MMBT3906,SOT-23,B E C,probable,11231,1473,from analogous driver,https://www.mouser.com/datasheet/2/149/MMBT3906-196173.pdf
+f,Q24,weak,2N7002,SOT-23,G S D,probable,11237,1270,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,D7,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,11579,1198,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,Q11,P1F,PZT2222A,SOT-223,B C E C,high,12367,351,,https://www.mouser.com/datasheet/2/916/PZT2222A-2939092.pdf
+f,Q18,P1F,PZT2222A,SOT-223,B C E C,high,11324,348,,https://www.mouser.com/datasheet/2/916/PZT2222A-2939092.pdf
+f,D12,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,11958,287,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+f,Q12,702,2N7002,SOT-23,G S D,high,12097,113,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,Q19,702,2N7002,SOT-23,G S D,high,11815,112,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+f,Q36,FT107,MMFT107T1,SOT-223,G D S D,high,13805,1761,,https://www.onsemi.com/download/data-sheet/pdf/mmft107t1-d.pdf
+f,Q55,FT107,MMFT107T1,SOT-223,G D S D,high,13925,1294,,https://www.onsemi.com/download/data-sheet/pdf/mmft107t1-d.pdf
+f,Q37,R1A,MMBT3904 / SST3904,SOT-23,B E C,high,13662,1470,,https://smdcode.net/uploads/Files/Datasheet/1A/MMBT3904-1.pdf
+f,Q38,illegible,unknown power semiconductor,TO-252 / DPAK (probable),? ? ? ?,unknown,13447,1837,"Motorola logo; faint code resembles D117 (MJD117 candidate), but not confirmed; pin functions not assigned",
+f,D37,color bands,glass diode; exact type unknown,MiniMELF / SOD-80,A K,unknown,14025,1736,+ below,
+f,D40,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,13381,1469,,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+f,D39,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,13453,1245,,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+f,D17,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,13734,1021,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,VR11,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,1745,1384,JT marking visible after contrast inspection; broad pin 1,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,VR9,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,1359,834,JT marking visible after contrast inspection; broad pin 1,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,D60,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,1530,639,JT marking visible after contrast inspection; broad pin 1,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,VR10,JT,BAS28,SOT-143B,K1 K2 A2 A1,high,2102,1184,JT marking visible after contrast inspection; broad pin 1,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,Q32,R2A,MMBT3906 / SST3906,SOT-23,B E C,high,2653,727,,https://media.digikey.com/pdf/Data%20Sheets/Diodes%20PDFs/2N3906DI.pdf
+b,D36,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,4419,2032,white band top; code partly hidden around cylinder,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+b,D51,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,4593,2032,white band top; code partly hidden around cylinder,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+b,D50,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,4833,2032,white band top; code partly hidden around cylinder,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+b,D52,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,5022,2032,white band top; code partly hidden around cylinder,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+b,D34,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,7043,2029,,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+b,D55,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,6447,291,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,D33,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,7749,2072,,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+b,D32,PH / J / 7 (partial),Philips diode; variant unknown,SOD-87 (probable),A K,unknown,8522,2090,,https://www.raffia.ch/content/datasheets/volume02/SMD_MarkingCodes_Philips.pdf
+b,Q33,weak,MMBT3906,SOT-23,B E C,probable,8885,650,,https://www.mouser.com/datasheet/2/149/MMBT3906-196173.pdf
+b,D48,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,9260,1564,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,Q29,R2A,MMBT3906 / SST3906,SOT-23,B E C,high,10003,1522,,https://media.digikey.com/pdf/Data%20Sheets/Diodes%20PDFs/2N3906DI.pdf
+b,Q28,R1A,MMBT3904 / SST3904,SOT-23,B E C,high,9964,1258,,https://smdcode.net/uploads/Files/Datasheet/1A/MMBT3904-1.pdf
+b,Q30,702,2N7002,SOT-23,G S D,high,10187,1259,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+b,D3,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,10561,1295,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,D2,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,10775,1290,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,Q22,weak,MMBT3906,SOT-23,B E C,probable,11195,1599,,https://www.mouser.com/datasheet/2/149/MMBT3906-196173.pdf
+b,Q21,weak,MMBT3904,SOT-23,B E C,probable,11186,1307,,https://smdcode.net/uploads/Files/Datasheet/1A/MMBT3904-1.pdf
+b,Q23,weak,2N7002,SOT-23,G S D,probable,11411,1071,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+b,D6,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,11822,1490,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,D5,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,11811,1299,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,Q15,weak,MMBT3906,SOT-23,B E C,probable,12062,1589,,https://www.mouser.com/datasheet/2/149/MMBT3906-196173.pdf
+b,Q14,weak,MMBT3904,SOT-23,B E C,probable,12040,1301,,https://smdcode.net/uploads/Files/Datasheet/1A/MMBT3904-1.pdf
+b,Q16,702,2N7002,SOT-23,G S D,high,12217,1298,,https://www.onsemi.com/download/data-sheet/pdf/nds7002a-d.pdf
+b,D16,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,12873,1156,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,D9,JT?,BAS28,SOT-143B,K1 K2 A2 A1,probable,12736,979,,https://assets.nexperia.com/documents/data-sheet/BAS28.pdf
+b,Q42,?,unknown transistor,SOT-23,? ? ?,unknown,13406,237,,
+f,Q5B?,illegible,unknown power semiconductor,TO-252 / DPAK (probable),? ? ? ?,unknown,3306,1942,overlapping bodies; exact model and pad identity cannot be assigned safely,
