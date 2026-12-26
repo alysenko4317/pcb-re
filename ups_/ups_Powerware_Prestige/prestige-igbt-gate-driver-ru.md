@@ -2,9 +2,15 @@
 
 Дискретный драйвер силового IGBT с трансформаторной развязкой, восстановленный по плате управления online-UPS Powerware 9 Prestige.
 
-[![Схема одного канала драйвера](./control_board/gate_drv_sch.png)](./control_board/gate_drv_sch.png)
+[![Схема одного канала драйвера](./control_board/mge-pulsar-gate-driver-1.svg)](./control_board/mge-pulsar-gate-driver-1.svg)
 
-На схеме показан один канал. Обозначения элементов соответствуют восстановленной схеме, а не обязательно заводской документации. Описание ниже — интерпретация схемы с учётом наблюдений при первоначальном ремонте; осциллограммы и некоторые номиналы не сохранились.
+На схеме показан один канал, драйвер 1 / T2. Обозначения элементов соответствуют восстановленной схеме, а не обязательно заводской документации. Описание ниже — интерпретация схемы с учётом наблюдений при первоначальном ремонте; осциллограммы и некоторые номиналы не сохранились.
+
+Четыре канала драйверов собраны в [`control_board/mge-pulsar-gate-drivers-preview.svg`](./control_board/mge-pulsar-gate-drivers-preview.svg). Вариант с полным изображением разъёма сопряжения — [`control_board/mge-pulsar-gate-drivers.svg`](./control_board/mge-pulsar-gate-drivers.svg). Силовая часть платы — [`power_board/mge-pulsar-power-preview.svg`](./power_board/mge-pulsar-power-preview.svg), полный разъём — [`power_board/mge-pulsar-power.svg`](./power_board/mge-pulsar-power.svg). Совпадающие метки `P1`–`P11` обозначают одни и те же соединения.
+
+Перечисленные SVG — это разбиение цельного [`sch-all.svg`](./sch-all.svg) на части. Сам цельный экспорт остаётся в репозитории. Исходник sPlan — [`sch.spl8`](./sch.spl8); исправления позиционных обозначений после сверки с фотографиями пока есть только в SVG. Четыре канала драйверов на плате управления отмечены в [`control_board/ai-work/pcb-driver-panoramas-labeled/`](./control_board/ai-work/pcb-driver-panoramas-labeled/): канал 1 / T2, канал 2 / T3, канал 3 / T4 и канал 4. Разбор одного канала в этом файле относится прежде всего к обозначениям первого канала (`Q11`…`Q17`, `D8`, `D9`, `D10`, `D12`, `D16` и т.д.).
+
+На корпусах платы читается маркировка `JT`, что соответствует **BAS28**. В более ранних рисунках те же сдвоенные диоды были подписаны как **BAS25**. Это вывод по маркировке, без электрической проверки. Транзисторы на плате — SMD (`PZT2222A`, `2N7002`, `MMBT3904`/`MMBT3906` или аналоги), даже если на схеме использованы имена выводных семейств. `Q14`, `Q15` и `Q16` первого канала стоят на стороне пайки.
 
 ## 1. Принцип передачи сигнала и питания
 
@@ -206,6 +212,13 @@ Vge IGBT становится низким / отрицательным
 
 Дополнительные материалы:
 
+- [README проекта](./README.md) — общий контекст UPS, прошивки и платы управления.
+- [`control_board/mge-pulsar-gate-driver-1.svg`](./control_board/mge-pulsar-gate-driver-1.svg) — схема первого канала.
+- [`control_board/mge-pulsar-gate-drivers-preview.svg`](./control_board/mge-pulsar-gate-drivers-preview.svg) — четыре канала драйверов.
+- [`control_board/mge-pulsar-gate-drivers.svg`](./control_board/mge-pulsar-gate-drivers.svg) — те же каналы с полным разъёмом сопряжения.
+- [`sch-all.svg`](./sch-all.svg) — цельный экспорт полной схемы.
+- [Размеченные панорамы драйверов](./control_board/ai-work/pcb-driver-panoramas-labeled/panorama_face_marked.jpg) и [таблица дискретных полупроводников](./control_board/ai-work/pcb-discrete-semiconductors/discrete-components.csv).
+- Локальные даташиты: [`components/pzt2222a_P1F.pdf`](./components/pzt2222a_P1F.pdf), [`components/sst3904_R1A.pdf`](./components/sst3904_R1A.pdf), [`components/sst3906_R2A.pdf`](./components/sst3906_R2A.pdf).
 - [Texas Instruments — Why use a Gate Drive Transformer? (SLLA602)](https://www.ti.com/lit/pdf/slla602), общие принципы передачи энергии и сигнала через GDT; не документация на данный драйвер.
 - [onsemi — 2N7000 / 2N7002 / NDS7002A](https://www.onsemi.com/pdf/datasheet/nds7002a-d.pdf), справочные параметры малосигнальных MOSFET.
 
