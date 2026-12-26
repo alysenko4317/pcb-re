@@ -29,7 +29,7 @@ Click the image to open the full-size version.
 
 ### Manufacturer documentation and model variants
 
-- [Powerware 9 Prestige Series User's Guide, 600–1800 VA (PDF)](https://powerprosinc.com/files/powerware-prestige-600-1800-user-manual.pdf) — manufacturer manual, dated 20 February 2001; a copy was also supplied with the project materials. [Alternative HTML copy](https://www.manualslib.com/manual/521238/Powerware-Prestige-Series-9.html).
+- [Powerware 9 Prestige Series User's Guide, 600–1800 VA (PDF)](https://powerprosinc.com/files/powerware-prestige-600-1800-user-manual.pdf) — manufacturer manual, dated 20 February 2001. A local copy is stored as [`Powerware PRESTIGE User Manual.pdf`](./Powerware%20PRESTIGE%20User%20Manual.pdf). [Alternative HTML copy](https://www.manualslib.com/manual/521238/Powerware-Prestige-Series-9.html).
 - [Powerware 9 Prestige product brochure (PDF, August 2000)](https://unitedpowerups.com/wp-content/uploads/2017/03/Prestige9.pdf) — family overview, ratings, operating characteristics and accessories. It also covers larger models, which should not be assumed to share this circuit.
 
 The user guide is especially useful for identifying units by their model codes, interpreting front-panel indications and alarm conditions (chapter 7), and working with the serial interface (chapter 5). It is an operating manual, **not** a component-level service manual. No verified manufacturer service schematic for the examined board revision was located.
@@ -85,16 +85,19 @@ This is a distinctly older design, typical of equipment from the 1990s: even the
 
 Artifacts in the repo:
 
-- `./power_board/sch.spl8`  
-  Reverse-drawn **schematic** of the power board in **sPlan 8** format.  
-  > Status: ~**90% complete** – good enough to understand the topology, although some minor details may still be missing.
+- [`./sch.spl8`](./sch.spl8)  
+  Reverse-drawn **schematic** in **sPlan 8** format. This is the editable source.  
+  > Status: ~**90% complete** – good enough to understand the topology, although some minor details may still be missing. The sPlan file has **not** yet received the later positional-designator corrections that currently exist only in the SVG export.
 
-- [`./power_board/sch.svg`](./power_board/sch.svg)  
-  SVG export of the same schematic for convenient viewing directly on GitHub. Unlike the old overview image, this is the **full power-board schematic**, including the reconstructed power stages, four gate-driver channels and associated circuitry (not a complete factory schematic).
+- [`./sch-all.svg`](./sch-all.svg)  
+  Current SVG export of the combined schematic for convenient viewing. Unlike the old overview image, this is the **full reconstructed schematic**, including the power stages, four gate-driver channels and associated circuitry (not a complete factory schematic).
 
-  [![Power board schematic](./power_board/sch.svg)](./power_board/sch.svg)
+  [![Combined schematic](./sch-all.svg)](./sch-all.svg)
 
-  > The **sPlan file remains the primary editable source**. The SVG is intended as a convenient viewable/exported version and is kept synchronized with it.
+  > The SVG is the current viewable drawing. After AI-assisted comparison with the PCB photos, many copied gate-driver designators were corrected in this export. Those corrections have **not** been transferred back into `sch.spl8`, so a fresh sPlan export would overwrite them. Orange labels with a trailing `?` mark candidate mappings that still need verification; a dash marks a copied symbol with no separate PCB equivalent. [`./sch-all.svg.bak`](./sch-all.svg.bak) is the previous SVG export, before those designator corrections.
+
+- [`./power_board/sch_overview.png`](./power_board/sch_overview.png)  
+  Older overview image of the power-stage topology. Useful as a compact visual summary; the SVG is the more complete drawing.
 
 ### IGBT gate driver
 
@@ -102,7 +105,11 @@ One isolated gate-driver channel is also available as a separate schematic image
 
 [![IGBT gate driver schematic](./control_board/gate_drv_sch.png)](./control_board/gate_drv_sch.png)
 
+A longer Russian description of the same channel is in [`prestige-igbt-gate-driver-ru.md`](./prestige-igbt-gate-driver-ru.md). The four physical driver channels on the control board are colour-coded on the labelled panoramas in [`control_board/ai-work/pcb-driver-panoramas-labeled/`](./control_board/ai-work/pcb-driver-panoramas-labeled/).
+
 The driver is implemented entirely from discrete components and uses a **high-frequency isolation transformer**. The primary-side transistors **Q11/Q12** form the excitation/control circuit of the transformer. The reconstructed circuit is consistent with high-frequency excitation controlled by the logic side rather than transmission of a static level. The exact carrier frequency, modulation and timing have not been established.
+
+The separate PNG still labels the dual SOT-143 diodes as **BAS25**. Photographic marking `JT` on the control board is consistent with **BAS28**; this identification is from package marking and should be confirmed before any parts substitution. On the PCB the corresponding transistors are SMD types (`PZT2222A`, `2N7002`, `MMBT3904`/`MMBT3906` or equivalent), even where the reconstructed schematic uses the through-hole family names.
 
 On the isolated secondary side, the same transformer provides both **power and control information** for the driver:
 
@@ -123,6 +130,14 @@ This arrangement is an interesting example of an isolated, transformer-powered *
   **Important note:** this is **not** a manufacturing-ready PCB:
   - element sizes and track widths may not match the original,
   - main purpose is to **match front/back layers and connections** for schematic reverse-engineering.
+
+Photo templates used for tracing:
+
+- Component side: [`./power_board/pcb/orig/face_side.jpg`](./power_board/pcb/orig/face_side.jpg), [`./power_board/pcb/orig/face_side_a.jpg`](./power_board/pcb/orig/face_side_a.jpg)
+- Solder side: [`./power_board/pcb/orig/back_side.jpg`](./power_board/pcb/orig/back_side.jpg), [`./power_board/pcb/orig/back_side_a.jpg`](./power_board/pcb/orig/back_side_a.jpg)
+- Additional processed views: [`./power_board/pcb/IMG_1028_1 (285_2_-20).jpg`](<./power_board/pcb/IMG_1028_1 (285_2_-20).jpg>), [`./power_board/pcb/IMG_1030_1_adj_2.jpg`](./power_board/pcb/IMG_1030_1_adj_2.jpg)
+
+The power-board silkscreen includes `SW REV 101073` and a 2001 date code. The examined control board carries a matching `101073145B` barcode family.
 
 ### Repair that led to this reverse engineering
 
@@ -149,8 +164,23 @@ Identification from the component-side panorama:
 | `MC68HC11K1CFN4`, `2D56N`, `ZQELB9647` | Motorola M68HC11 **K1** MCU, 84-pin PLCC; ROM disabled, 768 B internal RAM, 640 B internal EEPROM, non-multiplexed external bus, four hardware PWM channels, enhanced timer, ADC, SCI and SPI |
 | `C16.000` | 16 MHz crystal; consistent with a 4 MHz E-clock on the HC11K1 |
 | U4 / `143650345-000` / `VERSION 02.13` / `© EXIDE EL. 1995` / `9E7E` | External firmware EPROM label; 32 KiB AT27C256 per the programmer record |
-| `RA7606`, `RAY Y 9525` (as read from photograph) | Unidentified IC; see revision comparison below. No verified data sheet or pinout located |
+| `RA7606`, `RAY Y 9525` (as read from photograph) | Unidentified PLCC-44 IC; see revision comparison below. No verified data sheet or pinout located. A short unverified note is stored as [`components/RA7606.txt`](./components/RA7606.txt) |
 | `101073145B` / `SP123100` | Control board barcode label (photographic reading; useful search identifiers) |
+
+Other ICs identified from the component-side panorama and datasheet pinouts (photographic reading, not a continuity survey):
+
+| Ref | Identification | Role suggested by the part type |
+|---|---|---|
+| U2 | MC34064 | Undervoltage / reset supervisor |
+| U3 | 74HC164D | 8-bit serial-in parallel-out shift register |
+| U5 | SMP220SRI | Off-line switch-mode controller, consistent with a local auxiliary supply |
+| U6 | RA7606 | Unknown PLCC-44 device |
+| U7 | LM431ACM | Adjustable shunt reference |
+| U8 | ULN2004A | Seven-channel Darlington driver, typically for relays or similar loads |
+| U10 | MC34072 | Dual op-amp |
+| ISO1–ISO4 | CNY17-3 | Optocouplers; ISO4 is rotated 180° relative to the other three |
+
+Pin functions from the datasheets, with panorama coordinates, are tabulated in [`control_board/ai-work/pcb-ic-pinouts/pinout-map.csv`](./control_board/ai-work/pcb-ic-pinouts/pinout-map.csv). These are package pinouts, not traced board nets.
 
 The K1 derivative is important for reverse engineering: unlike the common A-series HC11 variants, its reset-default peripheral register block starts at `0x0000`, and its internal RAM extends to `0x037F` in the default overlapping register/RAM arrangement. The 640-byte internal EEPROM normally starts at `0x0D80` when enabled. INIT/INIT2 and CONFIG may change the mappings. Therefore an A8/A1 register-symbol map should not simply be reused for this board.
 
@@ -160,6 +190,7 @@ Component documentation:
 - [Motorola M68HC11 Reference Manual, Rev. 3 (1991, PDF)](https://bitsavers.trailing-edge.com/components/motorola/68HC11/1991_M68HC11RM_Reference_Manual_Rev3.pdf) — CPU architecture and instruction set; use the K-series device documentation for derivative-specific registers.
 - [Freescale AN1242 — external memory interfaces](https://www.nxp.com/docs/en/application-note/AN1242.pdf) — includes the non-multiplexed K-series family.
 - [Atmel AT27C256R data sheet](https://www.alldatasheet.com/datasheet-pdf/pdf/56140/ATMEL/AT27C256.html) — 32K × 8 OTP EPROM; package and programming details depend on the exact physical suffix.
+- Local copies of several component documents are collected in [`./components/`](./components/), including the K-series technical summary, AT27C256, gate-driver transistors and selected power semiconductors.
 
 
 Artifacts:
@@ -179,6 +210,36 @@ Artifacts:
   These panoramas are intended for **component identification** (all SMD markings are readable)
   and for cross-checking the Sprint-Layout project.
 
+  The Photoshop AutoMerge panoramas above look smoother, but they are a poor match as Sprint-Layout templates. For tracing, the manually stitched images are more usable: [`IMG_P_C.jpg`](./control_board/pano/IMG_P_C.jpg) (component side), [`IMG_P_C-HL.jpg`](./control_board/pano/IMG_P_C-HL.jpg) (same view with local highlighting), [`IMG_B_P.jpg`](./control_board/pano/IMG_B_P.jpg) (solder side) and [`IMG_B_P_VF.jpg`](./control_board/pano/IMG_B_P_VF.jpg) / [`panorama_back_FV.jpg`](./control_board/pano/panorama_back_FV.jpg) (solder side flipped to the same left-right orientation as the component side). See [`control_board/pano/info.txt`](./control_board/pano/info.txt).
+
+- `./control_board/sch_psu_templ.spl8`  
+  sPlan template related to the control-board auxiliary supply. Treat it as a working fragment, not as a finished control-board schematic.
+
+### Control-board photo markup (`ai-work`)
+
+The folder [`./control_board/ai-work/`](./control_board/ai-work/) contains later photographic mark-up of the same panoramas. It is working material for tracking which parts have already been placed on the schematic, not a substitute for continuity checks.
+
+| Folder | Contents |
+|---|---|
+| [`pcb-driver-panoramas-marked/`](./control_board/ai-work/pcb-driver-panoramas-marked/) | Four gate-driver channels outlined on both sides; SVG overlay layers and `marker-index.csv` |
+| [`pcb-driver-panoramas-labeled/`](./control_board/ai-work/pcb-driver-panoramas-labeled/) | Same driver mark-up with positional designators added |
+| [`pcb-ic-pinouts/`](./control_board/ai-work/pcb-ic-pinouts/) | Datasheet pin names overlaid on the ICs and optocouplers |
+| [`pcb-discrete-semiconductors/`](./control_board/ai-work/pcb-discrete-semiconductors/) | Discrete transistors, diodes and related packages, with confidence levels in CSV |
+
+Driver-channel colours used in the labelled panoramas: cyan = driver 1 / T2, yellow = driver 2 / T3, magenta = driver 3 / T4, green = driver 4. Each `README.txt` in those folders records image size, colour legend and limitations. Zip archives of the same sets are stored beside the folders.
+
+**Component side, driver designators:**  
+[<img src="./control_board/ai-work/pcb-driver-panoramas-labeled/panorama_face_marked.jpg" alt="Control board component side with gate-driver designators" width="950">](./control_board/ai-work/pcb-driver-panoramas-labeled/panorama_face_marked.jpg)
+
+**Solder side, flipped, driver designators:**  
+[<img src="./control_board/ai-work/pcb-driver-panoramas-labeled/panorama_back_FV_marked.jpg" alt="Control board solder side with gate-driver designators" width="950">](./control_board/ai-work/pcb-driver-panoramas-labeled/panorama_back_FV_marked.jpg)
+
+**IC pin labels:**  
+[<img src="./control_board/ai-work/pcb-ic-pinouts/panorama_face_pinouts.jpg" alt="Control board IC pin labels" width="950">](./control_board/ai-work/pcb-ic-pinouts/panorama_face_pinouts.jpg)
+
+**Discrete semiconductors:**  
+[<img src="./control_board/ai-work/pcb-discrete-semiconductors/panorama_face_discrete.jpg" alt="Control board discrete semiconductors, component side" width="950">](./control_board/ai-work/pcb-discrete-semiconductors/panorama_face_discrete.jpg)
+
 ---
 
 ## Firmware
@@ -187,7 +248,8 @@ The control board uses an external **27C256** EPROM with the UPS firmware.
 
 - `./rom/27c256.bin`  
   Raw **firmware dump** from the AT27C256 EPROM  
-  (read with a **GQ-3X** programmer).
+  (read with a **GQ-3X** programmer).  
+  The Ghidra project keeps a second copy as `./rom_dasm/27c256.bin`.
 
 ### Firmware identity and integrity
 
@@ -322,12 +384,12 @@ For future protocol work, a read-only serial capture of the ASCII/VT100 and poll
 
 ### Binary Computer Mode (BCM) and XCP
 
-One of the most significant external references is Eaton's [XCP Protocol Specification, document 164 700 197 Rev C1 (13 February 2009)](https://networkupstools.org/historic/v2.8.3/protocols/eaton/XCP_Rev_C1_Public_021309.pdf). Section 1.1 explicitly identifies the Prestige series as an earlier **BCM** implementation. The later XCP specification documents framing, commands and data blocks, and is useful as a comparative reference, but it should not be presumed to describe every command of the older firmware 02.13.
+One of the most significant external references is Eaton's [XCP Protocol Specification, document 164 700 197 Rev C1 (13 February 2009)](https://networkupstools.org/historic/v2.8.3/protocols/eaton/XCP_Rev_C1_Public_021309.pdf). Section 1.1 explicitly identifies the Prestige series as an earlier **BCM** implementation. The later XCP specification documents framing, commands and data blocks, and is useful as a comparative reference, but it should not be presumed to describe every command of the older firmware 02.13. A local copy of that PDF is stored as [`comm/XCP_Rev_C1_Public_021309.pdf`](./comm/XCP_Rev_C1_Public_021309.pdf).
 
 There is concrete evidence of third-party support:
 
 - [Network UPS Tools — Powerware Prestige 1000VA compatibility report](https://networkupstools.org/ddl/Powerware/Prestige_1000VA.html): a user reported operation with NUT 2.0.4's `bcmxcp` serial driver, firmware **02.07**, and a 240 V nominal model. The captured report contains input/output frequency, battery voltage and charge, estimated runtime and load. The associated dummy-ups data file is linked there.
-- [NUT `bcmxcp` driver documentation](https://networkupstools.org/docs/man/bcmxcp.html) and [driver source code](https://github.com/networkupstools/nut/blob/master/drivers/bcmxcp.c) — useful references for byte framing, identification, measurements, alarms and checksums. Compare implementations against actual captures or the ROM rather than assuming full command compatibility.
+- [NUT `bcmxcp` driver documentation](https://networkupstools.org/docs/man/bcmxcp.html) and [driver source code](https://github.com/networkupstools/nut/blob/master/drivers/bcmxcp.c) — useful references for byte framing, identification, measurements, alarms and checksums. Compare implementations against actual captures or the ROM rather than assuming full command compatibility. A snapshot of the driver source and a saved NUT manual page are in [`comm/bcmxcp.c`](./comm/bcmxcp.c) and [`comm/BCMXCP.mhtml`](./comm/BCMXCP.mhtml).
 
 The firmware examined in this repository is **02.13**, not the reported 02.07. BCM-related ROM strings and the published device report make this a promising direction, but no live NUT compatibility test has been performed on the unit documented here.
 
@@ -336,11 +398,13 @@ The firmware examined in this repository is **02.13**, not the reported 02.07. B
 The Prestige user guide explicitly recommends **OnliNet** or **LanSafe** in its serial data-dump, terminal or printer modes (printer mode preferred), and mentions **OnliSafe** for AS/400-style contacts. These are the historically relevant application names, separate from the original firmware.
 
 - [LanSafe III & FailSafe III manufacturer brochure, circa 2000 (PDF)](https://electronicsandbooks.com/edt/manual/Hardware/P/Powerware/_www/ll%20download.asp-file%3DSFT19FXA%20c20000201%20%5B4%5D.pdf) explicitly lists Prestige 9 among the units bundled with the software. The bundled multi-platform CD is a useful archival target.
-- [Powerware Software Suite CD / LanSafe v5 description](https://www.maxpowercorp.com/software_and_connectivity.html) — a period reseller description of the later CD distribution.
-- [LanSafe 5.11 — reseller download listing](https://secure.ups-trader.co.uk/home/910-lansafe-511-software-download.html) — potential source for a later version. Installer contents, authenticity and compatibility with this Prestige firmware have not been verified; do not treat this listing as a confirmed original disc image.
+- [Powerware Software Suite CD / LanSafe v5 description](https://www.maxpowercorp.com/software_and_connectivity.html) — a period reseller description of the later CD distribution. A saved copy of that page is [`comm/MaxPower Corporation - Software and Connectivity.mhtml`](./comm/MaxPower%20Corporation%20-%20Software%20and%20Connectivity.mhtml).
+- [LanSafe 5.11 — reseller download listing](https://secure.ups-trader.co.uk/home/910-lansafe-511-software-download.html) — potential source for a later version. The repository now also contains [`comm/LanSafe_511_win.exe`](./comm/LanSafe_511_win.exe). Installer contents, authenticity and compatibility with this Prestige firmware have not been verified; do not treat the file as a confirmed original disc image.
 - [Historical Powerware LanSafe 6 download URLs (forum, 2008)](https://forums.whirlpool.net.au/archive/701437) — original vendor URL patterns for archival searches; these are later releases and their support for Prestige is unconfirmed.
 
 An authentic original OnliNet / OnliSafe installer or Prestige-era Software Suite CD image was not located in the available sources. If one becomes available, inspect version metadata, file hashes, serial-protocol modules and documentation before attempting installation; legacy software should be analysed in an isolated offline VM. NUT and the terminal interface offer practical alternatives for protocol research in the meantime.
+
+Collected communication material currently lives in [`./comm/`](./comm/): XCP PDF, NUT `bcmxcp` source and manual snapshot, LanSafe 5.11 installer, and the MaxPower software page.
 
 
 ---
@@ -349,16 +413,26 @@ An authentic original OnliNet / OnliSafe installer or Prestige-era Software Suit
 
 A few internal photos to give a visual overview of the hardware and component layout.
 
-### Power board views
+### Examined unit, boards removed
 
-These images mainly show the **power board** and high-power section:
+These photographs show the **examined unit** with the power board and the piggy-back control board still assembled:
+
+| | |
+|---|---|
+| [<img src="./_img/IMG_1317.JPG" alt="Examined UPS boards, power side" width="350">](./_img/IMG_1317.JPG) | [<img src="./_img/IMG_1320.JPG" alt="Examined UPS boards, second power-side view" width="350">](./_img/IMG_1320.JPG) |
+| [<img src="./_img/IMG_1321.JPG" alt="Examined UPS boards, top view" width="350">](./_img/IMG_1321.JPG) | [<img src="./_img/IMG_1318.JPG" alt="Examined UPS boards, control board edge" width="350">](./_img/IMG_1318.JPG) |
+| [<img src="./_img/IMG_1319.JPG" alt="Examined UPS boards, angled control-board view" width="350">](./_img/IMG_1319.JPG) | |
+
+The control board sits along one long edge of the power board. Visible landmarks include the MC68HC11, the labelled 27C256, the RA7606 PLCC, four blue DC-link capacitors, the toroidal magnetics and the large heatsink. Click any thumbnail to open the full-resolution image.
+
+### Older internal views
+
+These earlier photographs mainly show the **power board** and high-power section, plus a previous control-board revision:
 
 | | |
 |---|---|
 | [<img src="./_img/46172w.jpg" alt="Power board view 1" width="350">](./_img/46172w.jpg) | [<img src="./_img/46173w.jpg" alt="Power board view 2" width="350">](./_img/46173w.jpg) |
 | [<img src="./_img/46174w.jpg" alt="Power board view 3" width="350">](./_img/46174w.jpg) | [<img src="./_img/prev_ctlbrd_rev.jpg" alt="Previous control board revision" width="350">](./_img/prev_ctlbrd_rev.jpg) |
-
-Click any thumbnail to open the full-resolution image.
 
 ### Previous control-board revision
 
@@ -376,23 +450,31 @@ These photos are mainly for **visual identification of board revisions** and for
 ```text
 _img/
   device.jpg                 – photo of the UPS (front/case)
-  46172w.jpg                 – internal power board photo
-  46173w.jpg                 – internal power board photo
-  46174w.jpg                 – internal power board photo
+  IMG_1317.JPG … IMG_1321.JPG – examined unit, boards removed
+  46172w.jpg                 – older internal power board photo
+  46173w.jpg                 – older internal power board photo
+  46174w.jpg                 – older internal power board photo
   prev_ctlbrd_rev.jpg        – photo of previous control-board revision
 
+sch.spl8                     – reverse-drawn schematic (sPlan 8), editable source
+sch-all.svg                  – current SVG export, including later designator corrections
+sch-all.svg.bak              – previous SVG export, before those corrections
+
 power_board/
-  sch.spl8                   – reverse-drawn power board schematic (sPlan 8)
-  sch.svg                    – SVG export of the full power-board schematic
+  sch_overview.png           – older compact overview of the power-stage topology
   pcb/
     pcb.lay6_2.lay6          – Sprint-Layout 6 project for the power PCB (for reverse only)
+    orig/                    – power-board photo templates
 
 control_board/
   gate_drv_sch.png           – schematic of one isolated IGBT gate-driver channel
+  sch_psu_templ.spl8         – auxiliary-supply schematic fragment
   pcb_prestigio_ctrl.lay6    – Sprint-Layout 6 project for the control PCB (WIP)
-  pano/
-    panorama_face.jpg        – control board, component side
-    panorama_back.jpg        – control board, solder side
+  pano/                      – control-board panoramas and tracing templates
+  ai-work/                   – photographic mark-up of drivers, IC pins and discretes
+
+components/                  – local component datasheets and notes
+comm/                        – serial-protocol references, NUT bcmxcp snapshot, LanSafe installer
 
 rom/
   27c256.bin                 – raw EPROM (AT27C256) dump, MC68HC11 code
@@ -401,17 +483,20 @@ rom_dasm/
   ...                        – Ghidra project for disassembling 27c256.bin
                               (requires ghidra-hc11-lang)
 
+Powerware PRESTIGE User Manual.pdf
 README.md                    – this file
+prestige-igbt-gate-driver-ru.md – Russian notes on the discrete gate driver
 
 ```
 
 ## Status
 
-- ✅ Power board schematic – **~90% complete**  
+- ✅ Combined schematic – **~90% complete**; current viewable file is `sch-all.svg`
+- 🟡 sPlan source `sch.spl8` – still the editable original; AI designator corrections from the SVG have **not** been copied back yet
 - 🟡 Power board PCB tracing – **usable for connectivity / net tracing**, not for fabrication  
-- 🟡 Control board PCB – **early tracing / WIP**  
+- 🟡 Control board PCB – **early tracing / WIP**; photo mark-up of drivers, IC pins and discretes is in `control_board/ai-work/`
 - 🟡 Firmware disassembly – **ongoing** (ISRs, main loop, SCI, event/logging system already partially documented; version/checksum and vector table independently verified)
-- 🟡 Communications – terminal menus and BCM leads identified; protocol and live compatibility of firmware 02.13 remain to be tested
+- 🟡 Communications – terminal menus and BCM leads identified; local reference files are in `comm/`; protocol and live compatibility of firmware 02.13 remain to be tested
 
 Contributions (photos, measurements, dumps from other ratings in the **600–1800 VA** range, etc.) are very welcome.
 
