@@ -106,7 +106,9 @@ The older overview image [`./power_board/sch_overview.png`](./power_board/sch_ov
 
 The four reconstructed gate-driver channels:
 
-[![Four gate-driver channels](./control_board/mge-pulsar-gate-drivers.svg)](./control_board/mge-pulsar-gate-drivers.svg)
+[![Four gate-driver channels](./control_board/mge-pulsar-gate-drivers-preview.svg)](./control_board/mge-pulsar-gate-drivers-preview.svg)
+
+This preview keeps the four channels compact. The same sheet with the mating connector and power-board gate networks drawn in full is [`./control_board/mge-pulsar-gate-drivers.svg`](./control_board/mge-pulsar-gate-drivers.svg).
 
 One isolated channel, driver 1 / T2:
 
